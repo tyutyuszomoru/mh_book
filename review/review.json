@@ -1,0 +1,69 @@
+{
+ "notes": [
+  {
+   "id": "N-0001",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p002",
+   "hash": "317b5d347e",
+   "quote": "Maintenance starts on the drawing board, not in the field. The field is where it gets repeated, for decades. A design decision taken in an hour can save or waste thousands of hours of work over the life of the plant. A small saving in CAPEX can cost an order of magnitude more in OPEX.",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "Maintenance starts on the drawing board, not in the field. The field is where it gets repeated, for decades. A design decision taken in an hour can save or waste thousands of hours of work over the life of the plant. A small saving in CAPEX can cost an order of magnitude more in OPEX. Maintainability of an equipment is not a binary question, it's a cost curve, where maintenance cost and production (design, manufacturing) cost should find a sweet spot.",
+   "status": "answered",
+   "created": "2026-12-06T15:40:28",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Applied your rewrite. Grammar only: 'of an equipment' → 'of equipment', 'binary question, it's' split into two sentences ('not a yes-or-no question. It is a cost curve…'). Cost curve recorded in MEMORY.md.",
+     "at": "2026-12-06T15:46:57"
+    }
+   ]
+  },
+  {
+   "id": "N-0002",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p003",
+   "hash": "eaa4d93c4f",
+   "quote": "Take an 80 kg pressure safety valve (PSV) with no crane staging area nearby. If I need a 110-tonne crane to remove it, every two years, for the life of the plant, that decision wastes thousands of euros.",
+   "type": "expand",
+   "text": "Take a skid, where the maintainable equipment is buried in the middle, and still worse, it's not even accessible by an articulated crane to pick from there.",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-06T15:42:26",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Added after the PSV: 'Or take a skid where the equipment that needs maintenance is buried in the middle, out of reach even for an articulated crane. Every removal then starts by taking apart what is around it.' The last sentence is my bridge; change it if the consequence was different.",
+     "at": "2026-12-06T15:46:57"
+    }
+   ]
+  },
+  {
+   "id": "N-0003",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p006",
+   "hash": "6d31e4f75a",
+   "quote": "| # | Rule | Owner | Checked at | Step |\n|---|------|-------|-----------|------|\n| 1 | Every item has a defined maintenance method, routine work such as cleaning included. | Maintenance engineering | 30% model review | 1 |\n| 2 | Every item that needs maintenance can be reached and removed, whatever the frequency. | Layout | 30% model review | 2 |\n| 3 | Every removable item has a way out: lifting point, route and laydown area. | Layout, mechanical handling | 30% model review | 2 |\n| 4 | Crane staging is planned next to every item that needs a mobile crane. | Layout, civil | 30% model review | 2 |\n| 5 | No item needs a neighbouring item removed to get out. | Layout | 60% model review | 2 |\n| 6 | Skid items come out one by one, never with the skid. Written into the skid specification. | Package engineering, skid vendor | Vendor drawing review | 3 |\n| 7 | Piping stays. Supports carry the piping with the item removed. | Piping (supports and stress) | 60% model review | 4 |\n| 8 | Where an item cannot be freed otherwise, a removable spool is provided, with reachable flanges. | Piping | 60% model review | 5 |\n| 9 | Isolation points are reachable, and blinding puts no piping load on the flanges. | Piping, process | 60% and 90% model review | 6 |",
+   "type": "comment",
+   "text": "Mechanical handling as a philosophy should be involved in all steps, and mechanical handling study is done by maintenance engineering.",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-06T15:46:18",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Owner of rule 3 changed to 'Layout, maintenance engineering'. Added to the figure note: maintenance engineering runs the MH study and checks every rule at every review; the Owner column names the discipline that must act. Recorded book-wide in MEMORY.md. [CHECK] narrowed to review stages and owners of rules 6 and 9.",
+     "at": "2026-12-06T15:46:57"
+    }
+   ]
+  }
+ ],
+ "paragraphs": {},
+ "chapters": {
+  "ch01-design-for-maintenance": "drafting"
+ },
+ "next": 4
+}
