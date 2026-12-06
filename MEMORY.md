@@ -5,7 +5,7 @@ Shared by the orchestrator and all chapter workers. Read at the start of every s
 ## Book decisions (settled)
 
 - Subject: mechanical handling in process plants, framed by design for maintenance. Originally conceived as a book on quantification of qualitative data; that is now the book's signature angle, not its subject.
-- Format: A5, 100–150 pages. Practical book for engineers.
+- Format: A5, 100–150 pages as a guide, **not a hard ceiling** (author, 2026-12-06). Practical book for engineers.
 - Design for maintenance is presented as a **philosophy**: maintenance is designed in, alongside function and operability; design and maintenance are kept together, not as separate fields.
 - Every chapter loops back to design for maintenance: during FEED, handling findings feed back to layout, piping, instrumentation, valve placement and skid design.
 - The study's life cycle starts in design for maintenance and ends in the hands of maintenance operatives.
@@ -61,8 +61,7 @@ Target page counts are a first proposal; the author confirms them.
 - Final title and subtitle.
 - Whether to add front matter (preface, how to use the book) and back matter (glossary, checklist templates).
 - How deep Ch. 2 and Ch. 4 go into the quantification method (scoring scales, weighting).
-- Page count: the outline says "at least 100–150 pages", README/CLAUDE.md say "100–150". Is 150 a ceiling?
-- Review tooling and draft granularity (one `draft.md` per chapter vs one file per template section).
+- Draft granularity (one `draft.md` per chapter vs one file per template section).
 
 ## Proposed (from workers, awaiting orchestrator/author)
 
@@ -74,3 +73,4 @@ _None yet._
 - 2026-12-06 — Chapter briefs written to `chapters/chNN-*/brief.md` from the author's dictated ideas; each lists open questions for the author. References marked `[CHECK]` (CII publication title/year, current NORSOK editions, some book editions) are tracked in each chapter's `notes.md`; no clause numbers cited until confirmed.
 - 2026-12-06 — Author confirmed the briefs from the earlier session as agreed. Spec files moved to repo root; duplicate repo copy in `chapters/book/` merged and removed.
 - 2026-12-06 — `references/` set up as writing context: Gullo & Dixon (full book, Ch. 1–17 + App. A) converted to Markdown with `tools/html2md.py`; source text kept out of git (copyright). Raw browser saves in `references/_raw/`.
+- 2026-12-06 — Page budget is a guide, not a ceiling. Review method: the book audit tool (`review/desk.py`, styled after the author's ISO 27001 audit tool); notes picked up with `/pickup`.

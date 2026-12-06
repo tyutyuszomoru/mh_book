@@ -17,3 +17,6 @@ references/*
 # Python
 __pycache__/
 *.pyc
+
+# Review desk temp file
+review/review.json.tmp

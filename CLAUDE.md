@@ -20,6 +20,7 @@ The author is Botond, a mechanical handling and industrial maintenance expert wi
 2. **Section plan** — break the brief into sections and paragraphs with one-line intents; agree it with the author.
 3. **Paragraph by paragraph** — draft one section at a time in `draft.md`, review it with the author, revise, then move on. Do not draft a whole chapter in one go.
 4. **Record decisions** — every content decision, new term or correction from the author goes into `MEMORY.md` immediately.
+5. **Review in the audit tool** — the author reviews drafts in the book audit tool (`review/`, see `review/README.md`). After drafting or revising, run `python3 -I review/desk.py ids <chNN>` so every paragraph has a stable ID. Never change or reuse existing IDs. When the author says "pick up", follow `/pickup` (`.claude/skills/pickup/SKILL.md`).
 
 ## Roles
 

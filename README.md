@@ -49,6 +49,7 @@ chapters/
 figures/             diagrams and tables (source files)
 references/          source texts as Markdown, local context only (not in git); index in references/README.md
 tools/               helper scripts (html2md.py: saved HTML → Markdown)
+review/              book audit tool: `python3 review/desk.py serve` → http://127.0.0.1:8765; notes in review/review.json
 build/               assembled manuscript output
 ```
 
