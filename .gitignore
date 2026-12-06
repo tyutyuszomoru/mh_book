@@ -1,0 +1,19 @@
+# Build output (regenerated from chapters/)
+build/*
+!build/.gitkeep
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+.obsidian/workspace*
+
+# Copyrighted source texts: local context only, never committed
+references/*
+!references/README.md
+
+# Python
+__pycache__/
+*.pyc
