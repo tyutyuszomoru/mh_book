@@ -4,7 +4,7 @@
   "use strict";
   var TYPES = [["comment", "Comment"], ["question", "Question"], ["cut", "Cut"], ["expand", "Expand"], ["fact", "Fact check"], ["rewrite", "Rewrite"]];
   var TYPE_LABEL = {}; TYPES.forEach(function (t) { TYPE_LABEL[t[0]] = t[1]; }); TYPE_LABEL.voice = "Voice";
-  var FILE_LABEL = { "draft.md": "Draft", "brief.md": "Brief", "notes.md": "Notes" };
+  var FILE_LABEL = { "draft.md": "Draft", "plan.md": "Plan", "brief.md": "Brief", "notes.md": "Notes" };
   var side = document.getElementById("side"), main = document.getElementById("main"), sp = document.getElementById("search-panel");
   var S = { chapters: [], statuses: [], book: "", wpp: 350 }, R = { notes: [], paragraphs: {}, chapters: {} };
   var cur = { blocks: [], ch: null, f: null };
@@ -35,6 +35,8 @@
   function notesWhere(fn) { return R.notes.filter(fn); }
   function openCount(fn) { return R.notes.filter(function (n) { return n.status !== "resolved" && (!fn || fn(n)); }).length; }
   function approvedKey(ch, f, key) { return ch + "/" + f + "#" + key; }
+  // open the plan while a chapter has no draft text yet
+  function startFile(c) { return !c.words && c.files.indexOf("plan.md") >= 0 ? "plan.md" : "draft.md"; }
 
   // ---------- markdown ----------
   function inline(s) {
@@ -93,7 +95,7 @@
       var files = isCur ? '<div class="side-files">' + c.files.map(function (f) {
         return '<a href="' + href(c.ch, f) + '"' + (route.f === f ? ' class="cur"' : "") + ">" + esc(FILE_LABEL[f] || f) + "</a>";
       }).join("") + "</div>" : "";
-      return '<a class="side-doc' + (isCur ? " cur" : "") + (c.status === "approved" ? " seen" : "") + '" href="' + href(c.ch, "draft.md") + '">' +
+      return '<a class="side-doc' + (isCur ? " cur" : "") + (c.status === "approved" ? " seen" : "") + '" href="' + href(c.ch, startFile(c)) + '">' +
         '<span class="code">' + chCode(c.ch) + "</span><span>" + esc(chTitle(c)) + "</span>" + (n ? '<span class="n">' + n + "</span>" : "") + "</a>" + files;
     }).join("");
     var done = S.chapters.filter(function (c) { return c.status === "approved"; }).length;
@@ -137,7 +139,7 @@
     var lo = S.chapters.reduce(function (a, c) { return a + (c.target ? c.target[0] : 0); }, 0);
     var rows = S.chapters.map(function (c) {
       var tgt = c.target ? c.target[1] : 0, pct = tgt ? Math.min(100, Math.round(100 * c.words / tgt)) : 0, n = openCount(function (x) { return x.ch === c.ch; });
-      return '<a class="ov-doc' + (c.status === "approved" ? " seen" : "") + '" href="' + href(c.ch, "draft.md") + '"><span class="code">' + chCode(c.ch) + "</span>" +
+      return '<a class="ov-doc' + (c.status === "approved" ? " seen" : "") + '" href="' + href(c.ch, startFile(c)) + '"><span class="code">' + chCode(c.ch) + "</span>" +
         "<span>" + esc(chTitle(c)) + (n ? ' <span class="badge">' + n + "</span>" : "") + "</span>" +
         '<span class="pill st-' + slug(c.status) + '">' + esc(c.status) + "</span>" +
         '<span class="bar' + (tgt && c.words > tgt ? " over" : "") + '" title="' + c.words + " words of " + (c.target ? c.target.join("–") : "?") + '"><span style="width:' + pct + '%"></span></span>' +

@@ -110,13 +110,18 @@ def chapter_dirs():
 
 def chapter_files(ch):
     files = [f for f in os.listdir(os.path.join(CHAPTERS, ch)) if FILE_RE.match(f)]
-    order = {"draft.md": 0, "brief.md": 2, "notes.md": 3}
+    order = {"draft.md": 0, "plan.md": 1, "brief.md": 2, "notes.md": 3}
     return sorted(files, key=lambda f: (order.get(f, 1), f))
 
 
 def draft_files(ch):
     """Files that make up the chapter text: draft.md and any section files (NN-*.md)."""
     return [f for f in chapter_files(ch) if f == "draft.md" or re.match(r"^\d{2}[a-z]?-", f)]
+
+
+def id_files(ch):
+    """Files that get paragraph IDs: the chapter text plus the section plan."""
+    return draft_files(ch) + (["plan.md"] if "plan.md" in chapter_files(ch) else [])
 
 
 def read(path):
@@ -333,7 +338,7 @@ def cmd_reply(args):
 def cmd_ids(args):
     data = load(); targets = chapter_dirs() if args.ch in (None, "all") else [c for c in chapter_dirs() if c.startswith(args.ch)]
     for ch in targets:
-        for f in draft_files(ch):
+        for f in id_files(ch):
             path = os.path.join(CHAPTERS, ch, f); text = read(path); blocks = parse_blocks(text)
             used = {int(b["pid"][1:]) for b in blocks if b["pid"] and re.match(r"^p\d+$", b["pid"])}
             nxt = max(used, default=0) + 1; lines = text.split("\n"); added = 0; remap = {}
