@@ -8,13 +8,24 @@ Shared by the orchestrator and all chapter workers. Read at the start of every s
 - Format: A5, 100–150 pages as a guide, **not a hard ceiling** (author, 2026-12-06). Practical book for engineers.
 - Design for maintenance is presented as a **philosophy**: maintenance is designed in, alongside function and operability; design and maintenance are kept together, not as separate fields.
 - Every chapter loops back to design for maintenance: during FEED, handling findings feed back to layout, piping, instrumentation, valve placement and skid design.
+- The mechanical handling study is done by **maintenance engineering**; mechanical handling is involved in every design-for-maintenance step (author, 2026-12-06).
+- Maintainability is not binary: it is a cost curve on which maintenance cost and production cost (design, manufacturing) find a sweet spot (author, 2026-12-06).
 - The study's life cycle starts in design for maintenance and ends in the hands of maintenance operatives.
 - Current stage: chapter briefs agreed in `chapters/*/brief.md` (2026-12-06); each brief still lists open questions to settle in its section plan; chapters are to be written paragraph by paragraph with the author.
-- Structure: **start from the end.** Every chapter opens with the output, then why, then how, using the fixed template in `VOICE.md`. The structure carries the explanation so the text stays short (the author tends to over-explain).
+- Structure: **start from the end.** Every chapter opens with the output, then why, then how, and ends with Takeaways, using the fixed nine-part template in `VOICE.md`. The structure makes the book a usable reference; the text explains fully (aim at the upper end of the page budget).
 
 ## Voice notes
 
-_Filled in as the author marks what sounds like him while drafting Ch. 1. See `VOICE.md`._
+- The author's position: a maintenance practitioner with thousands of interventions on site who moved into maintenance engineering. That path is the book's authority (author, 2026-12-06).
+- Anecdotes from his own work make it relatable: "I" for his stories, boxed **From the field** asides, only from the author, never invented.
+- Easy English; always the technical term; no literary word choice, yet clearly an educated writer.
+- Top-down at every level: chapter, section and paragraph each start with the result.
+- Every chapter ends with **Takeaways**: the main talking points, readable alone like a slide deck.
+
+- He adds nuance to firm lines rather than softening them: after "a small saving in CAPEX can cost an order of magnitude more in OPEX" he added the cost curve (N-0001). Keep firm statements, then qualify with the trade-off.
+- He stacks a second, harder plant example after the first (the buried skid item after the PSV, N-0002).
+
+_More notes are added as the author marks what sounds like him while drafting Ch. 1._
 
 ## Terminology
 
@@ -45,13 +56,13 @@ _Filled in as the author marks what sounds like him while drafting Ch. 1. See `V
 
 | # | Chapter | Worker | Status | Target pages |
 |---|---------|--------|--------|--------------|
-| 1 | Design for maintenance as a philosophy | — | Brief agreed | 12–15 |
+| 1 | Design for maintenance as a philosophy | — | Section plan proposed (`plan.md`), in author review | 12–15 |
 | 2 | The lifting matrix | — | Brief agreed | 15–20 |
 | 3 | Transportation philosophy | — | Brief agreed | 12–15 |
 | 4 | Crane operations and preliminary lifting capacity | — | Brief agreed | 15–20 |
-| 5 | The Mechanical Handling Philosophy as a living document | — | Brief agreed | 10–12 |
+| 5 | Lifting devices | — | Brief proposed, awaiting author content | 15–20 |
 | 6 | Model reviews at 30/60/90% | — | Brief agreed | 15–20 |
-| 7 | Life cycle of the mechanical handling study | — | Brief agreed | 12–15 |
+| 7 | Life cycle of the mechanical handling study (7.1: MH Philosophy) | — | Brief agreed; former Ch. 5 merged in, author to check | 20–25 |
 | 8 | Practical approach by item type | — | Brief agreed | 25–35 |
 
 Target page counts are a first proposal; the author confirms them.
@@ -74,3 +85,8 @@ _None yet._
 - 2026-12-06 — Author confirmed the briefs from the earlier session as agreed. Spec files moved to repo root; duplicate repo copy in `chapters/book/` merged and removed.
 - 2026-12-06 — `references/` set up as writing context: Gullo & Dixon (full book, Ch. 1–17 + App. A) converted to Markdown with `tools/html2md.py`; source text kept out of git (copyright). Raw browser saves in `references/_raw/`.
 - 2026-12-06 — Page budget is a guide, not a ceiling. Review method: the book audit tool (`review/desk.py`, styled after the author's ISO 27001 audit tool); notes picked up with `/pickup`.
+- 2026-12-06 — Voice settled with the author: practitioner-turned-maintenance-engineer position, own anecdotes ("From the field"), plain English with exact technical terms and no literary words, top-down at every level. Template gains a ninth section, **Takeaways**, so the takeaway pages read like a slide deck of the book.
+- 2026-12-06 — Ch. 1 opens with the author's lines "Maintenance starts on the drawing board, not in the field" (with the 80 kg PSV / 110-tonne crane example), placed before "Where we end up". Open: whether every chapter gets a short opening like this before section 1.
+- 2026-12-06 — (N-0003) Mechanical handling is involved in every design-for-maintenance step; the **mechanical handling study is done by maintenance engineering**. (N-0001) Maintainability is not binary but a cost curve: maintenance cost vs production cost (design, manufacturing) find a sweet spot.
+- 2026-12-06 — Author: be more verbose; aim for 150 pages. Gullo & Dixon adopted as the style model for depth and structure (≈100-word paragraphs, numbered headings, full explanation of each rule), keeping our template, first-person voice and plain English. The 20% cut rule is dropped.
+- 2026-12-06 — Restructure (author): the Mechanical Handling Philosophy chapter (old Ch. 5) is the first sub-chapter of the life cycle chapter (now §7.1). New Ch. 5, **Lifting devices**, takes its place: Ch. 2 chooses the lifting method, Ch. 5 designs the device in, Ch. 4 covers mobile cranes. Folder `ch05-mh-philosophy-document` renamed `ch05-lifting-devices`; its brief content moved into `ch07-life-cycle/brief.md`.

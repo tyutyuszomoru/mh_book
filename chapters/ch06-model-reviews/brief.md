@@ -39,7 +39,7 @@ The same unit seen at 30, 60 and 90%, with the handling comments raised at each.
 
 ## Back to the drawing board
 
-Each review closes with a feedback list to disciplines and an update of the Mechanical Handling Philosophy (Ch. 5).
+Each review closes with a feedback list to disciplines and an update of the Mechanical Handling Philosophy (§7.1).
 
 ## Checklist
 

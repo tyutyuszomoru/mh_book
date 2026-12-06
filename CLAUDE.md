@@ -29,7 +29,7 @@ The author is Botond, a mechanical handling and industrial maintenance expert wi
 - Owns `README.md`, `MEMORY.md`, the chapter plan and the page budget.
 - Creates each chapter folder and its `brief.md` from the README chapter plan.
 - Assigns chapters to workers and keeps a status table in `MEMORY.md`.
-- Guards consistency across chapters: terminology, cross-references, no repetition (e.g. Ch. 5 must build on Ch. 1–4, not restate them), and the design-for-maintenance loopback in every chapter.
+- Guards consistency across chapters: terminology, cross-references, no repetition (e.g. the Mechanical Handling Philosophy in §7.1 must build on Ch. 1–5, not restate them), and the design-for-maintenance loopback in every chapter.
 - Reviews finished sections from workers against the brief and the style rules below before they are marked done.
 - Assembles the manuscript into `build/` when asked.
 
@@ -43,14 +43,14 @@ The author is Botond, a mechanical handling and industrial maintenance expert wi
 
 ## Style rules
 
-**`VOICE.md` is mandatory.** Every chapter follows its fixed template (Where we end up → The rule → Why bother → How we get there → On site → Traps → Back to the drawing board → Checklist), starting from the output, and is written in the author's voice described there. The orchestrator rejects any section that doesn't follow it.
+**`VOICE.md` is mandatory.** Every chapter follows its fixed template (Where we end up → The rule → Why bother → How we get there → On site → Traps → Back to the drawing board → Checklist → Takeaways), starting from the output, and is written in the author's voice and language rules described there. Anecdotes come only from the author; mark slots `[ASK: anecdote]`, never invent one. The orchestrator rejects any section that doesn't follow it.
 
 - English, clear and practical. Written by a practitioner for engineers.
 - Short paragraphs; one idea each. Prefer concrete plant examples to abstract statements.
 - Every chapter ends by tying back to design for maintenance: what this means for the design while it can still change.
 - Tables and diagrams where they carry the idea better than prose (matrices, review checklists, life cycle flow). Keep their sources in `figures/`.
 - Checklists (e.g. 30/60/90% reviews) must be usable as-is by a reader.
-- Page budget: A5, 100–150 pages total (~350 words per A5 page). Each chapter brief states its target length.
+- Page budget: A5, 100–150 pages total (~350 words per A5 page), aiming at the upper end. Each chapter brief states its target length; draft to the top of it. Depth and structure follow Gullo & Dixon as a style model (see `VOICE.md`).
 
 ## Never
 

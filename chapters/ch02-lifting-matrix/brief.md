@@ -24,6 +24,10 @@ Without a matrix, lifting methods are chosen item by item by habit: a monorail w
 4. **Select.** Among permanent solutions, the third dimension decides which is preferred and what conditions must be met for it to be in place.
 5. **How to create the matrix, and how to apply it**, are both covered.
 
+## Link to Ch. 5
+
+This chapter chooses the lifting method; Ch. 5 (Lifting devices) covers what the chosen device needs from the design. Do not describe devices here beyond what the ranking needs.
+
 ## Link to quantification (signature angle)
 
 First place in the book where expert judgement becomes numbers: scoring scales, thresholds, weights. Depth to be agreed (see open questions).

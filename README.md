@@ -23,9 +23,9 @@ Maintainability is a design requirement alongside function and operability. It m
 | 2 | The lifting matrix | Weight × removal frequency → score. Lifting methods ranked by risk, ease of operation, cost (incl. inspection of fixed devices). Third dimension: site constraints (access, headroom, lifting point height for trolley, hoist, beam clamp) decides the preferred permanent solution. |
 | 3 | Transportation philosophy | How each item travels to a laydown zone (offshore: pedestal crane reach; onshore: truck/forklift). "Under sky" items, bringing items out under sky, transfer points level by level, horizontal transport. |
 | 4 | Crane operations and preliminary lifting capacity | **Not a lifting plan.** Crane position, staging, reach, size. Expert judgement parameterised and weighted. Parallel activities. Feedback to layout when a crane is oversized. |
-| 5 | The Mechanical Handling Philosophy as a living document | Written before design, project-specific, revised during design until the model reviews. Builds on Ch. 1–4 without repeating them. |
+| 5 | Lifting devices | Permanent and portable lifting devices (lifting points, beam clamps, hoists, monorails, davits, A-frames, overhead cranes): what each needs from the design, rating, inspection for the life of the plant. Ch. 2 chooses the method; this chapter designs it in. |
 | 6 | Model reviews at 30, 60 and 90% | Different emphasis and detailed checklists per stage, with entry criteria. 30%: generic design ideas. 60%: major issues. 90%: details and final approval → as-planned study. |
-| 7 | Life cycle of the mechanical handling study | As-planned → as-built review (construction MOCs) → per-item handling work instructions → linked to CMMS task lists (e.g. SAP PM). |
+| 7 | Life cycle of the mechanical handling study | 7.1 The Mechanical Handling Philosophy as a living document (written before design, project-specific, revised until the model reviews). Then as-planned → as-built review (construction MOCs) → per-item handling work instructions → linked to CMMS task lists (e.g. SAP PM). |
 | 8 | Practical approach by item type | Vessels, rotating machinery, heat exchangers, valves and instruments, safety valves, piping, air coolers, filters and strainers, column/vessel internals and catalyst, electrical equipment, fired heater parts. |
 
 ## Repository layout
