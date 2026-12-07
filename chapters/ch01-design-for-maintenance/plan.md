@@ -2,7 +2,7 @@
 # Ch. 1 — Section plan
 
 <!-- p:p002 -->
-**Status:** proposal for the author (2026-12-06). **Target:** 12–15 A5 pages, about 4,200–5,250 words (a guide, not a ceiling). Updated for the voice decisions of 2026-12-06 (Takeaways section, From the field slots). Each line below is one paragraph, table or figure in the chapter, with its intent and a word budget. Approve, cut, move or rewrite lines in the audit tool; drafting starts once the plan is agreed.
+**Status:** superseded (2026-12-07). The structure now lives in `draft.md` after review round 2; see the MEMORY.md decision log. Original proposal (2026-12-06): **Target:** 12–15 A5 pages, about 4,200–5,250 words (a guide, not a ceiling). Updated for the voice decisions of 2026-12-06 (Takeaways section, From the field slots). Each line below is one paragraph, table or figure in the chapter, with its intent and a word budget. Approve, cut, move or rewrite lines in the audit tool; drafting starts once the plan is agreed.
 
 <!-- p:p003 -->
 Items marked **[ASK]** need input only the author can give.

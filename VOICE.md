@@ -49,7 +49,7 @@ The book is written by someone who did the work with his own hands first: thousa
 Drawn from how Botond explains the subject. Keep it; do not sand it into textbook prose.
 
 - **Practitioner talking to a colleague.** "I" for his own experience, "we" for the design team ("we design", "we check"), "you" for the reader. Experience, not theory.
-- **Everyday analogies first, plant second.** The KitchenAid lid, the Mondeo bulb. A familiar object makes the principle obvious, then the plant example makes it real.
+- **Everyday analogies first, plant second.** The headlight bulb, the mixer lid (no brand or model names). A familiar object makes the principle obvious, then the plant example makes it real.
 - **Firm lines, stated plainly.** "This is not a lifting plan." "Piping does not get removed." Say the rule, then justify it. No hedging.
 - **Distinctions matter.** Name what something is *not* when it is commonly confused (lifting plan vs preliminary lifting capacity calculation; model review vs "3D" review; philosophy vs matrix).
 - **His own terms.** Under sky, transfer point, as-planned / as-built mechanical handling, handling work instruction. Use them consistently and define each once.
@@ -63,7 +63,8 @@ Easy to read, technically exact, written by an educated engineer.
 - **Plain English.** Short sentences (aim for under 20 words), active voice, common words for everything that is not a technical term. A reader whose first language is not English should follow it without a dictionary.
 - **Technical words, always.** Use the correct trade term and use it the same way every time: *isolate*, *blind*, *spool*, *nozzle load*, *laydown area*, *lifting beam*, *trunnion*. Never swap a precise term for a vague everyday one ("take off" for *remove*, "thing" for *item*), and never vary it for style.
 - **No literary words.** Avoid words that decorate instead of inform: *paramount*, *myriad*, *plethora*, *delve*, *tapestry*, *crucial*, *pivotal*, *robust* (unless as a defined property), *seamless*, *journey*, *landscape*, *navigate* (unless a route), *leverage* (unless a lever). No metaphors where a plant example will do; no rhetorical questions in the body text.
-- **Educated, not casual.** Complete sentences, correct grammar, no slang, no exclamation marks. Conversational in tone, not in grammar.
+- **Educated, not casual.** Complete sentences, correct grammar, no slang, no exclamation marks.
+- **Not conversational** (author, 2026-12-07). No questions and answers, no rhetorical questions, no imperatives such as "Take a…"; use "Consider…" or state the case. Slightly more technical register: precise trade terms (working radius, positive isolation, general arrangement drawing) over everyday phrasing. Anecdotes in the From the field boxes keep the author's first person.
 
 ## Depth and style model: Gullo & Dixon
 

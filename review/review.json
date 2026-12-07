@@ -10,7 +10,7 @@
    "type": "rewrite",
    "text": "",
    "suggestion": "Maintenance starts on the drawing board, not in the field. The field is where it gets repeated, for decades. A design decision taken in an hour can save or waste thousands of hours of work over the life of the plant. A small saving in CAPEX can cost an order of magnitude more in OPEX. Maintainability of an equipment is not a binary question, it's a cost curve, where maintenance cost and production (design, manufacturing) cost should find a sweet spot.",
-   "status": "answered",
+   "status": "resolved",
    "created": "2026-12-06T15:40:28",
    "thread": [
     {
@@ -59,11 +59,264 @@
      "at": "2026-12-06T15:46:57"
     }
    ]
+  },
+  {
+   "id": "N-0004",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p038",
+   "hash": "994a5ca784",
+   "quote": "The literature separates two terms that are easily confused. **Maintainability** is a property of the design: the ability of an item to be kept in, or restored to, a specified condition when maintenance is performed by people with given skills, using given procedures and resources (DoD Directive 5000.40, as quoted in Gullo & Dixon 2021, §2.3). **Maintenance engineering** is the activity that plans and supports the maintenance itself. Gullo and Dixon stress that the two are closely tied but very different (§2.3). This book works at the point where they meet. Maintainability is decided by designers; the knowledge of what maintenance actually needs comes from the people who have done it.",
+   "type": "comment",
+   "text": "this should be my second paragraph in the book. This is great, has a quote... perfect",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:02:10",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Moved: the maintainability/maintenance engineering paragraph with the DoD 5000.40 quote is now the second paragraph of the book. Its old sub-section 1.4.1 is gone.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0005",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p012",
+   "hash": "0bbe13684c",
+   "quote": "Maintainability of equipment is not a yes-or-no question. It is a cost curve, on which maintenance cost and production cost (design and manufacturing) must find their sweet spot. At one end of the curve sits equipment that is cheap to design and build but expensive every time it is touched: no lifting points, no access, piping that has to come apart before anything moves. At the other end sits equipment so easy to maintain that it costs more to build than it will ever save. The right point lies between the two, and it is different for every item. A valve that comes out once in the life of the plant does not justify the same investment as a pump that comes out every year; Chapter 2 turns that judgement into a score. The literature makes the same point from the cost side: most of a system's life cycle cost is committed before the design baseline is set (Gullo & Dixon 2021, §4.1).",
+   "type": "comment",
+   "text": "this is the third paragraph",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:02:49",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Moved: the cost curve is now the third paragraph. Wording made more technical ('binary property', 'optimum'). Its later section became 1.5.2 'The Floor Below the Cost Curve' to avoid repeating it.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0006",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p006",
+   "hash": "3d8f395cab",
+   "quote": "| # | Rule | Owner | Checked at | Step |\n|---|------|-------|-----------|------|\n| 1 | Every item has a defined maintenance method, routine work such as cleaning included. | Maintenance engineering | 30% model review | 1 |\n| 2 | Every item that needs maintenance can be reached and removed, whatever the frequency. | Layout | 30% model review | 2 |\n| 3 | Every removable item has a way out: lifting point, route and laydown area. | Layout, maintenance engineering | 30% model review | 2 |\n| 4 | Crane staging is planned next to every item that needs a mobile crane. | Layout, civil | 30% model review | 2 |\n| 5 | No item needs a neighbouring item removed to get out. | Layout | 60% model review | 2 |\n| 6 | Skid items come out one by one, never with the skid. Written into the skid specification. | Package engineering, skid vendor | Vendor drawing review | 3 |\n| 7 | Piping stays. Supports carry the piping with the item removed. | Piping (supports and stress) | 60% model review | 4 |\n| 8 | Where an item cannot be freed otherwise, a removable spool is provided, with reachable flanges. | Piping | 60% model review | 5 |\n| 9 | Isolation points are reachable, and blinding puts no piping load on the flanges. | Piping, process | 60% and 90% model review | 6 |",
+   "type": "comment",
+   "text": "from this table leave only rule and owner, the other columns aren't necessary.",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:05:44",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Done: Figure 1.1 now has only # / Rule / Owner. [CHECK] narrowed to the owners of rules 6 and 9.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0007",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p017",
+   "hash": "da73dd1143",
+   "quote": "Each column has a job. The **Rule** is written as a requirement, not as advice: \"can be removed\", not \"should preferably be removable\". A rule that can be argued with will be argued away when the schedule gets tight. The **Owner** is the discipline that must act on the rule, the one whose drawing changes if the rule is broken. Maintenance engineering runs the mechanical handling study and checks every rule, but it does not move pipes or redesign skids; piping, layout and the vendors do. **Checked at** names the model review where the rule is verified (Chapter 6). A rule with no review attached is a wish, and wishes do not survive a design freeze. The **Step** column points to the step in Section 1.5 that explains the rule and shows how to apply it.",
+   "type": "cut",
+   "text": "this parapgraph is obsolete, if only the rules remain.",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:06:59",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Cut. The one useful sentence (rules are verifiable requirements with an owner) moved into the paragraph under the figure. The 30/60/90 paragraph after it was cut too, since the review column is gone.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0008",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p019",
+   "hash": "dec63cf6ee",
+   "quote": "### 1.1.3 What the Sheet Is Not",
+   "type": "cut",
+   "text": "cut the entire paragraph",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:07:12",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Cut 1.1.3 entirely.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0009",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p021",
+   "hash": "5e3dab0b42",
+   "quote": "### 1.1.4 Adapting the Sheet to Your Project",
+   "type": "cut",
+   "text": "cut the paragraph",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:07:29",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Cut 1.1.4 entirely. The note that the sheet is revised at model reviews (life cycle) moved into the paragraph under the figure.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0010",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p022",
+   "hash": "6dd3e703fc",
+   "quote": "## 1.2 The Rule",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "## 1.2 The Rules",
+   "status": "answered",
+   "created": "2026-12-07T13:07:38",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Applied: '## 1.2 The Rules'.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0011",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p024",
+   "hash": "6a409414cf",
+   "quote": "The rule has two halves. The first says that maintenance is a design input of the same rank as process function and operability, not a review comment added once the other two are settled. The second makes that input concrete: for every item that will be maintained, the design must show how the item, or the part of it that needs work, comes out and where it goes. \"Before the layout is frozen\" is the deadline. After that point every correction costs a change order, and most corrections are simply not made.",
+   "type": "comment",
+   "text": "Let's start elaborating all the rules in the sheet one by one.",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:08:05",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Done: 1.2 now has a short intro under the quoted principle, then 1.2.1–1.2.9, one sub-section per rule of the sheet.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0012",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p025",
+   "hash": "6ab5933b4a",
+   "quote": "## 1.3 Why Bother",
+   "type": "comment",
+   "text": "Add a header to this chapter.:\nDesign for maintenance is not a new idea, it comes from product design and automotive design. Changing a lightbulb in a car (if anyone still remembers when lamps had lightbulbs), is a 5 minute roadside work. Except if the design (don't mention Ford Mondeo, just keep it vague), requires the removal of the front bumper... [from this point on keep the logic]. \n\nThe same as cleaning a home appliance (routine maintenance jobs are in our everyday lives... but \"operators\" do it). There's a famous brand that made millions of a mixer, where the lid wasn't cleanable, neither by dishwasher, nor by a quick swipe. It has a pocket, that requires a few extra minutes of work. In the home we have the luxury of not using it ever again, just because it's a hassle. In the plan we're not that lucky...",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:13:05",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Applied: new intro to 1.3 (not a new idea; product and automotive design). Bulb told without naming the car ('on cars built before LED lamps' replaces the parenthetical). Mixer is now the negative example: unnamed manufacturer, millions sold, a pocket in the lid, at home you can stop using it, in a plant you cannot. Brief, README and VOICE updated: no brand names.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0013",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p032",
+   "hash": "82d0ebedf5",
+   "quote": "### 1.3.4 Why It Keeps Happening",
+   "type": "comment",
+   "text": "make this 1.4, this is important",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:13:20",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Done: 'Why It Keeps Happening' is now section 1.4. The opening rhetorical question removed.",
+     "at": "2026-12-07T13:18:38"
+    }
+   ]
+  },
+  {
+   "id": "N-0014",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p039",
+   "hash": "d904157907",
+   "quote": "### 1.4.2 A Philosophy, Not an Afterthought",
+   "type": "comment",
+   "text": "this is 1.4.1 as the actual 1.4.1 is moved to the beginning",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:13:57",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Done: 'A Philosophy, Not an Afterthought' is now 1.5.1. Since 'Why it keeps happening' took 1.4, 'What Design for Maintenance Means' became 1.5. Tell me if you meant it the other way round.",
+     "at": "2026-12-07T13:18:39"
+    }
+   ]
+  },
+  {
+   "id": "N-0015",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p048",
+   "hash": "304755bb6b",
+   "quote": "## 1.5 How We Get There",
+   "type": "comment",
+   "text": "Move the items into the The Rules section, explaining each rule. Don't enter into technical details (Spools etc), that will be chapter 8.  Harmonize chapters with Rules.",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-07T13:15:08",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Done: 'How We Get There' removed; its content now explains Rules 1–9 in 1.2, at principle level. Spool, support and isolation detail cut back and pointed to Ch. 8. Each rule ends with the chapter that develops it (Ch. 2, 3, 4, 5, 6, 8). Do/Need/Produce lines, Step 7 and Table 1.1 dropped. On Site now cites Rules instead of Steps. Recorded in MEMORY.md.",
+     "at": "2026-12-07T13:18:39"
+    }
+   ]
   }
  ],
- "paragraphs": {},
- "chapters": {
-  "ch01-design-for-maintenance": "drafting"
+ "paragraphs": {
+  "ch01-design-for-maintenance/draft.md#p003": {
+   "approved": "2026-12-07T13:03:16",
+   "hash": "ab6f01c076"
+  },
+  "ch01-design-for-maintenance/draft.md#p013": {
+   "approved": "2026-12-07T13:03:32",
+   "hash": "234084911a"
+  },
+  "ch01-design-for-maintenance/draft.md#p014": {
+   "approved": "2026-12-07T13:03:38",
+   "hash": "ff045a1f78"
+  }
  },
- "next": 4
+ "chapters": {
+  "ch01-design-for-maintenance": "author review"
+ },
+ "next": 16
 }

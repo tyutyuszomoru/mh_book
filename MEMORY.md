@@ -9,6 +9,7 @@ Shared by the orchestrator and all chapter workers. Read at the start of every s
 - Design for maintenance is presented as a **philosophy**: maintenance is designed in, alongside function and operability; design and maintenance are kept together, not as separate fields.
 - Every chapter loops back to design for maintenance: during FEED, handling findings feed back to layout, piping, instrumentation, valve placement and skid design.
 - The mechanical handling study is done by **maintenance engineering**; mechanical handling is involved in every design-for-maintenance step (author, 2026-12-06).
+- **Every removal is two jobs** (removal and reinstatement), so the aim is to remove as few items as possible to reach the one that needs maintenance. Cable trays are removable in principle but are designed with maintenance access in mind: they must not obstruct the lifting point, the removal route, or floor crane and mobile crane positions. The electrical discipline co-owns this; cable tray removal and reinstatement are done by a different discipline (author, confirmed 2026-12-07).
 - Maintainability is not binary: it is a cost curve on which maintenance cost and production cost (design, manufacturing) find a sweet spot (author, 2026-12-06).
 - The study's life cycle starts in design for maintenance and ends in the hands of maintenance operatives.
 - Current stage: chapter briefs agreed in `chapters/*/brief.md` (2026-12-06); each brief still lists open questions to settle in its section plan; chapters are to be written paragraph by paragraph with the author.
@@ -24,6 +25,10 @@ Shared by the orchestrator and all chapter workers. Read at the start of every s
 
 - He adds nuance to firm lines rather than softening them: after "a small saving in CAPEX can cost an order of magnitude more in OPEX" he added the cost curve (N-0001). Keep firm statements, then qualify with the trade-off.
 - He stacks a second, harder plant example after the first (the buried skid item after the PSV, N-0002).
+
+- Not conversational: no questions and answers, no rhetorical questions; slightly more technical register, in the tone of Gullo & Dixon (2026-12-07).
+- He liked the Gullo-style definition paragraph with a quoted source (N-0004): cited definitions and quotes are welcome.
+- No brand or model names in examples (Mondeo, KitchenAid dropped, N-0012).
 
 _More notes are added as the author marks what sounds like him while drafting Ch. 1._
 
@@ -90,3 +95,4 @@ _None yet._
 - 2026-12-06 — (N-0003) Mechanical handling is involved in every design-for-maintenance step; the **mechanical handling study is done by maintenance engineering**. (N-0001) Maintainability is not binary but a cost curve: maintenance cost vs production cost (design, manufacturing) find a sweet spot.
 - 2026-12-06 — Author: be more verbose; aim for 150 pages. Gullo & Dixon adopted as the style model for depth and structure (≈100-word paragraphs, numbered headings, full explanation of each rule), keeping our template, first-person voice and plain English. The 20% cut rule is dropped.
 - 2026-12-06 — Restructure (author): the Mechanical Handling Philosophy chapter (old Ch. 5) is the first sub-chapter of the life cycle chapter (now §7.1). New Ch. 5, **Lifting devices**, takes its place: Ch. 2 chooses the lifting method, Ch. 5 designs the device in, Ch. 4 covers mobile cranes. Folder `ch05-mh-philosophy-document` renamed `ch05-lifting-devices`; its brief content moved into `ch07-life-cycle/brief.md`.
+- 2026-12-07 — Ch. 1 review round 2 (N-0004–N-0015): the maintainability definition is the book's second paragraph and the cost curve its third. Principles sheet reduced to Rule and Owner. **Ch. 1 replaces "How we get there" with "1.2 The Rules"**: each rule of the sheet explained one by one at principle level, each pointing to the chapter that develops it; item-specific technical detail (spools, supports, isolation) belongs in Ch. 8. Section order: 1.1 Where we end up · 1.2 The Rules · 1.3 Why bother · 1.4 Why it keeps happening · 1.5 What design for maintenance means · 1.6 On site · 1.7 Traps · 1.8 Back to the drawing board · 1.9 Checklist · 1.10 Takeaways. The mixer lid is now a **negative** example (lid with a pocket that cannot be cleaned), brand unnamed; the headlight bulb is told without naming the car. Open: whether other chapters also use "The Rules" in place of "How we get there".

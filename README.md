@@ -19,7 +19,7 @@ Maintainability is a design requirement alongside function and operability. It m
 
 | # | Chapter | Core content |
 |---|---------|--------------|
-| 1 | Design for maintenance as a philosophy | Maintainability designed in, not fixed later. Automotive and product-design analogies (Ford Mondeo bulb change, KitchenAid lid). Plant principles: reach and remove items, individual skid items not whole skids, supported piping, removable spools, isolation/blinding designed in. |
+| 1 | Design for maintenance as a philosophy | Maintainability designed in, not fixed later. Automotive and product-design analogies (headlight bulb behind the bumper, mixer lid that cannot be cleaned; no brand names). Plant principles: reach and remove items, individual skid items not whole skids, supported piping, removable spools, isolation/blinding designed in. |
 | 2 | The lifting matrix | Weight × removal frequency → score. Lifting methods ranked by risk, ease of operation, cost (incl. inspection of fixed devices). Third dimension: site constraints (access, headroom, lifting point height for trolley, hoist, beam clamp) decides the preferred permanent solution. |
 | 3 | Transportation philosophy | How each item travels to a laydown zone (offshore: pedestal crane reach; onshore: truck/forklift). "Under sky" items, bringing items out under sky, transfer points level by level, horizontal transport. |
 | 4 | Crane operations and preliminary lifting capacity | **Not a lifting plan.** Crane position, staging, reach, size. Expert judgement parameterised and weighted. Parallel activities. Feedback to layout when a crane is oversized. |

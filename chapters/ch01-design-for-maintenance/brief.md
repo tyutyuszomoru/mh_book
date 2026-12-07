@@ -14,8 +14,8 @@ A one-page **design-for-maintenance principles sheet** for a project: the short 
 
 ## Why bother
 
-- Ford Mondeo: changing a headlight bulb required removing the front bumper. A trivial task made expensive by design.
-- KitchenAid lid: no angles or pockets where food collects, so routine cleaning is easy. Good design for maintenance in daily life.
+- Headlight bulb (car not named): changing it required removing the front bumper. A trivial task made expensive by design.
+- Mixer lid (brand not named, author 2026-12-07): a pocket that cannot be cleaned by dishwasher or a quick wipe. At home you can stop using it; in a plant you cannot.
 - Plant equivalent: the pump that cannot come out of its skid without unbolting half the piping around it.
 
 ## How we get there — content the author has set

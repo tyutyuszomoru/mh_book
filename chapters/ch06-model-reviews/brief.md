@@ -36,6 +36,7 @@ The same unit seen at 30, 60 and 90%, with the handling comments raised at each.
 - Calling a model "60%" because the calendar says so.
 - Raising layout-level issues at 90% when nothing big can change.
 - Reviewing operability only and forgetting removal routes.
+- Cable trays routed through lifting points, removal routes or crane positions (Ch. 1, Rule 5).
 
 ## Back to the drawing board
 
