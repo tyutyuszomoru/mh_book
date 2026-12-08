@@ -1,7 +1,7 @@
 # Ch. 2 — The lifting matrix
 
 **Status:** Brief agreed (author, 2026-12-06)
-**Target length:** 15–20 A5 pages
+**Target length:** 28–32 A5 pages (raised for the 250–300-page handbook, EIC proposal 2026-12-07, author to confirm; was 15–20)
 **Template:** `VOICE.md` (full chapter template)
 
 ## Where we end up (the output)
@@ -26,7 +26,7 @@ Without a matrix, lifting methods are chosen item by item by habit: a monorail w
 
 ## Link to Ch. 5
 
-This chapter chooses the lifting method; Ch. 5 (Lifting devices) covers what the chosen device needs from the design. Do not describe devices here beyond what the ranking needs.
+This chapter chooses the lifting method; Ch. 5 (Lifting devices, scaffolding and other aids) covers what the chosen device needs from the design. Do not describe devices here beyond what the ranking needs.
 
 ## Link to quantification (signature angle)
 
@@ -59,3 +59,7 @@ NORSOK R-002 Annex B · EEMUA 101 (lifting points) · NORSOK Z-008 (criticality 
 - Scoring scales: how many weight classes and frequency bands?
 - Which lifting method classes exactly (manual, portable davit/A-frame, chain hoist on fixed point, monorail, overhead crane, mobile crane)?
 - How much quantification theory goes here vs. in Ch. 4?
+
+## Addition (author, 2026-12-07): the matrix as a risk-mitigation matrix
+
+Author: "Basicly our matrix is a risk mitigation matrix, so it's inverse is a risk matrix… it's a nice addition to the handling matrix." Lifting and handling is a risk in itself; maintenance frequency adds the likelihood (exposure) dimension; a higher handling zone (weight and frequency kept as two codes, never multiplied into a risk number; see "Why a zone and not a product") calls for more mitigation (a better method). Weight with its handling risk is the consequence, frequency the likelihood. Add a short passage, placed after the method is set out, that connects the lifting matrix to recognised risk management (ISO 31000 consequence × likelihood; IEC 31010 for the consequence/likelihood matrix technique; ISO Guide 73 terms), from RES's settled items, editions checked. It adds a reading of the matrix; it does not change the method, the bands or the scores. MEMORY decision log, 2026-12-07.

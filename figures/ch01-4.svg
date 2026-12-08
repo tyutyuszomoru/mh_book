@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="118mm" height="90mm" viewBox="0 0 118 90" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 1.4 The two-pump skid and the way out of pump B</title>
+<rect x="0" y="0" width="118" height="90" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchk" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+</defs>
+<defs><pattern id="hatchl" patternUnits="userSpaceOnUse" width="1.2" height="1.2" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#4a6f8f" stroke-width="0.2"/></pattern></defs>
+<rect x="60" y="1" width="16" height="59" fill="#e6e6e6" stroke="none"/>
+<line x1="60" y1="1" x2="60" y2="60" stroke="#000" stroke-width="0.35"/>
+<line x1="76" y1="1" x2="76" y2="60" stroke="#000" stroke-width="0.35"/>
+<text x="74" y="51" text-anchor="middle" transform="rotate(-90 74 51)">access road</text>
+<rect x="2" y="3" width="53" height="6" fill="#e6e6e6" stroke="#808080" stroke-width="0.2"/>
+<text x="22.5" y="7" text-anchor="middle" fill="#404040">pipe rack</text>
+<rect x="2" y="51" width="53" height="3.6" fill="#e6e6e6" stroke="#808080" stroke-width="0.2"/>
+<text x="28" y="53.7" text-anchor="middle" font-size="2.5" fill="#404040">cable tray</text>
+<rect x="4" y="13" width="50" height="35" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="4" y1="55.2" x2="4" y2="58.6" stroke="#000" stroke-width="0.15"/>
+<line x1="54" y1="55.2" x2="54" y2="58.6" stroke="#000" stroke-width="0.15"/>
+<line x1="4" y1="57.6" x2="54" y2="57.6" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<rect x="22" y="56" width="14" height="3.2" fill="#fff" stroke="none"/>
+<text x="29" y="58.5" text-anchor="middle" font-size="2.5">about 6 m</text>
+<line x1="1.6" y1="13" x2="1.6" y2="48" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<rect x="0.3" y="24.5" width="2.6" height="12" fill="#fff" stroke="none"/>
+<text x="2.5" y="30.5" text-anchor="middle" font-size="2.5" transform="rotate(-90 2.5 30.5)">about 3 m</text>
+<rect x="11" y="15" width="11" height="23" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<circle cx="16.5" cy="22.5" r="2.8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="16.5" y="23.4" text-anchor="middle" font-weight="bold">A</text>
+<line x1="16.5" y1="25.3" x2="16.5" y2="27" stroke="#000" stroke-width="0.35"/>
+<rect x="13.5" y="27" width="6" height="9" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="16.5" y="32.4" text-anchor="middle" font-size="2.5">M</text>
+<rect x="38" y="15" width="11" height="23" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<circle cx="43.5" cy="22.5" r="2.8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="43.5" y="23.4" text-anchor="middle" font-weight="bold">B</text>
+<line x1="43.5" y1="25.3" x2="43.5" y2="27" stroke="#000" stroke-width="0.35"/>
+<rect x="40.5" y="27" width="6" height="9" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="43.5" y="32.4" text-anchor="middle" font-size="2.5">M</text>
+<line x1="29.5" y1="9" x2="29.5" y2="26" stroke="#000" stroke-width="0.6"/>
+<line x1="29.5" y1="22.5" x2="19.3" y2="22.5" stroke="#000" stroke-width="0.35"/>
+<polygon points="22.3,21.5 24.7,23.5 24.7,21.5 22.3,23.5" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="16.5" y1="19.7" x2="16.5" y2="9" stroke="#000" stroke-width="0.35"/>
+<polygon points="15.5,14.8 17.5,17.2 15.5,17.2 17.5,14.8" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="29.5" y1="22.5" x2="31.4" y2="22.5" stroke="#000" stroke-width="0.35"/>
+<polygon points="31.4,21.5 33.8,23.5 33.8,21.5 31.4,23.5" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="33.8" y1="22.5" x2="34.2" y2="22.5" stroke="#000" stroke-width="0.35"/>
+<rect x="34.15" y="20.9" width="0.9" height="3.2" fill="#000" stroke="none"/>
+<rect x="35.1" y="21.6" width="5.6" height="1.8" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="0.8 0.5"/>
+<line x1="43.5" y1="19.7" x2="43.5" y2="18.9" stroke="#000" stroke-width="0.35"/>
+<rect x="41.9" y="17.95" width="3.2" height="0.9" fill="#000" stroke="none"/>
+<line x1="43.5" y1="17.9" x2="43.5" y2="17.2" stroke="#000" stroke-width="0.35"/>
+<polygon points="42.5,14.8 44.5,17.2 42.5,17.2 44.5,14.8" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="43.5" y1="14.8" x2="43.5" y2="9" stroke="#000" stroke-width="0.35"/>
+<text x="6" y="41.6" font-size="2.5">pump A: in service</text>
+<text x="31" y="45.4" font-size="2.5">suction header</text>
+<line x1="31.6" y1="43.3" x2="29.6" y2="26.4" stroke="#000" stroke-width="0.18"/>
+<rect x="63" y="20.5" width="10" height="12" fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 0.8"/>
+<line x1="64.97" y1="22.6" x2="62.5" y2="20" stroke="#000" stroke-width="0.3"/>
+<rect x="61.6" y="19.1" width="1.8" height="1.8" fill="#000" stroke="none"/>
+<line x1="64.97" y1="30.4" x2="62.5" y2="33" stroke="#000" stroke-width="0.3"/>
+<rect x="61.6" y="32.1" width="1.8" height="1.8" fill="#000" stroke="none"/>
+<line x1="71.03" y1="22.6" x2="73.5" y2="20" stroke="#000" stroke-width="0.3"/>
+<rect x="72.6" y="19.1" width="1.8" height="1.8" fill="#000" stroke="none"/>
+<line x1="71.03" y1="30.4" x2="73.5" y2="33" stroke="#000" stroke-width="0.3"/>
+<rect x="72.6" y="32.1" width="1.8" height="1.8" fill="#000" stroke="none"/>
+<circle cx="68" cy="26.5" r="0.6" fill="#000" stroke="none"/>
+<text x="68" y="13" text-anchor="middle" font-size="2.5">crane</text>
+<text x="68" y="15.9" text-anchor="middle" font-size="2.5">staging area</text>
+<rect x="81" y="19.5" width="17" height="14" fill="url(#hatchl)" stroke="#000" stroke-width="0.35"/>
+<text x="89.5" y="17.6" text-anchor="middle" font-size="2.5">laydown zone</text>
+<rect x="101" y="21" width="14" height="6.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="111.5" y="21.8" width="3.5" height="4.9" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="110.5" y="31" text-anchor="middle" font-size="2.5">truck</text>
+<polyline points="43.5,26.5 56,26.5 56,26.5 56.05,27.55 56.18,28.58 56.41,29.61 56.72,30.6 57.12,31.57 57.61,32.5 58.17,33.38 58.81,34.21 59.51,34.99 60.29,35.69 61.12,36.33 62,36.89 62.93,37.38 63.9,37.78 64.89,38.09 65.92,38.32 66.95,38.45 68,38.5 69.05,38.45 70.08,38.32 71.11,38.09 72.1,37.78 73.07,37.38 74,36.89 74.88,36.33 75.71,35.69 76.49,34.99 77.19,34.21 77.83,33.38 78.39,32.5 78.88,31.57 79.28,30.6 79.59,29.61 79.82,28.58 79.95,27.55 80,26.5 88,26.5" fill="none" stroke="#4a6f8f" stroke-width="0.45" stroke-dasharray="2 0.8" marker-end="url(#arrb)"/>
+<text x="78.5" y="42" font-size="2.5" fill="#4a6f8f">hook path</text>
+<circle cx="51.5" cy="30" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="51.5" y="30.9" text-anchor="middle" font-weight="bold" font-size="2.5">1</text>
+<line x1="49.5" y1="30" x2="49.1" y2="30" stroke="#000" stroke-width="0.18"/>
+<circle cx="48.5" cy="16" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="48.5" y="16.9" text-anchor="middle" font-weight="bold" font-size="2.5">2</text>
+<line x1="46.5" y1="16.4" x2="45.2" y2="18" stroke="#000" stroke-width="0.18"/>
+<circle cx="34.6" cy="28.2" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="34.6" y="29.1" text-anchor="middle" font-weight="bold" font-size="2.5">2</text>
+<line x1="34.6" y1="26.2" x2="34.6" y2="24.2" stroke="#000" stroke-width="0.18"/>
+<circle cx="36.5" cy="16" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="36.5" y="16.9" text-anchor="middle" font-weight="bold" font-size="2.5">3</text>
+<line x1="37.3" y1="17.9" x2="38" y2="21.5" stroke="#000" stroke-width="0.18"/>
+<circle cx="68" cy="8.2" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="68" y="9.1" text-anchor="middle" font-weight="bold" font-size="2.5">4</text>
+<circle cx="101.5" cy="37.5" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="101.5" y="38.4" text-anchor="middle" font-weight="bold" font-size="2.5">5</text>
+<line x1="99.8" y1="36.3" x2="98.1" y2="33.6" stroke="#000" stroke-width="0.18"/>
+<line x1="103.2" y1="36.3" x2="105" y2="27.6" stroke="#000" stroke-width="0.18"/>
+<circle cx="7.5" cy="26.5" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="7.5" y="27.4" text-anchor="middle" font-weight="bold" font-size="2.5">6</text>
+<line x1="9.5" y1="26.5" x2="10.9" y2="26.5" stroke="#000" stroke-width="0.18"/>
+<text x="2" y="65" font-weight="bold" font-size="2.5">1</text>
+<text x="5" y="65" font-size="2.5">Set: pump and motor on the baseplate section (step 1)</text>
+<text x="2" y="68.1" font-weight="bold" font-size="2.5">2</text>
+<text x="5" y="68.1" font-size="2.5">Blinds between valves and pump (step 2)</text>
+<text x="2" y="71.2" font-weight="bold" font-size="2.5">3</text>
+<text x="5" y="71.2" font-size="2.5">Suction spool, lifted out first (step 3)</text>
+<text x="2" y="74.3" font-weight="bold" font-size="2.5">4</text>
+<text x="5" y="74.3" font-size="2.5">Staging area within working radius of pump B (step 5)</text>
+<text x="2" y="77.4" font-weight="bold" font-size="2.5">5</text>
+<text x="5" y="77.4" font-size="2.5">Laydown zone and truck loading (step 6)</text>
+<text x="2" y="80.5" font-weight="bold" font-size="2.5">6</text>
+<text x="5" y="80.5" font-size="2.5">Pump A, header and skid frame undisturbed (step 7)</text>
+<text x="2" y="87.5" font-style="italic" font-size="2.5">Values illustrative. No load passes over pump A or the pipe rack. Not to scale.</text>
+</svg>

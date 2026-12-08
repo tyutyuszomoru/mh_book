@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="118mm" height="80mm" viewBox="0 0 118 80" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 5.3 Leg load of a two-leg sling</title>
+<rect x="0" y="0" width="118" height="80" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchk" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+</defs>
+<path d="M33,17.0 L20.98,29.02 A17,17 0 0 0 45.02,29.02 Z" fill="#dde7f0" stroke="#4a6f8f" stroke-width="0.2"/>
+<line x1="33" y1="1" x2="33" y2="4" stroke="#000" stroke-width="0.35"/>
+<path d="M33,4 L33,7.5 A2.4,2.4 0 1 1 28.4,8.6" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M30.8,17.0 L35.2,17.0 L34.4,11.0 L31.6,11.0 Z" fill="none" stroke="#000" stroke-width="0.45"/>
+<line x1="17" y1="44.71" x2="33" y2="17" stroke="#000" stroke-width="0.5"/>
+<line x1="49" y1="44.71" x2="33" y2="17" stroke="#000" stroke-width="0.5"/>
+<rect x="8" y="48.21" width="50" height="15" rx="1" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<line x1="16.33" y1="49.41" x2="16.33" y2="62.01" stroke="#808080" stroke-width="0.2"/>
+<line x1="24.67" y1="49.41" x2="24.67" y2="62.01" stroke="#808080" stroke-width="0.2"/>
+<line x1="33" y1="49.41" x2="33" y2="62.01" stroke="#808080" stroke-width="0.2"/>
+<line x1="41.33" y1="49.41" x2="41.33" y2="62.01" stroke="#808080" stroke-width="0.2"/>
+<line x1="49.67" y1="49.41" x2="49.67" y2="62.01" stroke="#808080" stroke-width="0.2"/>
+<rect x="4" y="53.71" width="4" height="4" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="9" y="63.21" width="5" height="2.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="52" y="63.21" width="5" height="2.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<line x1="17" y1="48.21" x2="17" y2="46.31" stroke="#000" stroke-width="0.35"/>
+<circle cx="17" cy="44.91" r="1.3" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<line x1="49" y1="48.21" x2="49" y2="46.31" stroke="#000" stroke-width="0.35"/>
+<circle cx="49" cy="44.91" r="1.3" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<line x1="33" y1="17" x2="33" y2="29.5" stroke="#000" stroke-width="0.18" stroke-dasharray="4 0.8 0.8 0.8"/>
+<path d="M33,26.0 A9,9 0 0 0 37.50,24.79" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="39.2" y="20.6" font-size="2.5">90° − <tspan font-style="italic">β</tspan></text>
+<line x1="39" y1="20.9" x2="37.2" y2="24.6" stroke="#000" stroke-width="0.18"/>
+<line x1="18.4" y1="44.71" x2="26" y2="44.71" stroke="#000" stroke-width="0.18"/>
+<path d="M23.0,44.71281292110203 A6,6 0 0 0 20.00,39.52" fill="none" stroke="#000" stroke-width="0.25"/>
+<text x="23.3" y="43.11"><tspan font-style="italic">β</tspan></text>
+<line x1="18.75" y1="36.48" x2="24.67" y2="26.23" stroke="#4a6f8f" stroke-width="0.3" marker-end="url(#arrb)"/>
+<text x="19.46" y="30.96" text-anchor="middle"><tspan font-style="italic">T</tspan></text>
+<line x1="47.25" y1="36.48" x2="41.33" y2="26.23" stroke="#4a6f8f" stroke-width="0.3" marker-end="url(#arrb)"/>
+<text x="46.54" y="30.96" text-anchor="middle"><tspan font-style="italic">T</tspan></text>
+<circle cx="33" cy="55.71" r="1.6" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<path d="M33,55.71281292110203 L33,54.11281292110203 A1.6,1.6 0 0 1 34.6,55.71281292110203 Z" fill="#000" stroke="none"/>
+<path d="M33,55.71281292110203 L33,57.31281292110203 A1.6,1.6 0 0 1 31.4,55.71281292110203 Z" fill="#000" stroke="none"/>
+<line x1="33" y1="57.31" x2="33" y2="71.71" stroke="#4a6f8f" stroke-width="0.35" marker-end="url(#arrb)"/>
+<text x="34.5" y="71.01"><tspan font-style="italic">W</tspan></text>
+<line x1="17" y1="47.01" x2="49" y2="47.01" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="33" y="42.71" text-anchor="middle"><tspan font-style="italic">s</tspan> = 0.50 m</text>
+<line x1="35.6" y1="17" x2="58.7" y2="17" stroke="#000" stroke-width="0.15"/>
+<line x1="51" y1="44.71" x2="58.7" y2="44.71" stroke="#000" stroke-width="0.15"/>
+<line x1="57.5" y1="17" x2="57.5" y2="44.71" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="58.8" y="30.46"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">s</tspan></text>
+<text x="58.8" y="33.76" font-size="2.5">Eq. 2.5</text>
+<text x="1" y="4.5" font-size="2.5">range of the</text>
+<text x="1" y="7.5" font-size="2.5">marked rating</text>
+<text x="1" y="10.5" font-size="2.5">(LEEA n.d., 14.5.2)</text>
+<line x1="15" y1="12.6" x2="27" y2="24.5" stroke="#000" stroke-width="0.18"/>
+<rect x="70" y="1" width="47" height="34" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<text x="71.5" y="4.6" font-weight="bold" font-size="2.9">Force triangle</text>
+<line x1="84" y1="7.5" x2="84" y2="33.5" stroke="#4a6f8f" stroke-width="0.4" marker-end="url(#arrb)"/>
+<line x1="84" y1="33.5" x2="76.49" y2="20.5" stroke="#4a6f8f" stroke-width="0.4" marker-end="url(#arrb)"/>
+<line x1="76.49" y1="20.5" x2="84" y2="7.5" stroke="#4a6f8f" stroke-width="0.4" marker-end="url(#arrb)"/>
+<text x="85.2" y="21.4"><tspan font-style="italic">W</tspan></text>
+<text x="78.65" y="14.4" text-anchor="end"><tspan font-style="italic">T</tspan></text>
+<text x="78.65" y="28.8" text-anchor="end"><tspan font-style="italic">T</tspan></text>
+<text x="91" y="14"><tspan font-style="italic">T</tspan> = <tspan font-style="italic">W</tspan> / (<tspan font-style="italic">n</tspan> sin <tspan font-style="italic">β</tspan>)</text>
+<text x="91" y="17.2"><tspan font-style="italic">n</tspan> = 2</text>
+<text x="91" y="20.4">(Eq. 5.3)</text>
+<text x="91" y="26" font-size="2.5"><tspan font-style="italic">β</tspan> to the horizontal;</text>
+<text x="91" y="28.9" font-size="2.5">COPSULE ranges are</text>
+<text x="91" y="31.8" font-size="2.5">to the vertical</text>
+<rect x="70" y="38.5" width="47" height="17" rx="1" fill="#dde7f0" stroke="none"/>
+<text x="71.3" y="41.7" font-weight="bold" font-size="2.5">Worked values (§5.5, illustrative)</text>
+<text x="71.3" y="44.7" font-size="2.5"><tspan font-style="italic">W</tspan> = 450 kg; <tspan font-style="italic">β</tspan> = 60° (30° to the vertical)</text>
+<text x="71.3" y="47.7" font-size="2.5"><tspan font-style="italic">T</tspan> = 450 / (2 × 0.866) = 260 kg</text>
+<text x="71.3" y="50.7" font-size="2.5">Uniform method (Eq. 5.4):</text>
+<text x="71.3" y="53.7" font-size="2.5"><tspan font-style="italic">K</tspan><tspan dy="0.6" font-size="2.5">L</tspan><tspan dy="-0.6" dx="0.7">= 1.4, leg WLL ≥ 321 kg</tspan></text>
+<text x="1" y="78" font-style="italic" font-size="2.5">Eq. 5.3 geometry: [CHECK: author, formula]. Values illustrative.</text>
+</svg>

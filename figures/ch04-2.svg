@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="118mm" height="124mm" viewBox="0 0 118 124" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 4.2 Boom geometry of a lift (lift L3, illustrative)</title>
+<rect x="0" y="0" width="118" height="124" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+</defs>
+<line x1="2" y1="94" x2="82" y2="94" stroke="#000" stroke-width="0.6"/>
+<rect x="2" y="94" width="80" height="1.2" fill="url(#hatch)" stroke="none"/>
+<rect x="57.87" y="21.8" width="5.7" height="72.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text xml:space="preserve" x="60.72" y="67.4" text-anchor="middle" transform="rotate(-90 60.72 67.4)"><tspan>C-303</tspan></text>
+<rect x="39.82" y="82.6" width="6.08" height="11.4" fill="#e6e6e6" stroke="#000" stroke-width="0.35"/>
+<text xml:space="preserve" x="47.5" y="89.06" font-size="2.5"><tspan>E-301</tspan></text>
+<text xml:space="preserve" x="47.5" y="92.01" font-size="2.5"><tspan>platform</tspan></text>
+<rect x="14.55" y="93.715" width="3.8" height="0.295" fill="#000" stroke="#000" stroke-width="0.25"/>
+<rect x="15.785" y="93.24" width="1.33" height="0.475" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<rect x="16.222" y="91.91" width="0.456" height="1.33" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<rect x="31.65" y="93.715" width="3.8" height="0.295" fill="#000" stroke="#000" stroke-width="0.25"/>
+<rect x="32.885" y="93.24" width="1.33" height="0.475" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<rect x="33.322" y="91.91" width="0.456" height="1.33" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<rect x="16.26" y="90.96" width="17.86" height="1.14" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<circle cx="18.54" cy="92.575" r="0.95" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="21.2" cy="92.575" r="0.95" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="28.8" cy="92.575" r="0.95" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="31.46" cy="92.575" r="0.95" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<rect x="18.16" y="88.49" width="9.5" height="2.47" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="15.69" y="87.35" width="3.61" height="3.61" fill="#e6e6e6" stroke="#000" stroke-width="0.35"/>
+<rect x="27.66" y="87.54" width="2.47" height="3.42" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="25" y1="96.5" x2="25" y2="37" stroke="#000" stroke-width="0.2" stroke-dasharray="4 0.8 0.8 0.8"/>
+<text xml:space="preserve" x="25" y="35.8" text-anchor="middle" font-size="2.5"><tspan>slewing centre</tspan></text>
+<path d="M26.52,90.2 L60.72,3.609 L59.483,3.121 L24.223,89.293 Z" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<circle cx="26.52" cy="90.2" r="0.6" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<circle cx="60.72" cy="3.609" r="0.8" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text xml:space="preserve" x="40.735" y="40.76" text-anchor="middle" transform="rotate(-68.448 40.735 40.76)"><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">b</tspan><tspan dy="-0.6"> = 49 m (45.97 m needed)</tspan></text>
+<line x1="60.72" y1="4.409" x2="60.72" y2="11.35" stroke="#000" stroke-width="0.2"/>
+<rect x="59.82" y="11.35" width="1.8" height="2.85" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="60.72" y1="14.2" x2="60.72" y2="15.53" stroke="#000" stroke-width="0.3"/>
+<path d="M59.82,18.38 L60.72,15.53 L61.62,18.38" fill="none" stroke="#000" stroke-width="0.2"/>
+<rect x="60.12" y="18.38" width="1.2" height="1.52" fill="#e6e6e6" stroke="#000" stroke-width="0.3"/>
+<circle cx="60.72" cy="16.1" r="6.2" fill="none" stroke="#808080" stroke-width="0.2" stroke-dasharray="1.5 0.8"/>
+<line x1="64.37" y1="21.8" x2="68.8" y2="21.8" stroke="#000" stroke-width="0.15"/>
+<line x1="68" y1="94" x2="68" y2="21.8" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="67.2" y="57.9" text-anchor="middle" transform="rotate(-90 67.2 57.9)"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">ref</tspan><tspan dy="-0.6"> = 38.0 m (column top)</tspan></text>
+<line x1="62.42" y1="15.53" x2="73.8" y2="15.53" stroke="#000" stroke-width="0.15"/>
+<line x1="73" y1="94" x2="73" y2="15.53" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="72.2" y="54.765" text-anchor="middle" transform="rotate(-90 72.2 54.765)"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">hook</tspan><tspan dy="-0.6"> = 41.3 m</tspan></text>
+<line x1="61.92" y1="9.83" x2="78.8" y2="9.83" stroke="#000" stroke-width="0.15" stroke-dasharray="1.5 0.8"/>
+<line x1="78" y1="94" x2="78" y2="9.83" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="77.2" y="51.915" text-anchor="middle" transform="rotate(-90 77.2 51.915)"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">tip</tspan><tspan dy="-0.6"> = 44.3 m needed</tspan></text>
+<line x1="61.72" y1="3.609" x2="83.8" y2="3.609" stroke="#000" stroke-width="0.15"/>
+<line x1="83" y1="94" x2="83" y2="3.609" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="82.2" y="48.805" text-anchor="middle" transform="rotate(-90 82.2 48.805)"><tspan>47.6 m reached with the 49 m boom</tspan></text>
+<line x1="25.72" y1="90.2" x2="3.2" y2="90.2" stroke="#000" stroke-width="0.15"/>
+<line x1="4" y1="94" x2="4" y2="90.2" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="2.5" y="85.2"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">0</tspan><tspan dy="-0.6"> = 2.0 m</tspan></text>
+<line x1="4" y1="86" x2="4" y2="89.9" stroke="#000" stroke-width="0.15"/>
+<line x1="26.52" y1="90.2" x2="34.02" y2="90.2" stroke="#000" stroke-width="0.15"/>
+<path d="M32.52,90.2 A6,6 0 0 0 28.724,84.619" fill="none" stroke="#000" stroke-width="0.18"/>
+<line x1="31.481" y1="86.825" x2="41.12" y2="71.5" stroke="#000" stroke-width="0.18"/>
+<text xml:space="preserve" x="41.42" y="72.4"><tspan font-style="italic">θ</tspan><tspan dy="0.6" font-size="2.5">b</tspan><tspan dy="-0.6"> = 68.4°</tspan></text>
+<line x1="38.02" y1="94" x2="38.02" y2="82.6" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="37.22" y="85.7" text-anchor="middle" font-size="2.5" transform="rotate(-90 37.22 85.7)"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">obs</tspan><tspan dy="-0.6"> = 6.0 m</tspan></text>
+<line x1="39.42" y1="78.8" x2="46.3" y2="78.8" stroke="#000" stroke-width="0.15" stroke-dasharray="1.5 0.8"/>
+<line x1="46.7" y1="82.6" x2="48.5" y2="82.6" stroke="#000" stroke-width="0.15"/>
+<line x1="46.3" y1="78.8" x2="48.5" y2="78.8" stroke="#000" stroke-width="0.15"/>
+<line x1="47.7" y1="82.6" x2="47.7" y2="78.8" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="47.7" y1="78.6" x2="47.7" y2="77.2" stroke="#000" stroke-width="0.18"/>
+<rect x="40.92" y="74.13" width="13.156" height="3.12" fill="#fff"/>
+<text xml:space="preserve" x="41.42" y="76.6"><tspan font-style="italic">c</tspan><tspan dy="0.6" font-size="2.5">b</tspan><tspan dy="-0.6"> = 2.0 m</tspan></text>
+<line x1="39.82" y1="78.4" x2="39.82" y2="57.326" stroke="#000" stroke-width="0.15" stroke-dasharray="1.5 0.8"/>
+<circle cx="39.82" cy="56.526" r="0.35" fill="#000" stroke="none"/>
+<text xml:space="preserve" x="41.42" y="59.726" font-size="2.5"><tspan>boom underside</tspan></text>
+<text xml:space="preserve" x="41.42" y="62.626" font-size="2.5"><tspan>at </tspan><tspan font-style="italic">x</tspan><tspan dy="0.6" font-size="2.5">obs</tspan><tspan dy="-0.6">:</tspan></text>
+<text xml:space="preserve" x="41.42" y="65.526" font-size="2.5"><tspan>19.7 m</tspan></text>
+<line x1="26.52" y1="91" x2="26.52" y2="100.8" stroke="#000" stroke-width="0.15"/>
+<line x1="39.82" y1="95.4" x2="39.82" y2="100.8" stroke="#000" stroke-width="0.15"/>
+<line x1="26.52" y1="100" x2="39.82" y2="100" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<rect x="28.272" y="96.83" width="15.796" height="3.12" fill="#fff"/>
+<text xml:space="preserve" x="36.17" y="99.3" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="0.6" font-size="2.5">obs</tspan><tspan dy="-0.6"> = 7.0 m</tspan></text>
+<line x1="26.52" y1="100.5" x2="26.52" y2="105.8" stroke="#000" stroke-width="0.15"/>
+<line x1="60.72" y1="95.4" x2="60.72" y2="105.8" stroke="#000" stroke-width="0.15"/>
+<line x1="26.52" y1="105" x2="60.72" y2="105" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<rect x="28.612" y="101.83" width="36.015" height="3.12" fill="#fff"/>
+<text xml:space="preserve" x="46.62" y="104.3" text-anchor="middle"><tspan font-style="italic">R</tspan><tspan dy="0.6" font-size="2.5">f</tspan><tspan dy="-0.6"> = 18.0 m (pivot to boom tip)</tspan></text>
+<line x1="25" y1="97" x2="25" y2="110.8" stroke="#000" stroke-width="0.15"/>
+<line x1="60.72" y1="105.5" x2="60.72" y2="110.8" stroke="#000" stroke-width="0.15"/>
+<line x1="25" y1="110" x2="60.72" y2="110" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<rect x="24.803" y="106.83" width="42.114" height="3.12" fill="#fff"/>
+<text xml:space="preserve" x="45.86" y="109.3" text-anchor="middle"><tspan font-style="italic">R</tspan><tspan> = 18.0 m (slewing centre to hook)</tspan></text>
+<text xml:space="preserve" x="2" y="46" font-size="2.5"><tspan>Pivot offset from</tspan></text>
+<text xml:space="preserve" x="2" y="48.95" font-size="2.5"><tspan>slewing centre:</tspan></text>
+<text xml:space="preserve" x="2" y="51.9" font-size="2.5"><tspan>taken as zero in</tspan></text>
+<text xml:space="preserve" x="2" y="54.85" font-size="2.5"><tspan>the example</tspan></text>
+<text xml:space="preserve" x="2" y="57.8" font-size="2.5"><tspan>(drawn for clarity)</tspan></text>
+<line x1="10" y1="59.3" x2="26.22" y2="89.3" stroke="#000" stroke-width="0.18"/>
+<rect x="87" y="3" width="30.8" height="56" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<text xml:space="preserve" x="88.2" y="6.2" font-weight="bold" font-size="2.5"><tspan>Detail at the hook</tspan></text>
+<text xml:space="preserve" x="88.2" y="9.1" font-size="2.5"><tspan>(enlarged)</tspan></text>
+<line x1="65.12" y1="14.1" x2="87" y2="25" stroke="#808080" stroke-width="0.18"/>
+<path d="M87,51 L102.25,51 L102.25,59" fill="none" stroke="#000" stroke-width="0.35"/>
+<text xml:space="preserve" x="88.2" y="53.9" font-size="2.5"><tspan>column top,</tspan></text>
+<text xml:space="preserve" x="88.2" y="56.6" font-size="2.5"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">ref</tspan><tspan dy="-0.6">​</tspan></text>
+<rect x="94.4" y="42" width="3.2" height="4" fill="#e6e6e6" stroke="#000" stroke-width="0.35"/>
+<rect x="93.4" y="44.75" width="5.2" height="1.25" fill="#e6e6e6" stroke="#000" stroke-width="0.3"/>
+<path d="M94.4,42 L96,34.5 L97.6,42" fill="none" stroke="#000" stroke-width="0.25"/>
+<path d="M96,34.5 q-1.2,-0.1 -1.2,-1.0 M96,34.5 L96,31" fill="none" stroke="#000" stroke-width="0.35"/>
+<rect x="94.4" y="23" width="3.2" height="8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<circle cx="96" cy="27" r="1.1" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<line x1="96" y1="23" x2="96" y2="11.5" stroke="#000" stroke-width="0.2"/>
+<text xml:space="preserve" x="96.6" y="13.2" font-size="2.5"><tspan>to boom tip</tspan></text>
+<line x1="87.6" y1="19.5" x2="105" y2="19.5" stroke="#000" stroke-width="0.15" stroke-dasharray="1.5 0.8"/>
+<text xml:space="preserve" x="88" y="18.7" font-size="2.5"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">tip</tspan><tspan dy="-0.6"> needed</tspan></text>
+<line x1="98" y1="46" x2="104.2" y2="46" stroke="#000" stroke-width="0.15"/>
+<line x1="98" y1="42" x2="104.2" y2="42" stroke="#000" stroke-width="0.15"/>
+<line x1="98" y1="34.5" x2="104.2" y2="34.5" stroke="#000" stroke-width="0.15"/>
+<line x1="103.05" y1="51" x2="104.2" y2="51" stroke="#000" stroke-width="0.15"/>
+<line x1="103.4" y1="51" x2="103.4" y2="46" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="103.4" y1="46" x2="103.4" y2="42" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="103.4" y1="42" x2="103.4" y2="34.5" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="103.4" y1="34.5" x2="103.4" y2="19.5" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="104.2" y="49.4" font-size="2.5"><tspan font-style="italic">c</tspan><tspan dy="0.6" font-size="2.5">h</tspan><tspan dy="-0.6"> = 1.0 m</tspan></text>
+<text xml:space="preserve" x="104.2" y="44.9" font-size="2.5"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">p</tspan><tspan dy="-0.6"> = 0.8 m</tspan></text>
+<text xml:space="preserve" x="104.2" y="39.15" font-size="2.5"><tspan font-style="italic">h</tspan><tspan dy="0.6" font-size="2.5">r</tspan><tspan dy="-0.6"> = 1.5 m</tspan></text>
+<text xml:space="preserve" x="104.2" y="27.9" font-size="2.5"><tspan font-style="italic">a</tspan><tspan dy="0.6" font-size="2.5">hb</tspan><tspan dy="-0.6"> = 3.0 m</tspan></text>
+<text xml:space="preserve" x="104.2" y="30.8" font-size="2.5"><tspan>200 t class</tspan></text>
+<text xml:space="preserve" x="93.2" y="44.9" text-anchor="end" font-size="2.5"><tspan>part</tspan></text>
+<text xml:space="preserve" x="94.2" y="34.4" text-anchor="end" font-size="2.5"><tspan>hook</tspan></text>
+<text xml:space="preserve" x="2" y="113.5" font-style="italic" font-size="2.5"><tspan>Lift L3 (§4.5.3); heights above grade. Values illustrative.</tspan></text>
+<text xml:space="preserve" x="2" y="116.5" font-style="italic" font-size="2.5"><tspan>Straight boom; jib, luffing jib and boom deflection not shown.</tspan></text>
+<text xml:space="preserve" x="2" y="119.5" font-style="italic" font-size="2.5"><tspan>Radius measured from the slewing centre in the model.</tspan></text>
+</svg>

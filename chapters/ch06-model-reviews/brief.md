@@ -1,7 +1,7 @@
 # Ch. 6 — Model reviews at 30, 60 and 90%
 
 **Status:** Brief agreed (author, 2026-12-06)
-**Target length:** 15–20 A5 pages
+**Target length:** 24–28 A5 pages (raised for the 250–300-page handbook, EIC proposal 2026-12-07, author to confirm; was 15–20)
 **Template:** `VOICE.md` (full chapter template)
 
 ## Where we end up (the output)

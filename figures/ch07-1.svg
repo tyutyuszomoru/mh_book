@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="175mm" height="118mm" viewBox="0 0 175 118" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 7.1 Life cycle of the mechanical handling study</title>
+<rect x="0" y="0" width="175" height="118" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchk" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+</defs>
+<rect x="2" y="3" width="34" height="12" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="19" y="7.2" text-anchor="middle" font-weight="bold">before design</text>
+<rect x="36" y="3" width="50" height="12" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="61" y="7.2" text-anchor="middle" font-weight="bold">FEED and detailed design</text>
+<rect x="86" y="3" width="24.5" height="12" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="98.25" y="7.2" text-anchor="middle" font-weight="bold">construction</text>
+<rect x="110.5" y="3" width="21" height="12" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="121" y="7.2" text-anchor="middle" font-weight="bold">handover</text>
+<rect x="131.5" y="3" width="41.5" height="12" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="152.25" y="7.2" text-anchor="middle" font-weight="bold">operation (plant life)</text>
+<line x1="2" y1="16.6" x2="172.5" y2="16.6" stroke="#808080" stroke-width="0.2" marker-end="url(#arr)"/>
+<text x="128" y="19.6" text-anchor="end" font-style="italic" font-size="2.5" fill="#808080">time</text>
+<polygon points="43,10.2 44.6,11.8 43,13.4 41.4,11.8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="45.2" y="12.7" font-size="2.5">30%</text>
+<polygon points="55,10.2 56.6,11.8 55,13.4 53.4,11.8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="57.2" y="12.7" font-size="2.5">60%</text>
+<polygon points="73.5,10.2 75.1,11.8 73.5,13.4 71.9,11.8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="75.7" y="12.7" font-size="2.5">90%</text>
+<text x="133.5" y="12.7" font-size="2.5">shutdowns</text>
+<line x1="150" y1="9.8" x2="150" y2="13.8" stroke="#000" stroke-width="0.6"/>
+<line x1="156" y1="9.8" x2="156" y2="13.8" stroke="#000" stroke-width="0.6"/>
+<line x1="162" y1="9.8" x2="162" y2="13.8" stroke="#000" stroke-width="0.6"/>
+<line x1="168" y1="9.8" x2="168" y2="13.8" stroke="#000" stroke-width="0.6"/>
+<rect x="15.5" y="31" width="18.5" height="35" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="24.75" y="35" text-anchor="middle" font-weight="bold">1 Philosophy</text>
+<text x="24.75" y="38.3" text-anchor="middle">Mechanical</text>
+<text x="24.75" y="41.3" text-anchor="middle">Handling</text>
+<text x="24.75" y="44.3" text-anchor="middle">Philosophy,</text>
+<text x="24.75" y="47.3" text-anchor="middle">Rev A</text>
+<line x1="17" y1="53.3" x2="32.5" y2="53.3" stroke="#808080" stroke-width="0.15"/>
+<text x="24.75" y="56.3" text-anchor="middle" font-style="italic" font-size="2.5">held by EPC</text>
+<text x="24.75" y="59.1" text-anchor="middle" font-style="italic" font-size="2.5">contractor’s</text>
+<text x="24.75" y="61.9" text-anchor="middle" font-style="italic" font-size="2.5">ME; agreed by</text>
+<text x="24.75" y="64.7" text-anchor="middle" font-style="italic" font-size="2.5">client’s ME</text>
+<rect x="38" y="31" width="21" height="35" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="48.5" y="35" text-anchor="middle" font-weight="bold">2 Study</text>
+<text x="48.5" y="38.3" text-anchor="middle">lifting matrix</text>
+<text x="48.5" y="41.3" text-anchor="middle">and mechanical</text>
+<text x="48.5" y="44.3" text-anchor="middle">handling study;</text>
+<text x="48.5" y="47.3" text-anchor="middle">philosophy</text>
+<text x="48.5" y="50.3" text-anchor="middle">Rev B, Rev C</text>
+<line x1="39.5" y1="53.3" x2="57.5" y2="53.3" stroke="#808080" stroke-width="0.15"/>
+<text x="48.5" y="56.3" text-anchor="middle" font-style="italic" font-size="2.5">held by EPC</text>
+<text x="48.5" y="59.1" text-anchor="middle" font-style="italic" font-size="2.5">contractor’s ME;</text>
+<text x="48.5" y="61.9" text-anchor="middle" font-style="italic" font-size="2.5">settled with</text>
+<text x="48.5" y="64.7" text-anchor="middle" font-style="italic" font-size="2.5">client’s ME</text>
+<rect x="63" y="31" width="21" height="35" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="73.5" y="35" text-anchor="middle" font-weight="bold">3 As-planned</text>
+<text x="73.5" y="38.3" text-anchor="middle">as-planned</text>
+<text x="73.5" y="41.3" text-anchor="middle">mechanical</text>
+<text x="73.5" y="44.3" text-anchor="middle">handling study;</text>
+<text x="73.5" y="47.3" text-anchor="middle">philosophy</text>
+<text x="73.5" y="50.3" text-anchor="middle">Rev D;</text>
+<text x="73.5" y="53.3" text-anchor="middle">frozen baseline</text>
+<line x1="64.5" y1="61.7" x2="82.5" y2="61.7" stroke="#808080" stroke-width="0.15"/>
+<text x="73.5" y="64.7" text-anchor="middle" font-style="italic" font-size="2.5">held by ME</text>
+<rect x="88" y="31" width="20.5" height="35" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="98.25" y="35" text-anchor="middle" font-weight="bold">4 Construction</text>
+<text x="98.25" y="38.3" text-anchor="middle">MOC records</text>
+<text x="98.25" y="41.3" text-anchor="middle">checked</text>
+<text x="98.25" y="44.3" text-anchor="middle">against the</text>
+<text x="98.25" y="47.3" text-anchor="middle">as-planned</text>
+<text x="98.25" y="50.3" text-anchor="middle">study</text>
+<line x1="89.5" y1="56.1" x2="107" y2="56.1" stroke="#808080" stroke-width="0.15"/>
+<text x="98.25" y="59.1" text-anchor="middle" font-style="italic" font-size="2.5">held by</text>
+<text x="98.25" y="61.9" text-anchor="middle" font-style="italic" font-size="2.5">construction,</text>
+<text x="98.25" y="64.7" text-anchor="middle" font-style="italic" font-size="2.5">ME</text>
+<rect x="112" y="31" width="18" height="35" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="121" y="35" text-anchor="middle" font-weight="bold">5 As-built</text>
+<text x="121" y="38.3" text-anchor="middle">as-built</text>
+<text x="121" y="41.3" text-anchor="middle">mechanical</text>
+<text x="121" y="44.3" text-anchor="middle">handling</text>
+<text x="121" y="47.3" text-anchor="middle">study;</text>
+<text x="121" y="50.3" text-anchor="middle">deviation list</text>
+<text x="121" y="53.3" text-anchor="middle" font-style="italic" font-size="2.5">as-built review</text>
+<text x="121" y="56.3" text-anchor="middle" font-style="italic" font-size="2.5">(Chapter 6,</text>
+<text x="121" y="59.3" text-anchor="middle" font-style="italic" font-size="2.5">§6.4.10)</text>
+<line x1="113.5" y1="61.7" x2="128.5" y2="61.7" stroke="#808080" stroke-width="0.15"/>
+<text x="121" y="64.7" text-anchor="middle" font-style="italic" font-size="2.5">held by ME</text>
+<path d="M80.6,28.3 v-0.7 a0.9,0.9 0 0 1 1.8,0 v0.7" fill="none" stroke="#000" stroke-width="0.3"/>
+<rect x="80.2" y="28.3" width="2.6" height="2" fill="#000" stroke="none"/>
+<line x1="34" y1="48.5" x2="38" y2="48.5" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<line x1="59" y1="48.5" x2="63" y2="48.5" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<line x1="84" y1="48.5" x2="88" y2="48.5" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<line x1="108.5" y1="48.5" x2="112" y2="48.5" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<polygon points="108.85,43.9 111.65,43.9 110.6,45.6 110.6,47.1 109.9,47.1 109.9,45.6" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<text x="1.5" y="43.3" font-size="2.5">client’s</text>
+<text x="1.5" y="46.1" font-size="2.5">philosophy</text>
+<line x1="2" y1="48.5" x2="15.5" y2="48.5" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<line x1="43" y1="13.4" x2="43" y2="24" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<line x1="55" y1="13.4" x2="55" y2="24" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<line x1="73.5" y1="13.4" x2="73.5" y2="24" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<polyline points="73.5,24 24.75,24 24.75,31" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="26.25" y="27.2" font-style="italic" font-size="2.5">feedback register</text>
+<rect x="133.3" y="19.5" width="35.2" height="7.4" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="22.7" text-anchor="middle" font-weight="bold">6a Routine branch</text>
+<text x="150.9" y="25.6" text-anchor="middle" font-style="italic" font-size="2.5">held by maintenance planning</text>
+<rect x="133.3" y="29.1" width="35.2" height="5" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="32.7" text-anchor="middle">handling work instructions</text>
+<line x1="150.9" y1="26.9" x2="150.9" y2="29.1" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<rect x="133.3" y="36.3" width="35.2" height="5" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="39.9" text-anchor="middle">CMMS task lists</text>
+<line x1="150.9" y1="34.1" x2="150.9" y2="36.3" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<rect x="133.3" y="43.5" width="35.2" height="5" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="47.1" text-anchor="middle">work order</text>
+<line x1="150.9" y1="41.3" x2="150.9" y2="43.5" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<rect x="133.3" y="50.7" width="35.2" height="5" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="54.3" text-anchor="middle">maintenance operative</text>
+<line x1="150.9" y1="48.5" x2="150.9" y2="50.7" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<rect x="133.3" y="59.7" width="35.2" height="7.4" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="62.9" text-anchor="middle" font-weight="bold">6b Shutdown branch</text>
+<text x="150.9" y="65.8" text-anchor="middle" font-style="italic" font-size="2.5">held by ME</text>
+<rect x="133.3" y="69.3" width="35.2" height="8" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="72.9" text-anchor="middle">shutdown handling</text>
+<text x="150.9" y="75.9" text-anchor="middle">procedures</text>
+<line x1="150.9" y1="67.1" x2="150.9" y2="69.3" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<rect x="133.3" y="79.5" width="35.2" height="8" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="83.1" text-anchor="middle">shutdown project</text>
+<text x="150.9" y="86.1" text-anchor="middle">(input documents)</text>
+<line x1="150.9" y1="77.3" x2="150.9" y2="79.5" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<rect x="133.3" y="89.7" width="35.2" height="5" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="150.9" y="93.3" text-anchor="middle">shutdown plot plan</text>
+<line x1="150.9" y1="87.5" x2="150.9" y2="89.7" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<line x1="130" y1="48.5" x2="132" y2="48.5" stroke="#000" stroke-width="0.3"/>
+<polyline points="132,48.5 132,23.2 133.3,23.2" fill="none" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<polyline points="132,48.5 132,63.4 133.3,63.4" fill="none" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<polyline points="168.5,92.2 170.4,92.2 170.4,63.4 168.5,63.4" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<rect x="133.3" y="101.2" width="40.9" height="11.5" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="153.75" y="105" text-anchor="middle" font-weight="bold">7 Operation</text>
+<text x="153.75" y="108.2" text-anchor="middle">study updated through MOC</text>
+<text x="153.75" y="111.2" text-anchor="middle">and operating feedback</text>
+<text x="173.2" y="115.7" text-anchor="end" font-style="italic" font-size="2.5">held by ME</text>
+<text x="170" y="98.3" text-anchor="end" font-style="italic" font-size="2.5">revised after each shutdown</text>
+<line x1="136.3" y1="94.7" x2="136.3" y2="101.2" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<polyline points="168.5,53.2 172.6,53.2 172.6,101.2" fill="none" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<polyline points="133.3,104.7 127,104.7 127,66" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="125.8" y="97" text-anchor="end" font-style="italic" font-size="2.5">modifications,</text>
+<text x="125.8" y="99.8" text-anchor="end" font-style="italic" font-size="2.5">operating feedback</text>
+<line x1="133.3" y1="110.2" x2="2" y2="110.2" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="3" y="108.8" font-style="italic" font-size="2.5">next project’s philosophy, Rev A</text>
+<text x="4" y="73" font-weight="bold">Legend</text>
+<polygon points="5.6,74.7 7.2,76.3 5.6,77.9 4,76.3" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="9" y="77.2" font-size="2.5">model review (Chapter 6)</text>
+<polygon points="4.2,78.3 7,78.3 5.95,80 5.95,81.5 5.25,81.5 5.25,80" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<text x="9" y="80.8" font-size="2.5">MOC screening question (§7.5.4)</text>
+<path d="M4.7,82.8 v-0.7 a0.9,0.9 0 0 1 1.8,0 v0.7" fill="none" stroke="#000" stroke-width="0.3"/>
+<rect x="4.3" y="82.8" width="2.6" height="2" fill="#000" stroke="none"/>
+<text x="9" y="84.4" font-size="2.5">frozen baseline (as-planned study)</text>
+<line x1="5.6" y1="85.1" x2="5.6" y2="89.1" stroke="#000" stroke-width="0.6"/>
+<text x="9" y="88" font-size="2.5">shutdown</text>
+<line x1="3.7" y1="90.7" x2="7.6" y2="90.7" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="9" y="91.6" font-size="2.5">feedback and return loops</text>
+<text x="4" y="95.2" font-size="2.5">ME = maintenance engineering; held by = holder of the document</text>
+</svg>

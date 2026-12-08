@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="175mm" height="118mm" viewBox="0 0 175 118" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 4.1 Crane position sketch (onshore unit of §4.5, illustrative)</title>
+<rect x="0" y="0" width="175" height="118" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+</defs>
+<clipPath id="plan"><rect x="2" y="3" width="100" height="96"/></clipPath>
+<g clip-path="url(#plan)">
+<line x1="6" y1="3" x2="6" y2="99" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="26" y1="3" x2="26" y2="99" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="46" y1="3" x2="46" y2="99" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="66" y1="3" x2="66" y2="99" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="86" y1="3" x2="86" y2="99" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="2" y1="97" x2="102" y2="97" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="2" y1="77" x2="102" y2="77" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="2" y1="57" x2="102" y2="57" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="2" y1="37" x2="102" y2="37" stroke="#e6e6e6" stroke-width="0.15"/>
+<line x1="2" y1="17" x2="102" y2="17" stroke="#e6e6e6" stroke-width="0.15"/>
+<rect x="76" y="1" width="20" height="100" fill="#fff" stroke="none"/>
+<rect x="8" y="83" width="88" height="12" fill="#fff" stroke="none"/>
+<rect x="8" y="1" width="12" height="100" fill="#fff" stroke="none"/>
+<path d="M76,1 L76,83 L20,83 L20,1" fill="none" stroke="#000" stroke-width="0.3"/>
+<path d="M8,1 L8,101" fill="none" stroke="#000" stroke-width="0.3"/>
+<path d="M20,101 L20,95 L76,95 L76,101" fill="none" stroke="#000" stroke-width="0.3"/>
+<line x1="96" y1="1" x2="96" y2="101" stroke="#000" stroke-width="0.3"/>
+<line x1="22" y1="32" x2="22" y2="82" stroke="#808080" stroke-width="0.2" stroke-dasharray="4 0.8 0.8 0.8"/>
+<rect x="62" y="75" width="14" height="8" fill="#e6e6e6" stroke="#808080" stroke-width="0.2"/>
+<path d="M68.212,72.408 L69.192,45.212 L74.188,45.392 L73.208,72.588 Z" fill="#dde7f0" stroke="none"/>
+<path d="M71.1,72.5 L71.1,46.9 L76.1,46.9 L76.1,72.5 Z" fill="#dde7f0" stroke="none"/>
+<path d="M47.467,65.275 L68.725,45.467 L72.133,49.125 L50.875,68.933 Z" fill="#dde7f0" stroke="none"/>
+<path d="M43.672,36.177 L71.423,40.072 L70.728,45.023 L42.977,41.128 Z" fill="#dde7f0" stroke="none"/>
+<path d="M61.553,64.199 L70.801,40.953 L75.447,42.801 L66.199,66.047 Z" fill="#dde7f0" stroke="none"/>
+<rect x="76" y="42" width="20" height="30" fill="#dde7f0" stroke="#4a6f8f" stroke-width="0.25" stroke-dasharray="1.5 0.8"/>
+<rect x="0" y="19" width="104" height="12" fill="url(#hatch)" stroke="#000" stroke-width="0.35"/>
+<line x1="60" y1="96" x2="60" y2="73" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<line x1="64.4" y1="84.6" x2="64.4" y2="81.4" stroke="#000" stroke-width="0.5"/>
+<line x1="69.6" y1="84.6" x2="69.6" y2="81.4" stroke="#000" stroke-width="0.5"/>
+<line x1="64.4" y1="83" x2="69.6" y2="83" stroke="#000" stroke-width="0.2" stroke-dasharray="1 0.6"/>
+<path d="M84.431,39.068 A18,18 0 0 0 84.431,74.932" fill="none" stroke="#4a6f8f" stroke-width="0.22"/>
+<path d="M84.257,37.076 A20,20 0 0 0 84.257,76.924" fill="none" stroke="#4a6f8f" stroke-width="0.22"/>
+<path d="M84.083,35.084 A22,22 0 0 0 84.083,78.916" fill="none" stroke="#4a6f8f" stroke-width="0.22"/>
+<path d="M82.862,21.137 A36,36 0 0 0 82.862,92.863" fill="none" stroke="#4a6f8f" stroke-width="0.22"/>
+<path d="M82.165,13.167 A44,44 0 0 0 82.165,100.833" fill="none" stroke="#4a6f8f" stroke-width="0.22"/>
+<line x1="72" y1="84" x2="70.8" y2="70" stroke="#808080" stroke-width="0.2" stroke-dasharray="3 0.6 0.6 0.6"/>
+<line x1="72" y1="84" x2="51" y2="65.4" stroke="#808080" stroke-width="0.2" stroke-dasharray="3 0.6 0.6 0.6"/>
+<line x1="72" y1="84" x2="45.8" y2="39" stroke="#808080" stroke-width="0.2" stroke-dasharray="3 0.6 0.6 0.6"/>
+<line x1="72" y1="84" x2="73.6" y2="70" stroke="#808080" stroke-width="0.2" stroke-dasharray="3 0.6 0.6 0.6"/>
+<line x1="14" y1="55.8" x2="45.8" y2="39" stroke="#808080" stroke-width="0.2" stroke-dasharray="3 0.6 0.6 0.6"/>
+<line x1="86" y1="57" x2="51" y2="65.4" stroke="#4a6f8f" stroke-width="0.2" stroke-dasharray="1 0.6"/>
+<line x1="86" y1="57" x2="62" y2="8.6" stroke="#808080" stroke-width="0.25" stroke-dasharray="1.5 0.8"/>
+<rect x="59" y="68.6" width="13.6" height="2.8" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="72.6" y="68.9" width="1.8" height="2.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="56" y="61.4" width="10.2" height="2.8" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="66.2" y="61.7" width="1.8" height="2.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="54" y="7.2" width="14.2" height="2.8" rx="0.6" fill="#fff" stroke="#808080" stroke-width="0.35"/>
+<rect x="68.2" y="7.5" width="1.8" height="2.2" fill="#fff" stroke="#808080" stroke-width="0.35"/>
+<line x1="53.2" y1="5.8" x2="70.8" y2="11.4" stroke="#808080" stroke-width="0.35"/>
+<line x1="53.2" y1="11.4" x2="70.8" y2="5.8" stroke="#808080" stroke-width="0.35"/>
+<circle cx="48.8" cy="65.4" r="2.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="30" y="36" width="24" height="9" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<line x1="38" y1="45" x2="38" y2="36" stroke="#808080" stroke-width="0.2"/>
+<line x1="46" y1="45" x2="46" y2="36" stroke="#808080" stroke-width="0.2"/>
+<rect x="70.8" y="59" width="3.2" height="2.4" fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="0.8 0.5"/>
+<rect x="67" y="40" width="8" height="11" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<line x1="70.8" y1="70" x2="71.6" y2="47.8" stroke="#000" stroke-width="0.35" marker-end="url(#arrb)"/>
+<line x1="73.6" y1="70" x2="73.6" y2="49.4" stroke="#000" stroke-width="0.35" marker-end="url(#arrb)"/>
+<line x1="51" y1="65.4" x2="68.6" y2="49" stroke="#000" stroke-width="0.35" marker-end="url(#arrb)"/>
+<line x1="45.8" y1="39" x2="68.6" y2="42.2" stroke="#000" stroke-width="0.35" marker-end="url(#arrb)"/>
+<line x1="64.8" y1="62.8" x2="72.2" y2="44.2" stroke="#000" stroke-width="0.35" marker-end="url(#arrb)"/>
+<circle cx="70.8" cy="70" r="0.55" fill="#000" stroke="none"/>
+<circle cx="73.6" cy="70" r="0.55" fill="#000" stroke="none"/>
+<circle cx="51" cy="65.4" r="0.55" fill="#000" stroke="none"/>
+<circle cx="45.8" cy="39" r="0.55" fill="#000" stroke="none"/>
+<circle cx="64.8" cy="62.8" r="0.55" fill="#000" stroke="none"/>
+<circle cx="62" cy="8.6" r="0.55" fill="#808080" stroke="none"/>
+<circle cx="86" cy="57" r="10" fill="#fff" stroke="#000" stroke-width="0.2" stroke-dasharray="1.5 0.8"/>
+<rect x="83" y="44" width="6" height="26" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="83" y1="66" x2="77.5" y2="66" stroke="#000" stroke-width="0.3"/>
+<rect x="75.5" y="64" width="4" height="4" fill="#808080" stroke="#000" stroke-width="0.2"/>
+<line x1="83" y1="48" x2="77.5" y2="48" stroke="#000" stroke-width="0.3"/>
+<rect x="75.5" y="46" width="4" height="4" fill="#808080" stroke="#000" stroke-width="0.2"/>
+<line x1="89" y1="66" x2="94.5" y2="66" stroke="#000" stroke-width="0.3"/>
+<rect x="92.5" y="64" width="4" height="4" fill="#808080" stroke="#000" stroke-width="0.2"/>
+<line x1="89" y1="48" x2="94.5" y2="48" stroke="#000" stroke-width="0.3"/>
+<rect x="92.5" y="46" width="4" height="4" fill="#808080" stroke="#000" stroke-width="0.2"/>
+<rect x="77.5" y="48" width="17" height="18" fill="none" stroke="#4a6f8f" stroke-width="0.6"/>
+<circle cx="86" cy="57" r="3.6" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="84.4" y1="57" x2="87.6" y2="57" stroke="#000" stroke-width="0.2"/>
+<line x1="86" y1="58.6" x2="86" y2="55.4" stroke="#000" stroke-width="0.2"/>
+<line x1="76" y1="42" x2="96" y2="42" stroke="#000" stroke-width="0.9"/>
+<line x1="76" y1="42" x2="96" y2="42" stroke="#fff" stroke-width="0.5" stroke-dasharray="1 1"/>
+<line x1="76" y1="72" x2="96" y2="72" stroke="#000" stroke-width="0.9"/>
+<line x1="76" y1="72" x2="96" y2="72" stroke="#fff" stroke-width="0.5" stroke-dasharray="1 1"/>
+<rect x="63.5" y="75" width="17" height="18" fill="none" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 0.8"/>
+<rect x="5.5" y="46.8" width="17" height="18" fill="none" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 0.8"/>
+<line x1="71" y1="84" x2="73" y2="84" stroke="#000" stroke-width="0.25"/>
+<line x1="72" y1="83" x2="72" y2="85" stroke="#000" stroke-width="0.25"/>
+<line x1="13" y1="55.8" x2="15" y2="55.8" stroke="#000" stroke-width="0.25"/>
+<line x1="14" y1="54.8" x2="14" y2="56.8" stroke="#000" stroke-width="0.25"/>
+<path d="M91,73 L91,89 L24,89" fill="none" stroke="#000" stroke-width="0.4" marker-end="url(#arr)"/>
+</g>
+<rect x="2" y="3" width="100" height="96" fill="none" stroke="#000" stroke-width="0.25"/>
+<text xml:space="preserve" x="91.2" y="11" text-anchor="middle" font-size="2.5" transform="rotate(-90 91.2 11)"><tspan>main road</tspan></text>
+<text xml:space="preserve" x="15.2" y="78" text-anchor="middle" font-size="2.5" transform="rotate(-90 15.2 78)"><tspan>west road</tspan></text>
+<rect x="11.92" y="23.43" width="52.16" height="3.12" fill="#fff"/>
+<text xml:space="preserve" x="38" y="25.9" text-anchor="middle"><tspan>Main pipe rack, live at shutdown: no-lift zone</tspan></text>
+<rect x="45.5" y="84.525" width="12.814" height="3" fill="#fff"/>
+<text xml:space="preserve" x="46" y="86.9" font-size="2.5"><tspan>south road</tspan></text>
+<rect x="23.5" y="90.725" width="41.856" height="3" fill="#fff"/>
+<text xml:space="preserve" x="24" y="93.1" font-size="2.5"><tspan>emergency access by the south road</tspan></text>
+<rect x="52.954" y="11.725" width="18.091" height="3" fill="#fff"/>
+<text xml:space="preserve" x="62" y="14.1" text-anchor="middle" font-size="2.5" fill="#808080"><tspan>E-307 (original)</tspan></text>
+<rect x="50.829" y="68.525" width="7.671" height="3" fill="#fff"/>
+<text xml:space="preserve" x="58" y="70.9" text-anchor="end" font-size="2.5"><tspan>E-301</tspan></text>
+<rect x="37.785" y="52.125" width="20.315" height="3" fill="#fff"/>
+<text xml:space="preserve" x="57.6" y="54.5" text-anchor="end" font-size="2.5"><tspan>E-307 (relocated)</tspan></text>
+<line x1="56.8" y1="54.6" x2="57.6" y2="61.2" stroke="#000" stroke-width="0.18"/>
+<text xml:space="preserve" x="45.6" y="63.8" text-anchor="end" font-size="2.5"><tspan>C-303,</tspan></text>
+<text xml:space="preserve" x="45.6" y="66.75" text-anchor="end" font-size="2.5"><tspan>top 38 m</tspan></text>
+<rect x="28.575" y="33.225" width="26.85" height="3" fill="#fff"/>
+<text xml:space="preserve" x="42" y="35.6" text-anchor="middle" font-size="2.5"><tspan>A-305, bundles at 12 m</tspan></text>
+<rect x="38.995" y="74.725" width="13.505" height="3" fill="#fff"/>
+<text xml:space="preserve" x="52" y="77.1" text-anchor="end" font-size="2.5"><tspan>P2: culvert,</tspan></text>
+<rect x="35.8" y="77.675" width="16.7" height="3" fill="#fff"/>
+<text xml:space="preserve" x="52" y="80.05" text-anchor="end" font-size="2.5"><tspan>firewater main</tspan></text>
+<rect x="22.7" y="36.225" width="16.286" height="3" fill="#fff"/>
+<text xml:space="preserve" x="23.2" y="38.6" font-size="2.5"><tspan>P3: west road</tspan></text>
+<rect x="22.7" y="39.175" width="16.425" height="3" fill="#fff"/>
+<text xml:space="preserve" x="23.2" y="41.55" font-size="2.5"><tspan>partly blocked</tspan></text>
+<rect x="62.856" y="36.325" width="16.288" height="3" fill="#fff"/>
+<text xml:space="preserve" x="71" y="38.7" text-anchor="middle" font-size="2.5"><tspan>laydown zone</tspan></text>
+<text xml:space="preserve" x="73.6" y="83" font-weight="bold" font-size="2.5"><tspan>P2</tspan></text>
+<text xml:space="preserve" x="15.2" y="59.2" font-weight="bold" font-size="2.5"><tspan>P3</tspan></text>
+<rect x="66.641" y="71.025" width="4.059" height="3" fill="#fff"/>
+<text xml:space="preserve" x="70.2" y="73.4" text-anchor="end" font-weight="bold" font-size="2.5"><tspan>L1</tspan></text>
+<rect x="73.7" y="71.025" width="4.059" height="3" fill="#fff"/>
+<text xml:space="preserve" x="74.2" y="73.4" font-weight="bold" font-size="2.5"><tspan>L2</tspan></text>
+<rect x="48.971" y="59.625" width="4.059" height="3" fill="#fff"/>
+<text xml:space="preserve" x="51" y="62" text-anchor="middle" font-weight="bold" font-size="2.5"><tspan>L3</tspan></text>
+<rect x="41.241" y="37.625" width="4.059" height="3" fill="#fff"/>
+<text xml:space="preserve" x="44.8" y="40" text-anchor="end" font-weight="bold" font-size="2.5"><tspan>L4</tspan></text>
+<rect x="62.771" y="63.425" width="4.059" height="3" fill="#fff"/>
+<text xml:space="preserve" x="64.8" y="65.8" text-anchor="middle" font-weight="bold" font-size="2.5"><tspan>L5</tspan></text>
+<text xml:space="preserve" x="71.6" y="9.5" font-weight="bold" font-size="2.5" fill="#808080"><tspan>L5</tspan></text>
+<rect x="61.791" y="76.387" width="6.558" height="3" fill="#fff"/>
+<text xml:space="preserve" x="65.07" y="78.762" text-anchor="middle" font-size="2.5" fill="#404040"><tspan>14 m</tspan></text>
+<rect x="47.761" y="46.525" width="6.558" height="3" fill="#fff"/>
+<text xml:space="preserve" x="51.04" y="48.9" text-anchor="middle" font-size="2.5" fill="#404040"><tspan>26 m</tspan></text>
+<rect x="25.031" y="46.765" width="6.558" height="3" fill="#fff"/>
+<text xml:space="preserve" x="28.31" y="49.14" text-anchor="middle" font-size="2.5" fill="#404040"><tspan>18 m</tspan></text>
+<rect x="68.876" y="76.225" width="5.168" height="3" fill="#fff"/>
+<text xml:space="preserve" x="71.46" y="78.6" text-anchor="middle" font-size="2.5" fill="#404040"><tspan>7 m</tspan></text>
+<rect x="54.62" y="76.174" width="3.781" height="3" fill="#fff"/>
+<text xml:space="preserve" x="56.511" y="78.549" text-anchor="middle" font-size="2.5" fill="#4a6f8f"><tspan>18</tspan></text>
+<rect x="42.763" y="70.574" width="3.781" height="3" fill="#fff"/>
+<text xml:space="preserve" x="44.654" y="72.949" text-anchor="middle" font-size="2.5" fill="#4a6f8f"><tspan>22</tspan></text>
+<line x1="82.874" y1="39.273" x2="91.2" y2="39.8" stroke="#4a6f8f" stroke-width="0.18"/>
+<rect x="91.3" y="38.325" width="2.39" height="3" fill="#fff"/>
+<text xml:space="preserve" x="91.8" y="40.7" font-size="2.5" fill="#4a6f8f"><tspan>9</tspan></text>
+<line x1="82.527" y1="37.304" x2="91.2" y2="36.8" stroke="#4a6f8f" stroke-width="0.18"/>
+<rect x="91.3" y="35.325" width="3.781" height="3" fill="#fff"/>
+<text xml:space="preserve" x="91.8" y="37.7" font-size="2.5" fill="#4a6f8f"><tspan>10</tspan></text>
+<line x1="82.18" y1="35.334" x2="91.2" y2="33.8" stroke="#4a6f8f" stroke-width="0.18"/>
+<rect x="91.3" y="32.325" width="3.595" height="3" fill="#fff"/>
+<text xml:space="preserve" x="91.8" y="34.7" font-size="2.5" fill="#4a6f8f"><tspan>11</tspan></text>
+<rect x="90.802" y="73.83" width="4.498" height="3.12" fill="#fff"/>
+<text xml:space="preserve" x="94.8" y="76.3" text-anchor="end" font-weight="bold"><tspan>P1</tspan></text>
+<text xml:space="preserve" x="52" y="6.6" text-anchor="end" font-size="2.5" fill="#404040"><tspan>Original E-307: 27 m from P1:</tspan></text>
+<text xml:space="preserve" x="52" y="9.55" text-anchor="end" font-size="2.5" fill="#404040"><tspan>within the chart (78%), but</tspan></text>
+<text xml:space="preserve" x="52" y="12.5" text-anchor="end" font-size="2.5" fill="#404040"><tspan>over the live rack: fails</tspan></text>
+<text xml:space="preserve" x="52" y="15.45" text-anchor="end" font-size="2.5" fill="#404040"><tspan>the safety gate</tspan></text>
+<path d="M108,4.5 L106.4,10.5 L108,9.2 L109.6,10.5 Z" fill="#000" stroke="#000" stroke-width="0.25"/>
+<text xml:space="preserve" x="108" y="3.7" text-anchor="middle" font-weight="bold" font-size="2.5"><tspan>N</tspan></text>
+<rect x="115" y="7" width="10" height="1.2" fill="#000" stroke="#000" stroke-width="0.2"/>
+<rect x="125" y="7" width="10" height="1.2" fill="#fff" stroke="#000" stroke-width="0.2"/>
+<text xml:space="preserve" x="115" y="6.1" text-anchor="middle" font-size="2.5"><tspan>0</tspan></text>
+<text xml:space="preserve" x="125" y="6.1" text-anchor="middle" font-size="2.5"><tspan>5</tspan></text>
+<text xml:space="preserve" x="135" y="6.1" font-size="2.5"><tspan>10 m</tspan></text>
+<text xml:space="preserve" x="115" y="11.2" font-size="2.5"><tspan>scale 1:500 at printed size; grid 10 m</tspan></text>
+<text xml:space="preserve" x="106" y="17" font-weight="bold" font-size="2.5"><tspan>Lift</tspan></text>
+<text xml:space="preserve" x="113.5" y="17" font-weight="bold" font-size="2.5"><tspan>P1: radius (chart) / boom</tspan></text>
+<text xml:space="preserve" x="144" y="17" font-weight="bold" font-size="2.5"><tspan>P2</tspan></text>
+<text xml:space="preserve" x="159" y="17" font-weight="bold" font-size="2.5"><tspan>P3</tspan></text>
+<line x1="106" y1="18" x2="173" y2="18" stroke="#000" stroke-width="0.2"/>
+<text xml:space="preserve" x="106" y="21" font-weight="bold" font-size="2.5"><tspan>L1</tspan></text>
+<text xml:space="preserve" x="113.5" y="21" font-size="2.5"><tspan>10 m (10 m) / 41 m</tspan></text>
+<text xml:space="preserve" x="144" y="21" font-size="2.5"><tspan>7 m (8 m)</tspan></text>
+<text xml:space="preserve" x="159" y="21" font-size="2.5"><tspan>–</tspan></text>
+<text xml:space="preserve" x="106" y="24.1" font-weight="bold" font-size="2.5"><tspan>L2</tspan></text>
+<text xml:space="preserve" x="113.5" y="24.1" font-size="2.5"><tspan>9 m (10 m) / 41 m</tspan></text>
+<text xml:space="preserve" x="144" y="24.1" font-size="2.5"><tspan>7 m (8 m)</tspan></text>
+<text xml:space="preserve" x="159" y="24.1" font-size="2.5"><tspan>–</tspan></text>
+<text xml:space="preserve" x="106" y="27.2" font-weight="bold" font-size="2.5"><tspan>L3</tspan></text>
+<text xml:space="preserve" x="113.5" y="27.2" font-size="2.5"><tspan>18 m (20 m) / 49 m</tspan></text>
+<text xml:space="preserve" x="144" y="27.2" font-size="2.5"><tspan>14 m (16 m)</tspan></text>
+<text xml:space="preserve" x="159" y="27.2" font-size="2.5"><tspan>–</tspan></text>
+<text xml:space="preserve" x="106" y="30.3" font-weight="bold" font-size="2.5"><tspan>L4</tspan></text>
+<text xml:space="preserve" x="113.5" y="30.3" font-size="2.5"><tspan>22 m (24 m) / 41 m *</tspan></text>
+<text xml:space="preserve" x="144" y="30.3" font-size="2.5"><tspan>26 m (28 m)</tspan></text>
+<text xml:space="preserve" x="159" y="30.3" font-size="2.5"><tspan>18 m (20 m)</tspan></text>
+<text xml:space="preserve" x="106" y="33.4" font-weight="bold" font-size="2.5"><tspan>L5</tspan></text>
+<text xml:space="preserve" x="113.5" y="33.4" font-size="2.5"><tspan>11 m (12 m) / 41 m</tspan></text>
+<text xml:space="preserve" x="144" y="33.4" font-size="2.5"><tspan>fails gate</tspan></text>
+<text xml:space="preserve" x="159" y="33.4" font-size="2.5"><tspan>–</tspan></text>
+<line x1="106" y1="35" x2="173" y2="35" stroke="#000" stroke-width="0.2"/>
+<text xml:space="preserve" x="106" y="38.2" font-size="2.5"><tspan>Radii from Table 4.8; P1 booms of the 200 t class</tspan></text>
+<text xml:space="preserve" x="106" y="41.05" font-size="2.5"><tspan>(Table 4.1). L5 after the move of E-307.</tspan></text>
+<text xml:space="preserve" x="106" y="43.9" font-size="2.5"><tspan>* L4: crane class set by radius; ≤ 20 m would</tspan></text>
+<text xml:space="preserve" x="106" y="46.75" font-size="2.5"><tspan>allow 100 t class</tspan></text>
+<text xml:space="preserve" x="106" y="52" font-weight="bold"><tspan>Legend</tspan></text>
+<rect x="106" y="54.6" width="8" height="2.6" fill="none" stroke="#4a6f8f" stroke-width="0.6"/>
+<text xml:space="preserve" x="116" y="56.8" font-size="2.5"><tspan>selected position, outrigger footprint</tspan></text>
+<rect x="106" y="58.15" width="8" height="2.6" fill="none" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 0.8"/>
+<text xml:space="preserve" x="116" y="60.35" font-size="2.5"><tspan>candidate position, not selected</tspan></text>
+<rect x="109" y="62" width="2" height="2" fill="#808080" stroke="#000" stroke-width="0.2"/>
+<text xml:space="preserve" x="116" y="63.9" font-size="2.5"><tspan>mat under an outrigger float</tspan></text>
+<path d="M106,67.65 A6,6 0 0 1 114,67.65" fill="none" stroke="#000" stroke-width="0.2" stroke-dasharray="1.5 0.8"/>
+<text xml:space="preserve" x="116" y="67.45" font-size="2.5"><tspan>tail swing</tspan></text>
+<path d="M106,71.2 A9,9 0 0 1 114,71.2" fill="none" stroke="#4a6f8f" stroke-width="0.22"/>
+<text xml:space="preserve" x="116" y="71" font-size="2.5"><tspan>radius from P1, m</tspan></text>
+<line x1="106" y1="73.65" x2="114" y2="73.65" stroke="#808080" stroke-width="0.2" stroke-dasharray="3 0.6 0.6 0.6"/>
+<text xml:space="preserve" x="116" y="74.55" font-size="2.5"><tspan>radius from P2 or P3</tspan></text>
+<rect x="106" y="75.9" width="8" height="2.6" fill="#dde7f0" stroke="none"/>
+<line x1="106.5" y1="77.2" x2="113.5" y2="77.2" stroke="#000" stroke-width="0.35" marker-end="url(#arrb)"/>
+<text xml:space="preserve" x="116" y="78.1" font-size="2.5"><tspan>hook path and exclusion zone</tspan></text>
+<rect x="106" y="79.45" width="8" height="2.6" fill="url(#hatch)" stroke="#000" stroke-width="0.35"/>
+<text xml:space="preserve" x="116" y="81.65" font-size="2.5"><tspan>no-lift zone (live pipe rack)</tspan></text>
+<rect x="108.4" y="83.7" width="3.2" height="1.2" fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="0.8 0.5"/>
+<text xml:space="preserve" x="116" y="85.2" font-size="2.5"><tspan>E-301 platform, 6.0 m (on line P1–L3)</tspan></text>
+<line x1="106" y1="87.85" x2="114" y2="87.85" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<text xml:space="preserve" x="116" y="88.75" font-size="2.5"><tspan>buried firewater main</tspan></text>
+<line x1="108.5" y1="90.6" x2="108.5" y2="92.2" stroke="#000" stroke-width="0.5"/>
+<line x1="111.5" y1="90.6" x2="111.5" y2="92.2" stroke="#000" stroke-width="0.5"/>
+<text xml:space="preserve" x="116" y="92.3" font-size="2.5"><tspan>culvert</tspan></text>
+<line x1="106" y1="94.95" x2="114" y2="94.95" stroke="#000" stroke-width="0.9"/>
+<line x1="106" y1="94.95" x2="114" y2="94.95" stroke="#fff" stroke-width="0.5" stroke-dasharray="1 1"/>
+<text xml:space="preserve" x="116" y="95.85" font-size="2.5"><tspan>main road closed</tspan></text>
+<rect x="105" y="101" width="68" height="15.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text xml:space="preserve" x="106.5" y="104.6" font-weight="bold"><tspan>Preliminary lifting capacity calculation</tspan></text>
+<text xml:space="preserve" x="106.5" y="107.8" font-weight="bold"><tspan>— not a lifting plan</tspan></text>
+<line x1="105" y1="109.6" x2="173" y2="109.6" stroke="#000" stroke-width="0.25"/>
+<line x1="136" y1="109.6" x2="136" y2="116.5" stroke="#000" stroke-width="0.25"/>
+<line x1="154" y1="109.6" x2="154" y2="116.5" stroke="#000" stroke-width="0.25"/>
+<text xml:space="preserve" x="106.5" y="112.2" font-size="2.5" fill="#808080"><tspan>Stage</tspan></text>
+<text xml:space="preserve" x="106.5" y="115.2" font-size="2.5"><tspan>60% model review</tspan></text>
+<text xml:space="preserve" x="137.5" y="112.2" font-size="2.5" fill="#808080"><tspan>Revision</tspan></text>
+<text xml:space="preserve" x="155.5" y="112.2" font-size="2.5" fill="#808080"><tspan>Values</tspan></text>
+<text xml:space="preserve" x="155.5" y="115.2" font-size="2.5"><tspan>illustrative</tspan></text>
+<text xml:space="preserve" x="2" y="103.5" font-size="2.5"><tspan>Plan, north up; coordinates in m from the P1 slewing centre.</tspan></text>
+<text xml:space="preserve" x="2" y="106.5" font-size="2.5"><tspan>200 t class at P1: outrigger base about 8.5 m × 9 m, mats 2.0 m × 2.0 m.</tspan></text>
+</svg>

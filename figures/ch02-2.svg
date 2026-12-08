@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="175mm" height="118mm" viewBox="0 0 175 118" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 2.2 Lifting matrix, extract (onshore pump and exchanger area, design stage)</title>
+<rect x="0" y="0" width="175" height="118" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><rect width="1" height="1" fill="#fff"/><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+</defs>
+<rect x="0" y="0.3" width="175" height="9.2" fill="#e6e6e6"/>
+<text x="0.5" y="3.05" font-weight="bold" font-size="2.5">Tag</text>
+<text x="12.1" y="3.05" font-weight="bold" font-size="2.5">Removable</text>
+<text x="12.1" y="5.75" font-weight="bold" font-size="2.5">equipment</text>
+<text x="12.1" y="8.45" font-weight="bold" font-size="2.5">part</text>
+<text x="30.1" y="3.05" font-weight="bold" font-size="2.5">Weight</text>
+<text x="30.1" y="5.75" font-weight="bold" font-size="2.5">to</text>
+<text x="30.1" y="8.45" font-weight="bold" font-size="2.5">consider</text>
+<text x="42.4" y="3.05" font-weight="bold" font-size="2.5">Removal</text>
+<text x="42.4" y="5.75" font-weight="bold" font-size="2.5">frequency</text>
+<text x="55.5" y="3.05" font-weight="bold" font-size="2.5">Zone</text>
+<text x="64.5" y="3.05" font-weight="bold" font-size="2.5">Routine /</text>
+<text x="64.5" y="5.75" font-weight="bold" font-size="2.5">shutdown</text>
+<text x="77.5" y="3.05" font-weight="bold" font-size="2.5">Site constraints</text>
+<text x="102.5" y="3.05" font-weight="bold" font-size="2.5">Selected</text>
+<text x="102.5" y="5.75" font-weight="bold" font-size="2.5">method</text>
+<text x="121.5" y="3.05" font-weight="bold" font-size="2.5">Conditions</text>
+<text x="158.5" y="3.05" font-weight="bold" font-size="2.5">Inspection</text>
+<text x="158.5" y="5.75" font-weight="bold" font-size="2.5">burden</text>
+<rect x="55" y="9.5" width="9" height="9.2" fill="#a9bfd3"/>
+<text x="0.5" y="12.25" font-weight="bold" font-size="2.5">F-202</text>
+<text x="12.1" y="12.25" font-size="2.5">Filter cover</text>
+<text x="30.1" y="12.25" font-size="2.5">60 kg</text>
+<text x="30.1" y="14.95" font-size="2.5">(vendor)</text>
+<text x="42.4" y="12.25" font-size="2.5">6 months</text>
+<text x="55.5" y="12.25" font-size="2.5">W3-F1</text>
+<text x="64.5" y="12.25" font-size="2.5">Routine</text>
+<text x="77.5" y="12.25" font-size="2.5">Grade access, no</text>
+<text x="77.5" y="14.95" font-size="2.5">steel above</text>
+<text x="102.5" y="12.25" font-size="2.5">C3 davit on</text>
+<text x="102.5" y="14.95" font-size="2.5">filter</text>
+<text x="121.5" y="12.25" font-size="2.5">Davit socket on vessel; swing</text>
+<text x="121.5" y="14.95" font-size="2.5">clear of inlet line</text>
+<text x="158.5" y="12.25" font-size="2.5">Davit and</text>
+<text x="158.5" y="14.95" font-size="2.5">hoist, periodic</text>
+<text x="158.5" y="17.65" font-size="2.5">examination</text>
+<rect x="55" y="18.7" width="9" height="6.5" fill="#e6e6e6"/>
+<text x="0.5" y="21.45" font-weight="bold" font-size="2.5">F-202</text>
+<text x="12.1" y="21.45" font-size="2.5">Filter element</text>
+<text x="30.1" y="21.45" font-size="2.5">15 kg</text>
+<text x="30.1" y="24.15" font-size="2.5">(vendor)</text>
+<text x="42.4" y="21.45" font-size="2.5">6 months</text>
+<text x="55.5" y="21.45" font-size="2.5">W1-F1</text>
+<text x="64.5" y="21.45" font-size="2.5">Routine</text>
+<text x="77.5" y="21.45" font-size="2.5">Element at 1.1 m</text>
+<text x="77.5" y="24.15" font-size="2.5">above grade</text>
+<text x="102.5" y="21.45" font-size="2.5">A1 manual</text>
+<text x="121.5" y="21.45" font-size="2.5">Lifting handle on element</text>
+<text x="158.5" y="21.45" font-size="2.5">None</text>
+<rect x="55" y="25.2" width="9" height="28.1" fill="#a9bfd3"/>
+<rect x="0" y="25.2" width="0.9" height="28.1" fill="#4a6f8f"/>
+<text x="1.1" y="27.95" font-weight="bold" font-size="2.5">P-201A</text>
+<text x="12.1" y="27.95" font-size="2.5">Pump motor</text>
+<text x="30.1" y="27.95" font-size="2.5">450 kg</text>
+<text x="30.1" y="30.65" font-size="2.5">(estimate)</text>
+<text x="42.4" y="27.95" font-size="2.5">2 years</text>
+<text x="55.5" y="27.95" font-size="2.5">W3-F2</text>
+<text x="64.5" y="27.95" font-size="2.5">Routine</text>
+<text x="77.5" y="27.95" font-size="2.5">Under pipe rack:</text>
+<text x="77.5" y="30.65" font-size="2.5">transverse beam of</text>
+<text x="77.5" y="33.35" font-size="2.5">lowest tier above</text>
+<text x="77.5" y="36.05" font-size="2.5">pump axis, underside</text>
+<text x="77.5" y="38.75" font-size="2.5">4.70 m above grade;</text>
+<text x="77.5" y="41.45" font-size="2.5">12 in line at 3.0 m</text>
+<text x="77.5" y="44.15" font-size="2.5">crosses travel path to</text>
+<text x="77.5" y="46.85" font-size="2.5">rack edge</text>
+<text x="102.5" y="27.95" font-size="2.5">C1 fixed lifting</text>
+<text x="102.5" y="30.65" font-size="2.5">point +</text>
+<text x="102.5" y="33.35" font-size="2.5">transport trolley</text>
+<text x="102.5" y="36.05" font-size="2.5" fill="#4a6f8f">▶ site overrules</text>
+<text x="102.5" y="38.75" font-size="2.5" fill="#4a6f8f">first rank</text>
+<text x="102.5" y="41.45" font-size="2.5" fill="#4a6f8f">(§2.5.3)</text>
+<text x="121.5" y="27.95" font-size="2.5">Padeye on that beam,</text>
+<text x="121.5" y="30.65" font-size="2.5">positioned so that each part</text>
+<text x="121.5" y="33.35" font-size="2.5">hangs plumb (one shared or</text>
+<text x="121.5" y="36.05" font-size="2.5">two; D16), rated for the heavier</text>
+<text x="121.5" y="38.75" font-size="2.5">part it serves together with the</text>
+<text x="121.5" y="41.45" font-size="2.5">hoist and the rigging, and not</text>
+<text x="121.5" y="44.15" font-size="2.5">below the hoist's rating</text>
+<text x="121.5" y="46.85" font-size="2.5">(Structural); Eq. 2.4: 2.75 m</text>
+<text x="121.5" y="49.55" font-size="2.5">needed, 4.30 m available; trolley</text>
+<text x="121.5" y="52.25" font-size="2.5">route to rack edge</text>
+<text x="158.5" y="27.95" font-size="2.5">Padeye,</text>
+<text x="158.5" y="30.65" font-size="2.5">periodic</text>
+<text x="158.5" y="33.35" font-size="2.5">examination</text>
+<rect x="55" y="53.3" width="9" height="11.9" fill="#dde7f0"/>
+<text x="0.5" y="56.05" font-weight="bold" font-size="2.5">P-201A</text>
+<text x="12.1" y="56.05" font-size="2.5">Pump bearing</text>
+<text x="12.1" y="58.75" font-size="2.5">housing and</text>
+<text x="12.1" y="61.45" font-size="2.5">rotor (back</text>
+<text x="12.1" y="64.15" font-size="2.5">pull-out)</text>
+<text x="30.1" y="56.05" font-size="2.5">700 kg</text>
+<text x="30.1" y="58.75" font-size="2.5">(estimate)</text>
+<text x="42.4" y="56.05" font-size="2.5">5 years</text>
+<text x="55.5" y="56.05" font-size="2.5">W3-F3</text>
+<text x="64.5" y="56.05" font-size="2.5">Routine</text>
+<text x="77.5" y="56.05" font-size="2.5">As above</text>
+<text x="102.5" y="56.05" font-size="2.5">C1 (the motor's</text>
+<text x="102.5" y="58.75" font-size="2.5">padeye, or a</text>
+<text x="102.5" y="61.45" font-size="2.5">second one;</text>
+<text x="102.5" y="64.15" font-size="2.5">D16) + trolley</text>
+<text x="121.5" y="56.05" font-size="2.5">Padeye rated for the heavier</text>
+<text x="121.5" y="58.75" font-size="2.5">part together with the hoist and</text>
+<text x="121.5" y="61.45" font-size="2.5">the rigging, and not below the</text>
+<text x="121.5" y="64.15" font-size="2.5">hoist's rating</text>
+<text x="158.5" y="56.05" font-size="2.5">Shared with</text>
+<text x="158.5" y="58.75" font-size="2.5">motor, or its</text>
+<text x="158.5" y="61.45" font-size="2.5">own padeye</text>
+<text x="158.5" y="64.15" font-size="2.5">(D16)</text>
+<rect x="55" y="65.2" width="9" height="20" fill="#dde7f0"/>
+<text x="0.5" y="67.95" font-weight="bold" font-size="2.5">FV-203</text>
+<text x="12.1" y="67.95" font-size="2.5">Control valve</text>
+<text x="12.1" y="70.65" font-size="2.5">6 in</text>
+<text x="30.1" y="67.95" font-size="2.5">180 kg</text>
+<text x="30.1" y="70.65" font-size="2.5">(estimate)</text>
+<text x="42.4" y="67.95" font-size="2.5">5 years</text>
+<text x="55.5" y="67.95" font-size="2.5">W3-F3</text>
+<text x="64.5" y="67.95" font-size="2.5">Routine</text>
+<text x="77.5" y="67.95" font-size="2.5">Platform steel 2.5 m</text>
+<text x="77.5" y="70.65" font-size="2.5">above valve</text>
+<text x="102.5" y="67.95" font-size="2.5">C1 fixed lifting</text>
+<text x="102.5" y="70.65" font-size="2.5">point and chain</text>
+<text x="102.5" y="73.35" font-size="2.5">hoist</text>
+<text x="121.5" y="67.95" font-size="2.5">Padeye on platform beam</text>
+<text x="121.5" y="70.65" font-size="2.5">above valve, rated for the load</text>
+<text x="121.5" y="73.35" font-size="2.5">together with the hoist and the</text>
+<text x="121.5" y="76.05" font-size="2.5">rigging, and not below the</text>
+<text x="121.5" y="78.75" font-size="2.5">hoist's rating (Structural);</text>
+<text x="121.5" y="81.45" font-size="2.5">two-point rigging (offset centre</text>
+<text x="121.5" y="84.15" font-size="2.5">of gravity)</text>
+<text x="158.5" y="67.95" font-size="2.5">Padeye,</text>
+<text x="158.5" y="70.65" font-size="2.5">periodic</text>
+<text x="158.5" y="73.35" font-size="2.5">examination</text>
+<rect x="55" y="85.2" width="9" height="9.2" fill="#a9bfd3"/>
+<text x="0.5" y="87.95" font-weight="bold" font-size="2.5">PSV-204</text>
+<text x="12.1" y="87.95" font-size="2.5">Safety valve</text>
+<text x="12.1" y="90.65" font-size="2.5">on platform at</text>
+<text x="12.1" y="93.35" font-size="2.5">12 m</text>
+<text x="30.1" y="87.95" font-size="2.5">95 kg</text>
+<text x="30.1" y="90.65" font-size="2.5">(vendor)</text>
+<text x="42.4" y="87.95" font-size="2.5">2 years</text>
+<text x="55.5" y="87.95" font-size="2.5">W3-F2</text>
+<text x="64.5" y="87.95" font-size="2.5">Routine</text>
+<text x="77.5" y="87.95" font-size="2.5">Platform edge, under</text>
+<text x="77.5" y="90.65" font-size="2.5">sky</text>
+<text x="102.5" y="87.95" font-size="2.5">C3 davit at</text>
+<text x="102.5" y="90.65" font-size="2.5">platform edge</text>
+<text x="121.5" y="87.95" font-size="2.5">Gate in the handrail; barriered</text>
+<text x="121.5" y="90.65" font-size="2.5">drop zone at grade</text>
+<text x="158.5" y="87.95" font-size="2.5">Davit and</text>
+<text x="158.5" y="90.65" font-size="2.5">hoist, periodic</text>
+<text x="158.5" y="93.35" font-size="2.5">examination</text>
+<rect x="0" y="94.4" width="175" height="6.5" fill="#f2f2f2"/>
+<rect x="55" y="94.4" width="9" height="6.5" fill="#dde7f0"/>
+<text x="0.5" y="97.15" font-weight="bold" font-size="2.5">E-205</text>
+<text x="12.1" y="97.15" font-size="2.5">Channel cover</text>
+<text x="30.1" y="97.15" font-size="2.5">1.2 t</text>
+<text x="30.1" y="99.85" font-size="2.5">(vendor)</text>
+<text x="42.4" y="97.15" font-size="2.5">Shutdown</text>
+<text x="55.5" y="97.15" font-size="2.5">W3-F4</text>
+<text x="64.5" y="97.15" font-size="2.5">Shutdown</text>
+<text x="77.5" y="97.15" font-size="2.5">Crane staging on</text>
+<text x="77.5" y="99.85" font-size="2.5">access road</text>
+<text x="102.5" y="97.15" font-size="2.5">D1 mobile</text>
+<text x="102.5" y="99.85" font-size="2.5">crane</text>
+<text x="121.5" y="97.15" font-size="2.5">Staging within working radius</text>
+<text x="121.5" y="99.85" font-size="2.5">(Ch. 4)</text>
+<text x="158.5" y="97.15" font-size="2.5">Crane</text>
+<text x="158.5" y="99.85" font-size="2.5">owner's</text>
+<rect x="0" y="100.9" width="175" height="11.9" fill="#f2f2f2"/>
+<rect x="55" y="100.9" width="9" height="11.9" fill="#b3b3b3"/>
+<text x="0.5" y="103.65" font-weight="bold" font-size="2.5">E-205</text>
+<text x="12.1" y="103.65" font-size="2.5">Tube bundle</text>
+<text x="30.1" y="103.65" font-size="2.5">9 t</text>
+<text x="30.1" y="106.35" font-size="2.5">(vendor)</text>
+<text x="42.4" y="103.65" font-size="2.5">Shutdown</text>
+<text x="55.5" y="103.65" font-size="2.5">W6-F4</text>
+<text x="64.5" y="103.65" font-size="2.5">Shutdown</text>
+<text x="77.5" y="103.65" font-size="2.5">Pull space 8.7 m</text>
+<text x="77.5" y="106.35" font-size="2.5">(Chapter 8, Eq. 8.1),</text>
+<text x="77.5" y="109.05" font-size="2.5">crane staging on</text>
+<text x="77.5" y="111.75" font-size="2.5">road</text>
+<text x="102.5" y="103.65" font-size="2.5">D1 mobile</text>
+<text x="102.5" y="106.35" font-size="2.5">crane + bundle</text>
+<text x="102.5" y="109.05" font-size="2.5">extractor</text>
+<text x="121.5" y="103.65" font-size="2.5">Pull space kept clear; staging</text>
+<text x="121.5" y="106.35" font-size="2.5">(Ch. 4)</text>
+<text x="158.5" y="103.65" font-size="2.5">Crane</text>
+<text x="158.5" y="106.35" font-size="2.5">owner's</text>
+<line x1="0" y1="0.3" x2="175" y2="0.3" stroke="#000" stroke-width="0.35"/>
+<line x1="0" y1="9.5" x2="175" y2="9.5" stroke="#000" stroke-width="0.35"/>
+<line x1="0" y1="18.7" x2="175" y2="18.7" stroke="#808080" stroke-width="0.15"/>
+<line x1="0" y1="25.2" x2="175" y2="25.2" stroke="#808080" stroke-width="0.15"/>
+<line x1="0" y1="53.3" x2="175" y2="53.3" stroke="#808080" stroke-width="0.15"/>
+<line x1="0" y1="65.2" x2="175" y2="65.2" stroke="#808080" stroke-width="0.15"/>
+<line x1="0" y1="85.2" x2="175" y2="85.2" stroke="#808080" stroke-width="0.15"/>
+<line x1="0" y1="94.4" x2="175" y2="94.4" stroke="#808080" stroke-width="0.15"/>
+<line x1="0" y1="100.9" x2="175" y2="100.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="0" y1="112.8" x2="175" y2="112.8" stroke="#000" stroke-width="0.35"/>
+<line x1="11.6" y1="0.3" x2="11.6" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="29.6" y1="0.3" x2="29.6" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="41.9" y1="0.3" x2="41.9" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="55" y1="0.3" x2="55" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="64" y1="0.3" x2="64" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="77" y1="0.3" x2="77" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="102" y1="0.3" x2="102" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="121" y1="0.3" x2="121" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<line x1="158" y1="0.3" x2="158" y2="112.8" stroke="#808080" stroke-width="0.15"/>
+<text x="0" y="116.2" font-style="italic" font-size="2.5">Values illustrative. “Estimate” and “vendor” mark the source of each weight. Zone cells shaded as in Figure 2.1; shutdown rows on a grey tint.</text>
+</svg>

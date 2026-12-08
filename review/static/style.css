@@ -232,3 +232,19 @@ button, select, textarea, input { font: inherit; }
   body { background: #fff; }
 }
 .btn-primary kbd { background: rgba(255,255,255,.18); border-color: rgba(255,255,255,.35); color: #fff; }
+
+/* footnotes: marker in text, note set small under its paragraph */
+.blk .bt sup.fn-ref { font-family: "Segoe UI", system-ui, sans-serif; font-size: .7em; line-height: 0; margin-left: 1px; }
+.blk .bt sup.fn-ref a { color: var(--navy); text-decoration: none; font-weight: 600; }
+.blk .bt sup.fn-ref a:hover { text-decoration: underline; }
+.blk .bt .fn { display: flex; gap: 8px; margin: 0 0 .5em; padding-top: 5px; border-top: 1px solid var(--line); max-width: 34em;
+  font-family: "Segoe UI", system-ui, sans-serif; font-size: .82rem; line-height: 1.45; color: #444; }
+.blk .bt .fn-n { flex: none; min-width: 1.2em; font-weight: 600; color: var(--navy); }
+.blk .bt .fn-back { text-decoration: none; color: var(--navy); margin-left: 2px; }
+/* reference list (endnotes): one entry per line, hanging indent */
+.blk .bt ul.refs { list-style: none; margin: .35em 0; padding: 0; }
+.blk .bt ul.refs li { padding-left: 2em; text-indent: -2em; margin: 0 0 .45em; }
+li blockquote.li-q { margin: .3em 0 .3em .2em; }
+del { color: #888; }
+/* knowledge cards in the sidebar */
+.side-grp { color: #9fb0cc; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; padding: 8px 8px 2px; }

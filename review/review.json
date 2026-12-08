@@ -1,304 +1,376 @@
 {
  "notes": [
   {
-   "id": "N-0001",
+   "id": "N-0016",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p002",
-   "hash": "317b5d347e",
-   "quote": "Maintenance starts on the drawing board, not in the field. The field is where it gets repeated, for decades. A design decision taken in an hour can save or waste thousands of hours of work over the life of the plant. A small saving in CAPEX can cost an order of magnitude more in OPEX.",
+   "key": "p004",
+   "hash": "9729b017b1",
+   "quote": "## 1.1 Where We End Up",
    "type": "rewrite",
    "text": "",
-   "suggestion": "Maintenance starts on the drawing board, not in the field. The field is where it gets repeated, for decades. A design decision taken in an hour can save or waste thousands of hours of work over the life of the plant. A small saving in CAPEX can cost an order of magnitude more in OPEX. Maintainability of an equipment is not a binary question, it's a cost curve, where maintenance cost and production (design, manufacturing) cost should find a sweet spot.",
-   "status": "resolved",
-   "created": "2026-12-06T15:40:28",
+   "suggestion": "## 1.1 Principles",
+   "status": "answered",
+   "created": "2026-12-08T12:04:57",
    "thread": [
     {
      "by": "claude",
-     "text": "Applied your rewrite. Grammar only: 'of an equipment' → 'of equipment', 'binary question, it's' split into two sentences ('not a yes-or-no question. It is a cost curve…'). Cost curve recorded in MEMORY.md.",
-     "at": "2026-12-06T15:46:57"
+     "text": "Applied: §1.1 is now 'Principles'. Book-wide rule (confirmed with you): every chapter's first section is named after its output and contains its rule. EIC has recorded it in VOICE.md.",
+     "at": "2026-12-08T13:15:46"
     }
    ]
   },
   {
-   "id": "N-0002",
+   "id": "N-0018",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p003",
-   "hash": "eaa4d93c4f",
-   "quote": "Take an 80 kg pressure safety valve (PSV) with no crane staging area nearby. If I need a 110-tonne crane to remove it, every two years, for the life of the plant, that decision wastes thousands of euros.",
-   "type": "expand",
-   "text": "Take a skid, where the maintainable equipment is buried in the middle, and still worse, it's not even accessible by an articulated crane to pick from there.",
-   "suggestion": null,
-   "status": "answered",
-   "created": "2026-12-06T15:42:26",
+   "key": "p009",
+   "hash": "75ad760263",
+   "quote": "Figure 1.1 is the output of this chapter: one page of rules that every discipline and every skid vendor receives at the start of the project. Each rule is written as a requirement that can be verified, and each has an owner, the discipline whose drawings change if the rule is not met. The sheet does not prescribe how to design. It defines the conditions a design must meet so that the plant can be maintained over its design life. The sheet is revised whenever a model review shows that a rule is missing or wrongly worded; like the mechanical handling study itself, it has a life cycle. Each rule is explained in §1.2.",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "The DfM principles are the rules that EPC and every discipline,  every skid vendor receives at the start of the project and should follow. Each rule is written as a requirement that can be verified, and each has an owner, the discipline whose drawings change if the rule is not met. The sheet does not prescribe how to design: it defines the conditions a design must meet so that the plant can be maintained over its design life. These rules make up the core of the Mechanical Handling Philosophy",
+   "status": "open",
+   "created": "2026-12-08T12:08:28",
    "thread": [
     {
      "by": "claude",
-     "text": "Added after the PSV: 'Or take a skid where the equipment that needs maintenance is buried in the middle, out of reach even for an articulated crane. Every removal then starts by taking apart what is around it.' The last sentence is my bridge; change it if the consequence was different.",
-     "at": "2026-12-06T15:46:57"
+     "text": "Applied with your wording. Copy edits only: DfM and EPC expanded at first use, the list made 'the EPC contractor, every discipline and every skid vendor', and '(§7.1)' added. The sentence about the sheet being revised after model reviews (its life cycle) moved to the sheet's note under Figure 1.1 (p007), so it is not lost.",
+     "at": "2026-12-08T13:15:47"
+    },
+    {
+     "by": "claude",
+     "text": "Question from the editors (p009): 'should follow' or 'must follow'? The rules are written as verifiable requirements, so 'must' would be firmer. Your 'should' stays until you answer.",
+     "at": "2026-12-08T13:20:50"
     }
    ]
   },
   {
-   "id": "N-0003",
+   "id": "N-0019",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p006",
-   "hash": "6d31e4f75a",
-   "quote": "| # | Rule | Owner | Checked at | Step |\n|---|------|-------|-----------|------|\n| 1 | Every item has a defined maintenance method, routine work such as cleaning included. | Maintenance engineering | 30% model review | 1 |\n| 2 | Every item that needs maintenance can be reached and removed, whatever the frequency. | Layout | 30% model review | 2 |\n| 3 | Every removable item has a way out: lifting point, route and laydown area. | Layout, mechanical handling | 30% model review | 2 |\n| 4 | Crane staging is planned next to every item that needs a mobile crane. | Layout, civil | 30% model review | 2 |\n| 5 | No item needs a neighbouring item removed to get out. | Layout | 60% model review | 2 |\n| 6 | Skid items come out one by one, never with the skid. Written into the skid specification. | Package engineering, skid vendor | Vendor drawing review | 3 |\n| 7 | Piping stays. Supports carry the piping with the item removed. | Piping (supports and stress) | 60% model review | 4 |\n| 8 | Where an item cannot be freed otherwise, a removable spool is provided, with reachable flanges. | Piping | 60% model review | 5 |\n| 9 | Isolation points are reachable, and blinding puts no piping load on the flanges. | Piping, process | 60% and 90% model review | 6 |",
-   "type": "comment",
-   "text": "Mechanical handling as a philosophy should be involved in all steps, and mechanical handling study is done by maintenance engineering.",
-   "suggestion": null,
+   "key": "p050",
+   "hash": "2ca854d127",
+   "quote": "### 1.2.1 Rule 1: Every Item Has a Defined Maintenance Method",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "### 1.1.1 Rule 1: Every Item Has a Defined Maintenance Method",
    "status": "answered",
-   "created": "2026-12-06T15:46:18",
+   "created": "2026-12-08T12:08:38",
    "thread": [
     {
      "by": "claude",
-     "text": "Owner of rule 3 changed to 'Layout, maintenance engineering'. Added to the figure note: maintenance engineering runs the MH study and checks every rule at every review; the Owner column names the discipline that must act. Recorded book-wide in MEMORY.md. [CHECK] narrowed to review stages and owners of rules 6 and 9.",
-     "at": "2026-12-06T15:46:57"
+     "text": "Applied: §1.1.1.",
+     "at": "2026-12-08T13:15:47"
     }
    ]
   },
   {
-   "id": "N-0004",
+   "id": "N-0020",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p038",
-   "hash": "994a5ca784",
-   "quote": "The literature separates two terms that are easily confused. **Maintainability** is a property of the design: the ability of an item to be kept in, or restored to, a specified condition when maintenance is performed by people with given skills, using given procedures and resources (DoD Directive 5000.40, as quoted in Gullo & Dixon 2021, §2.3). **Maintenance engineering** is the activity that plans and supports the maintenance itself. Gullo and Dixon stress that the two are closely tied but very different (§2.3). This book works at the point where they meet. Maintainability is decided by designers; the knowledge of what maintenance actually needs comes from the people who have done it.",
-   "type": "comment",
-   "text": "this should be my second paragraph in the book. This is great, has a quote... perfect",
-   "suggestion": null,
+   "key": "p104",
+   "hash": "8a522e6bf4",
+   "quote": "### 1.2.2 Rule 2: Every Item Can Be Reached and Removed, Whatever the Frequency",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "### 1.1.2 Rule 2: Every Item Can Be Reached and Removed, Whatever the Frequency",
    "status": "answered",
-   "created": "2026-12-07T13:02:10",
+   "created": "2026-12-08T12:08:45",
    "thread": [
     {
      "by": "claude",
-     "text": "Moved: the maintainability/maintenance engineering paragraph with the DoD 5000.40 quote is now the second paragraph of the book. Its old sub-section 1.4.1 is gone.",
-     "at": "2026-12-07T13:18:38"
+     "text": "Applied: §1.1.2.",
+     "at": "2026-12-08T13:15:47"
     }
    ]
   },
   {
-   "id": "N-0005",
+   "id": "N-0021",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p012",
-   "hash": "0bbe13684c",
-   "quote": "Maintainability of equipment is not a yes-or-no question. It is a cost curve, on which maintenance cost and production cost (design and manufacturing) must find their sweet spot. At one end of the curve sits equipment that is cheap to design and build but expensive every time it is touched: no lifting points, no access, piping that has to come apart before anything moves. At the other end sits equipment so easy to maintain that it costs more to build than it will ever save. The right point lies between the two, and it is different for every item. A valve that comes out once in the life of the plant does not justify the same investment as a pump that comes out every year; Chapter 2 turns that judgement into a score. The literature makes the same point from the cost side: most of a system's life cycle cost is committed before the design baseline is set (Gullo & Dixon 2021, §4.1).",
-   "type": "comment",
-   "text": "this is the third paragraph",
-   "suggestion": null,
+   "key": "p105",
+   "hash": "0cf77470ea",
+   "quote": "### 1.2.3 Rule 3: Every Removable Item Has a Way Out",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "### 1.1.3 Rule 3: Every Removable Item Has a Way Out",
    "status": "answered",
-   "created": "2026-12-07T13:02:49",
+   "created": "2026-12-08T12:08:50",
    "thread": [
     {
      "by": "claude",
-     "text": "Moved: the cost curve is now the third paragraph. Wording made more technical ('binary property', 'optimum'). Its later section became 1.5.2 'The Floor Below the Cost Curve' to avoid repeating it.",
-     "at": "2026-12-07T13:18:38"
+     "text": "Applied: §1.1.3.",
+     "at": "2026-12-08T13:15:47"
     }
    ]
   },
   {
-   "id": "N-0006",
+   "id": "N-0022",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p006",
-   "hash": "3d8f395cab",
-   "quote": "| # | Rule | Owner | Checked at | Step |\n|---|------|-------|-----------|------|\n| 1 | Every item has a defined maintenance method, routine work such as cleaning included. | Maintenance engineering | 30% model review | 1 |\n| 2 | Every item that needs maintenance can be reached and removed, whatever the frequency. | Layout | 30% model review | 2 |\n| 3 | Every removable item has a way out: lifting point, route and laydown area. | Layout, maintenance engineering | 30% model review | 2 |\n| 4 | Crane staging is planned next to every item that needs a mobile crane. | Layout, civil | 30% model review | 2 |\n| 5 | No item needs a neighbouring item removed to get out. | Layout | 60% model review | 2 |\n| 6 | Skid items come out one by one, never with the skid. Written into the skid specification. | Package engineering, skid vendor | Vendor drawing review | 3 |\n| 7 | Piping stays. Supports carry the piping with the item removed. | Piping (supports and stress) | 60% model review | 4 |\n| 8 | Where an item cannot be freed otherwise, a removable spool is provided, with reachable flanges. | Piping | 60% model review | 5 |\n| 9 | Isolation points are reachable, and blinding puts no piping load on the flanges. | Piping, process | 60% and 90% model review | 6 |",
-   "type": "comment",
-   "text": "from this table leave only rule and owner, the other columns aren't necessary.",
-   "suggestion": null,
+   "key": "p106",
+   "hash": "6fb907237c",
+   "quote": "### 1.2.4 Rule 4: Crane Staging Is Planned Where a Mobile Crane Is Needed",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "### 1.1.4 Rule 4: Crane Staging Is Planned Where a Mobile Crane Is Needed",
    "status": "answered",
-   "created": "2026-12-07T13:05:44",
+   "created": "2026-12-08T12:08:58",
    "thread": [
     {
      "by": "claude",
-     "text": "Done: Figure 1.1 now has only # / Rule / Owner. [CHECK] narrowed to the owners of rules 6 and 9.",
-     "at": "2026-12-07T13:18:38"
+     "text": "Applied: §1.1.4. Rules 5 and 6 follow as §1.1.5 and §1.1.6. As you said, the rule subsections are an exception to the 4-paragraph minimum.",
+     "at": "2026-12-08T13:15:47"
     }
    ]
   },
   {
-   "id": "N-0007",
-   "ch": "ch01-design-for-maintenance",
-   "f": "draft.md",
-   "key": "p017",
-   "hash": "da73dd1143",
-   "quote": "Each column has a job. The **Rule** is written as a requirement, not as advice: \"can be removed\", not \"should preferably be removable\". A rule that can be argued with will be argued away when the schedule gets tight. The **Owner** is the discipline that must act on the rule, the one whose drawing changes if the rule is broken. Maintenance engineering runs the mechanical handling study and checks every rule, but it does not move pipes or redesign skids; piping, layout and the vendors do. **Checked at** names the model review where the rule is verified (Chapter 6). A rule with no review attached is a wish, and wishes do not survive a design freeze. The **Step** column points to the step in Section 1.5 that explains the rule and shows how to apply it.",
-   "type": "cut",
-   "text": "this parapgraph is obsolete, if only the rules remain.",
-   "suggestion": null,
-   "status": "answered",
-   "created": "2026-12-07T13:06:59",
-   "thread": [
-    {
-     "by": "claude",
-     "text": "Cut. The one useful sentence (rules are verifiable requirements with an owner) moved into the paragraph under the figure. The 30/60/90 paragraph after it was cut too, since the review column is gone.",
-     "at": "2026-12-07T13:18:38"
-    }
-   ]
-  },
-  {
-   "id": "N-0008",
-   "ch": "ch01-design-for-maintenance",
-   "f": "draft.md",
-   "key": "p019",
-   "hash": "dec63cf6ee",
-   "quote": "### 1.1.3 What the Sheet Is Not",
-   "type": "cut",
-   "text": "cut the entire paragraph",
-   "suggestion": null,
-   "status": "answered",
-   "created": "2026-12-07T13:07:12",
-   "thread": [
-    {
-     "by": "claude",
-     "text": "Cut 1.1.3 entirely.",
-     "at": "2026-12-07T13:18:38"
-    }
-   ]
-  },
-  {
-   "id": "N-0009",
-   "ch": "ch01-design-for-maintenance",
-   "f": "draft.md",
-   "key": "p021",
-   "hash": "5e3dab0b42",
-   "quote": "### 1.1.4 Adapting the Sheet to Your Project",
-   "type": "cut",
-   "text": "cut the paragraph",
-   "suggestion": null,
-   "status": "answered",
-   "created": "2026-12-07T13:07:29",
-   "thread": [
-    {
-     "by": "claude",
-     "text": "Cut 1.1.4 entirely. The note that the sheet is revised at model reviews (life cycle) moved into the paragraph under the figure.",
-     "at": "2026-12-07T13:18:38"
-    }
-   ]
-  },
-  {
-   "id": "N-0010",
+   "id": "N-0023",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
    "key": "p022",
-   "hash": "6dd3e703fc",
-   "quote": "## 1.2 The Rule",
+   "hash": "c8ffaa3336",
+   "quote": "## 1.2 The Rules",
+   "type": "cut",
+   "text": "we just go on with 1.1 The text flows better.",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-08T12:09:29",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Applied: the heading '1.2 The Rules' is cut. The principle quote and the paragraph introducing the rules now follow Figure 1.1 directly, under §1.1. The paragraph now says the sheet has 8 rules (5 for every item, 3 for skids, piping and access).",
+     "at": "2026-12-08T13:15:47"
+    }
+   ]
+  },
+  {
+   "id": "N-0024",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p114",
+   "hash": "d0706b7c6a",
+   "quote": "[^2]: In a list of aircraft maintainability factors that he takes from the Society of Automotive Engineers (SAE 1990, cited in Dhillon 1999, Ch. 1), Dhillon states the design goal \"to provide access to failed parts that does not require removing other parts\" (Dhillon 1999, Ch. 1). The SAE guidebook has not been read for this book.",
+   "type": "rewrite",
+   "text": "Make the text concise and flow better",
+   "suggestion": "[^2]: In a list of aircraft maintainability factors from the Society of Automotive Engineers  Dhillon states the design goal \"to provide access to failed parts that does not require removing other parts\" (SAE 1990, cited in Dhillon 1999, Ch. 1)",
+   "status": "answered",
+   "created": "2026-12-08T12:10:50",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Applied: '…from the Society of Automotive Engineers, Dhillon states the design goal \"…\" (SAE 1990, cited in Dhillon 1999, Ch. 1).' The note that the SAE guidebook was not read for this book is now in notes.md, not in the text.",
+     "at": "2026-12-08T13:15:47"
+    }
+   ]
+  },
+  {
+   "id": "N-0025",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p059",
+   "hash": "bc9a07d184",
+   "quote": "A skid is designed to be installed once: lifted onto its foundation during construction, with a large crane, an open site and free access on all sides. None of these conditions exist during operation. A complete skid is too heavy and too connected to be removed for maintenance; piping, cabling, instrument tubing and access platforms tie it to the surrounding plant. Each item on a skid that needs maintenance must therefore be removable on its own, without the skid frame and without its neighbours.",
    "type": "rewrite",
    "text": "",
-   "suggestion": "## 1.2 The Rules",
-   "status": "answered",
-   "created": "2026-12-07T13:07:38",
+   "suggestion": "It is important to underline rule 1.2.5 in case of skids or packages, as they are many times considered to be a single equipment, a skid is designed to be installed once: lifted onto its foundation during construction, with a large crane, an open site and free access on all sides. Yet a skid should be considered a grouping of maintainable and not maintainable items. Construction  conditions don't exist during operation. A complete skid is simply too heavy and too connected to be removed for maintenance; piping, cabling, instrument tubing and access platforms tie it to the surrounding plant. Therefore each maintenable item on a skid must therefore be removable on its own, without the skid frame and without its neighbours.",
+   "status": "open",
+   "created": "2026-12-08T12:13:56",
    "thread": [
     {
      "by": "claude",
-     "text": "Applied: '## 1.2 The Rules'.",
-     "at": "2026-12-07T13:18:38"
+     "text": "Applied with your wording. Copy edits only: 'rule 1.2.5' → Rule 5 (new numbering), 'many times' → 'often', 'maintenable' → 'maintainable', the doubled 'therefore' removed, and 'don't' → 'do not'.",
+     "at": "2026-12-08T13:15:47"
+    },
+    {
+     "by": "claude",
+     "text": "Follow-up after quality review: the opening is now 'Rule 5 matters most for skids and packages, because they are often considered to be a single piece of equipment.' (VOICE.md: no throat-clearing opener), and 'simply' is cut. The order of your sentences and the rest of your wording are unchanged.",
+     "at": "2026-12-08T13:19:38"
+    },
+    {
+     "by": "claude",
+     "text": "Opening reworded to the book's style rule (no 'It is important to…' openings); meaning unchanged.",
+     "at": "2026-12-08T13:19:48"
+    },
+    {
+     "by": "claude",
+     "text": "Question from the editors (p059): would you like the sentences reordered, so that 'Construction conditions do not exist during operation' follows 'installed once', and 'a skid should be considered a grouping of maintainable and non-maintainable items' comes just before 'Each maintainable item … must therefore be removable'? Also, 'should be considered' or 'is'? Nothing has been changed until you answer.",
+     "at": "2026-12-08T13:20:50"
     }
    ]
   },
   {
-   "id": "N-0011",
+   "id": "N-0026",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p024",
-   "hash": "6a409414cf",
-   "quote": "The rule has two halves. The first says that maintenance is a design input of the same rank as process function and operability, not a review comment added once the other two are settled. The second makes that input concrete: for every item that will be maintained, the design must show how the item, or the part of it that needs work, comes out and where it goes. \"Before the layout is frozen\" is the deadline. After that point every correction costs a change order, and most corrections are simply not made.",
-   "type": "comment",
-   "text": "Let's start elaborating all the rules in the sheet one by one.",
-   "suggestion": null,
+   "key": "p064",
+   "hash": "b3121f1401",
+   "quote": "Piping is not removed to free an item. When a pump or a valve is removed, the connected piping must remain in position, supported, without the item. Pipe supports are normally designed for the operating condition, in which the equipment nozzles may carry part of the piping load. Once the item is removed, that load path no longer exists: the piping deflects, the flanges move out of alignment, and reinstatement requires the piping to be forced back into position.",
+   "type": "rewrite",
+   "text": "",
+   "suggestion": "The smallest necessary piece of piping is to be removed to free an item. When a pump or a valve is removed, the connected piping must remain in position, supported, without the item. Pipe supports are normally designed for the operating condition, in which the equipment nozzles may carry part of the piping load. Once the item is removed, that load path no longer exists: the piping deflects, the flanges move out of alignment, and reinstatement requires the piping to be forced back into position.",
    "status": "answered",
-   "created": "2026-12-07T13:08:05",
+   "created": "2026-12-08T12:15:05",
    "thread": [
     {
      "by": "claude",
-     "text": "Done: 1.2 now has a short intro under the quoted principle, then 1.2.1–1.2.9, one sub-section per rule of the sheet.",
-     "at": "2026-12-07T13:18:38"
+     "text": "Applied: p064 now opens 'The smallest necessary piece of piping is to be removed to free an item.' The same wording is now used in Ch. 8 (p217) and in the Takeaways.",
+     "at": "2026-12-08T13:15:47"
     }
    ]
   },
   {
-   "id": "N-0012",
+   "id": "N-0027",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p025",
-   "hash": "6ab5933b4a",
-   "quote": "## 1.3 Why Bother",
-   "type": "comment",
-   "text": "Add a header to this chapter.:\nDesign for maintenance is not a new idea, it comes from product design and automotive design. Changing a lightbulb in a car (if anyone still remembers when lamps had lightbulbs), is a 5 minute roadside work. Except if the design (don't mention Ford Mondeo, just keep it vague), requires the removal of the front bumper... [from this point on keep the logic]. \n\nThe same as cleaning a home appliance (routine maintenance jobs are in our everyday lives... but \"operators\" do it). There's a famous brand that made millions of a mixer, where the lid wasn't cleanable, neither by dishwasher, nor by a quick swipe. It has a pocket, that requires a few extra minutes of work. In the home we have the luxury of not using it ever again, just because it's a hassle. In the plan we're not that lucky...",
+   "key": "p068",
+   "hash": "32f93991fa",
+   "quote": "### 1.2.8 Rule 8: Removable Spools Where Needed",
+   "type": "rewrite",
+   "text": "1.2.7 and 1.2.8 are the same rule expanded. No need for duplications",
    "suggestion": null,
    "status": "answered",
-   "created": "2026-12-07T13:13:05",
+   "created": "2026-12-08T12:15:44",
    "thread": [
     {
      "by": "claude",
-     "text": "Applied: new intro to 1.3 (not a new idea; product and automotive design). Bulb told without naming the car ('on cars built before LED lamps' replaces the parenthetical). Mixer is now the negative example: unnamed manufacturer, millions sold, a pocket in the lid, at home you can stop using it, in a plant you cannot. Brief, README and VOICE updated: no brand names.",
-     "at": "2026-12-07T13:18:38"
+     "text": "Applied: old Rules 7 and 8 are one rule, §1.1.7 'Rule 7: Piping Stays; Only the Smallest Piece Comes Out'. The spool paragraph (p069) now follows your p064: the smallest piece is the removable spool. The sheet, checklist, skid example and every Rule 8 reference in Ch. 6 and Ch. 8 are updated.",
+     "at": "2026-12-08T13:15:47"
     }
    ]
   },
   {
-   "id": "N-0013",
+   "id": "N-0028",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p032",
-   "hash": "82d0ebedf5",
-   "quote": "### 1.3.4 Why It Keeps Happening",
+   "key": "p006",
+   "hash": "ecb49b7848",
+   "quote": "| # | Rule | Owner |\n|---|------|-------|\n| 1 | Every item has a defined maintenance method, routine work such as cleaning included. | Maintenance engineering |\n| 2 | Every item that needs maintenance can be reached and removed, whatever the frequency. | Layout |\n| 3 | Every removable item has a way out: lifting point, route and laydown zone. | Layout, maintenance engineering |\n| 4 | Crane staging is planned next to every item that needs a mobile crane. | Layout, civil |\n| 5 | No other item needs to be removed to get an item out, cable trays included. Every removal is two jobs: removal and reinstatement. | Layout, electrical |\n| 6 | Skid items come out one by one, never with the skid. Written into the skid specification. | Package engineering, skid vendor |\n| 7 | Piping stays. Supports carry the piping with the item removed. | Piping (supports and stress) |\n| 8 | Where an item cannot be freed otherwise, a removable spool is provided, with reachable flanges. | Piping |\n| 9 | Isolation points are reachable, and blinding puts no piping load on the flanges. | Piping, process |",
    "type": "comment",
-   "text": "make this 1.4, this is important",
+   "text": "unite point 7 and 8 into a single rule",
    "suggestion": null,
-   "status": "answered",
-   "created": "2026-12-07T13:13:20",
+   "status": "open",
+   "created": "2026-12-08T12:16:07",
    "thread": [
     {
+     "by": "author",
+     "text": "point 9 should be a generic accessibility, including isolation points",
+     "at": "2026-12-08T12:16:36"
+    },
+    {
      "by": "claude",
-     "text": "Done: 'Why It Keeps Happening' is now section 1.4. The opening rhetorical question removed.",
-     "at": "2026-12-07T13:18:38"
+     "text": "Applied: the sheet has 8 rules. Rule 7 is piping and spools. Rule 8 is generic accessibility: 'Every point that maintenance must reach is accessible, isolation points included. Blinding puts no piping load on the flanges.' Owners: layout, piping, process. New paragraph p137 lists the points it covers (isolation valves and blinding points, drains and vents, instruments, flanges to be broken, covers). That list is mine, marked D76 for you to confirm. C1.10, the Takeaways and all old Rule 9 references are updated.",
+     "at": "2026-12-08T13:15:47"
+    },
+    {
+     "by": "claude",
+     "text": "Question from the editors (p024, the paragraph after the principle quote): it now says 'The last 3 apply to skids, piping and access'. Rule 8 (access to maintenance points) is also a layout matter, settled early, not only as piping and vendor drawings develop. Keep it as is, or say 'access to maintenance points' and move Rule 8 to the layout group? Nothing has been changed until you answer.",
+     "at": "2026-12-08T13:20:50"
     }
    ]
   },
   {
-   "id": "N-0014",
+   "id": "N-0029",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p039",
-   "hash": "d904157907",
-   "quote": "### 1.4.2 A Philosophy, Not an Afterthought",
+   "key": "p036",
+   "hash": "c1b4781711",
+   "quote": "## 1.5 What Design for Maintenance Means",
    "type": "comment",
-   "text": "this is 1.4.1 as the actual 1.4.1 is moved to the beginning",
+   "text": "single paragraph subchapters must be united. minimum is 4 paragraph per title, otherwise it looks like a shopping list.",
    "suggestion": null,
    "status": "answered",
-   "created": "2026-12-07T13:13:57",
+   "created": "2026-12-08T13:07:28",
    "thread": [
     {
      "by": "claude",
-     "text": "Done: 'A Philosophy, Not an Afterthought' is now 1.5.1. Since 'Why it keeps happening' took 1.4, 'What Design for Maintenance Means' became 1.5. Tell me if you meant it the other way round.",
-     "at": "2026-12-07T13:18:39"
+     "text": "Applied in Ch. 1. Why Bother absorbs Why It Keeps Happening (§1.2, 9 paragraphs). What Design for Maintenance Means has no subsections (§1.3, 7 paragraphs). On Site has no subsections (§1.4). Nothing was added to reach four. Book-wide (confirmed with you via EIC): Traps, Back to the Drawing Board, Checklist, Takeaways, References and the Ch. 1 rule subsections are exempt; the other chapters follow next.",
+     "at": "2026-12-08T13:15:48"
     }
    ]
   },
   {
-   "id": "N-0015",
+   "id": "N-0030",
    "ch": "ch01-design-for-maintenance",
    "f": "draft.md",
-   "key": "p048",
-   "hash": "304755bb6b",
-   "quote": "## 1.5 How We Get There",
-   "type": "comment",
-   "text": "Move the items into the The Rules section, explaining each rule. Don't enter into technical details (Spools etc), that will be chapter 8.  Harmonize chapters with Rules.",
+   "key": "p044",
+   "hash": "643864dae0",
+   "quote": "### 1.5.3 Where This Book Sits",
+   "type": "cut",
+   "text": "unnecessary title",
    "suggestion": null,
    "status": "answered",
-   "created": "2026-12-07T13:15:08",
+   "created": "2026-12-08T13:07:55",
    "thread": [
     {
      "by": "claude",
-     "text": "Done: 'How We Get There' removed; its content now explains Rules 1–9 in 1.2, at principle level. Spool, support and isolation detail cut back and pointed to Ch. 8. Each rule ends with the chapter that develops it (Ch. 2, 3, 4, 5, 6, 8). Do/Need/Produce lines, Step 7 and Table 1.1 dropped. On Site now cites Rules instead of Steps. Recorded in MEMORY.md.",
-     "at": "2026-12-07T13:18:39"
+     "text": "Applied: the heading is cut and its paragraph is kept in §1.3.",
+     "at": "2026-12-08T13:15:48"
     }
    ]
+  },
+  {
+   "id": "N-0031",
+   "ch": "ch01-design-for-maintenance",
+   "f": "draft.md",
+   "key": "p042",
+   "hash": "1725e4d65e",
+   "quote": "### 1.5.2 The Floor Below the Cost Curve",
+   "type": "comment",
+   "text": "unnecessary title",
+   "suggestion": null,
+   "status": "answered",
+   "created": "2026-12-08T13:08:01",
+   "thread": [
+    {
+     "by": "claude",
+     "text": "Applied: the heading is cut and its paragraph is kept in §1.3.",
+     "at": "2026-12-08T13:15:48"
+    }
+   ]
+  },
+  {
+   "id": "N-0032",
+   "ch": "ch02-lifting-matrix",
+   "f": "draft.md",
+   "key": "p001",
+   "hash": "ef18050fbd",
+   "quote": "# 2 The Lifting Matrix",
+   "type": "comment",
+   "text": "Call it mechanical handling matrix everywhere",
+   "suggestion": null,
+   "status": "open",
+   "created": "2026-12-08T13:17:13",
+   "thread": []
+  },
+  {
+   "id": "N-0033",
+   "ch": "ch02-lifting-matrix",
+   "f": "draft.md",
+   "key": "p028",
+   "hash": "778e11da30",
+   "quote": "### 2.4.1 Step 1: List the Removable Equipment Parts",
+   "type": "comment",
+   "text": "we are working from an asset register that lists all equipment. In the end of the mechanical handling study each and every item must have a note to it. There are assets that are not maintainable (small manual valves for example, but also most instrumentation), there are assets that are run to failure (not maintainable), but need a mechanical handling because of their position, then there are items that are marked for manual removal (under the weight for example), and then there are items that require a handling procedure. Also it is important to note that many times a single mechanical handling procedure covers more items (eg. the maitnenance of a main equipment all of its instrumentation, or multiple PSVs in a single area, or parts of a skid...). These evaluations are made by expert judgement ideally one by one, having the 3D model (or in case of as-built study, seeing them), the P&ID and all the GA (general arrangement drawings) in hand.",
+   "suggestion": null,
+   "status": "open",
+   "created": "2026-12-08T13:23:01",
+   "thread": []
+  },
+  {
+   "id": "N-0034",
+   "ch": "ch02-lifting-matrix",
+   "f": "draft.md",
+   "key": "p028",
+   "hash": "778e11da30",
+   "quote": "### 2.4.1 Step 1: List the Removable Equipment Parts",
+   "type": "rewrite",
+   "text": "This list is not the removable equipment parts, this list is our Mechanical Handling Asset register.",
+   "suggestion": null,
+   "status": "open",
+   "created": "2026-12-08T13:23:39",
+   "thread": []
   }
  ],
  "paragraphs": {
@@ -313,10 +385,179 @@
   "ch01-design-for-maintenance/draft.md#p014": {
    "approved": "2026-12-07T13:03:38",
    "hash": "ff045a1f78"
+  },
+  "ch01-design-for-maintenance/draft.md#p060": {
+   "approved": "2026-12-08T12:14:25",
+   "hash": "89c9f9a214"
+  },
+  "ch01-design-for-maintenance/draft.md#p041": {
+   "approved": "2026-12-08T13:05:45",
+   "hash": "d24fce4152"
+  },
+  "ch01-design-for-maintenance/draft.md#p040": {
+   "approved": "2026-12-08T13:05:47",
+   "hash": "a4c629b5f3"
+  },
+  "ch01-design-for-maintenance/draft.md#p043": {
+   "approved": "2026-12-08T13:06:16",
+   "hash": "298553e7a7"
+  },
+  "ch01-design-for-maintenance/draft.md#p045": {
+   "approved": "2026-12-08T13:07:35",
+   "hash": "b43b758116"
   }
  },
  "chapters": {
-  "ch01-design-for-maintenance": "author review"
+  "ch01-design-for-maintenance": "author review",
+  "ch02-lifting-matrix": "author review",
+  "ch03-transportation-philosophy": "author review",
+  "ch04-crane-operations": "author review",
+  "ch05-lifting-devices": "author review",
+  "ch06-model-reviews": "author review",
+  "ch07-life-cycle": "author review",
+  "ch08-item-types": "author review",
+  "ch09-software": "author review",
+  "ch10-back-matter": "author review"
  },
- "next": 16
+ "next": 35,
+ "idmax": {
+  "cards/a-frame.md": 25,
+  "cards/as-built-review.md": 33,
+  "cards/beam-clamp.md": 27,
+  "cards/blinding.md": 27,
+  "cards/bundle-extractor.md": 27,
+  "cards/burner.md": 26,
+  "cards/cable-tray.md": 26,
+  "cards/catalyst.md": 26,
+  "cards/chain-hoist.md": 27,
+  "cards/cmms-task-list.md": 26,
+  "cards/confined-space.md": 26,
+  "cards/crane-staging.md": 27,
+  "cards/davit.md": 27,
+  "cards/drop-zone.md": 25,
+  "cards/dropped-objects.md": 27,
+  "cards/electric-motor.md": 27,
+  "cards/filter-element.md": 26,
+  "cards/floor-crane.md": 26,
+  "cards/forklift.md": 26,
+  "cards/ground-bearing-pressure.md": 27,
+  "cards/handling-route.md": 26,
+  "cards/handling-work-instruction.md": 27,
+  "cards/hatch.md": 26,
+  "cards/headroom.md": 26,
+  "cards/hoist-trestle.md": 25,
+  "cards/index.md": 22,
+  "cards/isolation.md": 27,
+  "cards/item-weight.md": 26,
+  "cards/jacking.md": 27,
+  "cards/jib-crane.md": 26,
+  "cards/lifting-beam.md": 26,
+  "cards/lifting-device-schedule.md": 26,
+  "cards/lifting-matrix.md": 28,
+  "cards/lifting-over-live-plant.md": 26,
+  "cards/lifting-plan.md": 26,
+  "cards/lifting-point.md": 27,
+  "cards/load-chart.md": 27,
+  "cards/load-test.md": 26,
+  "cards/loose-gear.md": 26,
+  "cards/maintenance-clearance.md": 26,
+  "cards/management-of-change.md": 26,
+  "cards/manual-handling.md": 27,
+  "cards/material-handling-plan.md": 24,
+  "cards/mechanical-handling-philosophy.md": 27,
+  "cards/mechanical-handling-study.md": 27,
+  "cards/mewp.md": 27,
+  "cards/mobile-crane.md": 27,
+  "cards/model-review.md": 27,
+  "cards/monorail.md": 27,
+  "cards/overhead-travelling-crane.md": 26,
+  "cards/parallel-operations.md": 26,
+  "cards/pedestal-crane.md": 26,
+  "cards/permanent-access.md": 26,
+  "cards/pipe-support.md": 27,
+  "cards/preliminary-lifting-capacity-calculation.md": 27,
+  "cards/pump.md": 26,
+  "cards/removable-spool.md": 26,
+  "cards/removal-frequency.md": 26,
+  "cards/rigging-tools.md": 26,
+  "cards/rollers-and-skates.md": 26,
+  "cards/safe-working-load.md": 26,
+  "cards/safety-valve.md": 27,
+  "cards/scaffolding.md": 26,
+  "cards/shackle.md": 26,
+  "cards/shutdown-handling-procedure.md": 26,
+  "cards/skid.md": 27,
+  "cards/sling.md": 27,
+  "cards/thorough-examination.md": 26,
+  "cards/transfer-point.md": 26,
+  "cards/transport-trolley.md": 26,
+  "cards/transportation-philosophy.md": 27,
+  "cards/tube-bundle.md": 27,
+  "cards/under-sky.md": 26,
+  "cards/valve.md": 27,
+  "ch02-lifting-matrix/draft.md": 203,
+  "ch02-lifting-matrix/plan.md": 77,
+  "ch05-lifting-devices/draft.md": 219,
+  "cards/laydown-zone.md": 27,
+  "cards/entry-criteria.md": 25,
+  "cards/feedback-register.md": 25,
+  "cards/frequency-band.md": 25,
+  "cards/handling-class.md": 25,
+  "cards/handling-sequence.md": 24,
+  "cards/hook-load.md": 26,
+  "cards/lift-list.md": 25,
+  "cards/pulling-point.md": 26,
+  "cards/removal-envelope.md": 25,
+  "cards/shutdown.md": 25,
+  "cards/transport-class.md": 24,
+  "cards/weight-band.md": 26,
+  "cards/zone.md": 25,
+  "ch03-transportation-philosophy/draft.md": 186,
+  "ch06-model-reviews/draft.md": 208,
+  "ch07-life-cycle/draft.md": 226,
+  "ch04-crane-operations/draft.md": 233,
+  "cards/removable-equipment-component.md": 26,
+  "ch09-software/draft.md": 184,
+  "cards/design-for-maintenance.md": 25,
+  "cards/maintainability.md": 25,
+  "ch08-item-types/draft.md": 487,
+  "cards/other-aids.md": 26,
+  "cards/ladder.md": 25,
+  "cards/lifting-cage.md": 24,
+  "cards/movement-tools.md": 24,
+  "cards/multi-leg-chain.md": 25,
+  "cards/rope-access.md": 23,
+  "ch01-design-for-maintenance/draft.md": 137,
+  "ch01-design-for-maintenance/plan.md": 46,
+  "cards/structural-beam-with-lifting-points.md": 24,
+  "cards/air-cooler.md": 26,
+  "cards/handling-way.md": 24,
+  "cards/mobile-scaffold-tower.md": 25,
+  "cards/risk-matrix.md": 25,
+  "cards/removal-and-reinstatement.md": 24,
+  "cards/seven-phases.md": 25,
+  "cards/glossary-seed.md": 56,
+  "cards/cost-curve.md": 25,
+  "cards/life-cycle-cost.md": 25,
+  "cards/column-internals.md": 26,
+  "cards/compressor.md": 26,
+  "cards/crane-utilisation.md": 26,
+  "cards/criticality.md": 25,
+  "cards/double-pipe-exchanger.md": 25,
+  "cards/expansion-joint.md": 25,
+  "cards/fired-heater.md": 25,
+  "cards/hazardous-area.md": 25,
+  "cards/heat-exchanger.md": 26,
+  "cards/instrument.md": 26,
+  "cards/manway.md": 26,
+  "cards/permit-to-work.md": 25,
+  "cards/piping.md": 26,
+  "cards/rotating-machinery.md": 26,
+  "cards/rupture-disc.md": 26,
+  "cards/spared-machine.md": 25,
+  "cards/transformer.md": 26,
+  "cards/vessel.md": 26,
+  "cards/working-at-height.md": 26,
+  "ch10-back-matter/draft.md": 14
+ }
 }

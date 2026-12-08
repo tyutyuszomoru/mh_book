@@ -1,7 +1,7 @@
 # Ch. 8 — Practical approach by item type
 
 **Status:** Brief agreed (author, 2026-12-06)
-**Target length:** 25–35 A5 pages (likely the largest chapter)
+**Target length:** 60–70 A5 pages (raised for the 250–300-page handbook, EIC proposal 2026-12-07, author to confirm; was 25–35)
 **Template:** `VOICE.md` short template per item type: Where we end up → The rule → How we get there → Traps → Checklist
 
 ## Where we end up (the output)
@@ -40,7 +40,7 @@ Each sheet ends with what the type typically demands from layout, piping and str
 
 ## References
 
-EEMUA 101 (lifting points) · NORSOK S-002 (valve handling) · Bloch & Soares, *Process Plant Machinery* `[CHECK]` · equipment-specific standards as the author chooses.
+EEMUA 101 (lifting points) · NORSOK S-002:2025 (valve access, 7.7; state the edition when citing) · Bloch & Soares, *Process Plant Machinery* `[CHECK]` · equipment-specific standards as the author chooses.
 
 ## Open questions for the author
 

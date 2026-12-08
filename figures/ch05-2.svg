@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="118mm" height="101mm" viewBox="0 0 118 101" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 5.2 The access rule</title>
+<rect x="0" y="0" width="118" height="101" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchk" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+</defs>
+<rect x="10" y="1.5" width="60" height="5.2" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="40" y="4.75" text-anchor="middle">Work needs reach at one place</text>
+<line x1="40" y1="6.7" x2="40" y2="10.7" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<polygon points="4,14.9 7,10.7 73,10.7 76,14.9 73,19.1 7,19.1" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="40" y="14.05" text-anchor="middle">More often than once a year at this</text>
+<text x="40" y="17.05" text-anchor="middle">place? (band F1)</text>
+<line x1="40" y1="19.1" x2="40" y2="24.1" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<text x="41.2" y="22.3" font-size="2.5">Yes</text>
+<rect x="13" y="24.1" width="54" height="11.2" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="40" y="27.35" text-anchor="middle" font-weight="bold">Access by design:</text>
+<text x="40" y="30.35" text-anchor="middle">fixed platform, stairs or</text>
+<text x="40" y="33.35" text-anchor="middle">other permanent access</text>
+<polyline points="76,14.9 97.75,14.9 97.75,24.1" fill="none" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<text x="78" y="13.9" font-size="2.5">No</text>
+<rect x="79" y="24.1" width="37.5" height="11.2" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="97.75" y="27.35" text-anchor="middle" font-weight="bold">Scaffolding acceptable:</text>
+<text x="97.75" y="30.35" text-anchor="middle">erected at this place at most</text>
+<text x="97.75" y="33.35" text-anchor="middle">once a year</text>
+<text x="79" y="38.3" font-style="italic" font-size="2.5">listed per task: location, height,</text>
+<text x="79" y="41.2" font-style="italic" font-size="2.5">purpose, §5.4.2.2</text>
+<line x1="40" y1="35.3" x2="40" y2="44.3" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="41.5" y="38.7" font-style="italic" font-size="2.5">typical case: removal</text>
+<text x="41.5" y="41.6" font-style="italic" font-size="2.5">of filter elements</text>
+<polygon points="2,50 5,44.3 75,44.3 78,50 75,55.7 5,55.7" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="40" y="47.65" text-anchor="middle">Design cannot give the reach, or the need</text>
+<text x="40" y="50.65" text-anchor="middle">is found too late (typically at the</text>
+<text x="40" y="53.65" text-anchor="middle">90% model review)?</text>
+<line x1="40" y1="55.7" x2="40" y2="60.2" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="41.2" y="58.7" font-size="2.5">Yes</text>
+<rect x="20" y="60.2" width="78" height="5.2" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="59" y="63.45" text-anchor="middle" font-weight="bold">Fallback (less safe than a fixed platform)</text>
+<rect x="2" y="71.4" width="53.5" height="17.2" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="28.75" y="74.65" text-anchor="middle" font-weight="bold">Cherry picker (boom MEWP)</text>
+<text x="28.75" y="77.65" text-anchor="middle">stands at road level, never on grating;</text>
+<text x="28.75" y="80.65" text-anchor="middle">people, tools and parts below 25 kg</text>
+<text x="28.75" y="83.65" text-anchor="middle">each, by hand, within rated load</text>
+<text x="28.75" y="86.65" text-anchor="middle">(Eq. 5.2); nothing slung</text>
+<line x1="28.75" y1="65.4" x2="28.75" y2="71.4" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<rect x="62.5" y="71.4" width="53.5" height="17.2" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="89.25" y="74.65" text-anchor="middle" font-weight="bold">Mobile scaffold tower</text>
+<text x="89.25" y="77.65" text-anchor="middle">can stand on grating;</text>
+<text x="89.25" y="80.65" text-anchor="middle">climbed by internal ladders;</text>
+<text x="89.25" y="83.65" text-anchor="middle">hand tools only</text>
+<line x1="89.25" y1="65.4" x2="89.25" y2="71.4" stroke="#000" stroke-width="0.3" marker-end="url(#arr)"/>
+<text x="59" y="69.3" text-anchor="middle" font-style="italic" font-size="2.5">never interchangeable</text>
+<line x1="59" y1="70.8" x2="59" y2="89.2" stroke="#000" stroke-width="0.9"/>
+<rect x="1" y="92.1" width="116" height="7.8" fill="#e6e6e6" stroke="none"/>
+<text x="59" y="95.1" text-anchor="middle" font-size="2.5">Not a legal ranking: regulations place permanent access first and do not rank scaffolding above a</text>
+<text x="59" y="98" text-anchor="middle" font-size="2.5">MEWP (§5.4.2.1).</text>
+</svg>

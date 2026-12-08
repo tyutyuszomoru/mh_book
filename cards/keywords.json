@@ -1,0 +1,2546 @@
+{
+ "_about": "Keyword list for the knowledge cards. One entry = one card (cards/<slug>.md). 'aka' are case-insensitive regexes used to find the keyword in the author's sources, the citation registers and research.md. 'mh' = taxonomy codes (citations/README.md). 'ch' = chapters it serves. 'home' = owning chapter, or 'pending: Qn' where MEMORY.md 'Open questions' item n is unsettled. Proposed by Claude from the briefs, the drafts (terms they define), MEMORY.md (Terminology) and the domain note of the author’s study tool; updated to the final chapters 2026-12-07; the author confirms, cuts or adds. 'terms' = the exact surface forms (singular; plurals are derived) that link a mention in the text to this card; each form belongs to one card only. Slugs are frozen: a renamed card keeps its old slug in 'former'.",
+ "groups": [
+  {
+   "group": "Philosophy",
+   "cards": [
+    {
+     "slug": "design-for-maintenance",
+     "title": "Design for maintenance",
+     "aka": [
+      "design for maintenance",
+      "design-for-maintenance"
+     ],
+     "mh": [
+      "A2"
+     ],
+     "ch": [
+      "1"
+     ],
+     "home": "1",
+     "terms": [
+      "design for maintenance"
+     ],
+     "note": "MEMORY.md Terminology: the philosophy: maintainability decided at design stage."
+    },
+    {
+     "slug": "maintainability",
+     "title": "Maintainability",
+     "aka": [
+      "maintainability"
+     ],
+     "mh": [
+      "A1"
+     ],
+     "ch": [
+      "1"
+     ],
+     "home": "1",
+     "terms": [
+      "maintainability"
+     ]
+    },
+    {
+     "slug": "seven-phases",
+     "title": "Seven phases",
+     "aka": [
+      "seven phases",
+      "\\bLTS\\b",
+      "\\bSTL\\b",
+      "post-maintenance",
+      "lifting, transportation(,| and) storage"
+     ],
+     "mh": [
+      "B1",
+      "I3"
+     ],
+     "ch": [
+      "1",
+      "2",
+      "7",
+      "9"
+     ],
+     "home": "1",
+     "terms": [
+      "seven phases",
+      "LTS",
+      "STL"
+     ],
+     "note": "MEMORY.md Terminology and decision log 2026-12-07: the book's model of a maintenance activity (author's practice; defined in Ch. 1)."
+    },
+    {
+     "slug": "removal-and-reinstatement",
+     "title": "Removal and reinstatement",
+     "aka": [
+      "reinstatement",
+      "two jobs",
+      "reinstall(ed|ation)?"
+     ],
+     "mh": [
+      "A2",
+      "B1"
+     ],
+     "ch": [
+      "1",
+      "3"
+     ],
+     "home": "1",
+     "terms": [
+      "reinstatement",
+      "every removal is two jobs"
+     ],
+     "note": "MEMORY.md Book decisions: every removal is two jobs, removal and reinstatement (author, confirmed 2026-12-07)."
+    },
+    {
+     "slug": "cost-curve",
+     "title": "Cost curve",
+     "aka": [
+      "cost curve",
+      "sweet spot",
+      "sweet point"
+     ],
+     "mh": [
+      "A3"
+     ],
+     "ch": [
+      "1"
+     ],
+     "home": "1",
+     "terms": [
+      "cost curve"
+     ],
+     "note": "MEMORY.md Book decisions: maintainability is not binary but a cost curve on which maintenance cost and production cost find a sweet spot (author, 2026-12-06)."
+    },
+    {
+     "slug": "life-cycle-cost",
+     "title": "Life-cycle cost",
+     "aka": [
+      "life[- ]cycle cost(ing|s)?",
+      "\\bLCC\\b",
+      "present value",
+      "cost of ownership"
+     ],
+     "mh": [
+      "A3"
+     ],
+     "ch": [
+      "1",
+      "2",
+      "4"
+     ],
+     "home": "2",
+     "terms": [
+      "life-cycle cost",
+      "LCC"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Lifting devices",
+   "cards": [
+    {
+     "slug": "lifting-point",
+     "title": "Lifting point",
+     "aka": [
+      "lifting points?",
+      "pad ?-?eyes?",
+      "lifting lugs?",
+      "hitch points?"
+     ],
+     "mh": [
+      "G1"
+     ],
+     "ch": [
+      "2",
+      "5",
+      "8"
+     ],
+     "home": "5",
+     "terms": [
+      "lifting point",
+      "padeye",
+      "pad eye",
+      "lifting lug"
+     ]
+    },
+    {
+     "slug": "structural-beam-with-lifting-points",
+     "title": "Structural beam with lifting points",
+     "aka": [
+      "structural beams? with lifting points?"
+     ],
+     "mh": [
+      "G1",
+      "G3"
+     ],
+     "ch": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "structural beam with lifting points"
+     ],
+     "note": "MEMORY.md Terminology (Lifting beam row): a beam used for lifting that is part of the structure is a structural beam with lifting points or a monorail beam, never a lifting beam (author, 2026-12-07)."
+    },
+    {
+     "slug": "pulling-point",
+     "title": "Pulling point",
+     "aka": [
+      "pulling points?",
+      "pulling posts?"
+     ],
+     "mh": [
+      "G1",
+      "J05"
+     ],
+     "ch": [
+      "5",
+      "8"
+     ],
+     "home": "5",
+     "terms": [
+      "pulling point"
+     ]
+    },
+    {
+     "slug": "beam-clamp",
+     "title": "Beam clamp",
+     "aka": [
+      "beam[ -]clamps?",
+      "prepared beam-clamp positions?"
+     ],
+     "mh": [
+      "G3"
+     ],
+     "ch": [
+      "2",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "beam clamp"
+     ]
+    },
+    {
+     "slug": "chain-hoist",
+     "title": "Chain hoist",
+     "aka": [
+      "chain hoists?",
+      "chain blocks?",
+      "trolley hoists?",
+      "hoists? on (a )?(hook|fixed point)"
+     ],
+     "mh": [
+      "G3"
+     ],
+     "ch": [
+      "2",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "chain hoist"
+     ]
+    },
+    {
+     "slug": "monorail",
+     "title": "Monorail",
+     "aka": [
+      "monorails?",
+      "runway beams?",
+      "trolley beams?",
+      "monorail beams?"
+     ],
+     "mh": [
+      "G3"
+     ],
+     "ch": [
+      "2",
+      "5",
+      "8"
+     ],
+     "home": "5",
+     "terms": [
+      "monorail",
+      "monorail beam"
+     ]
+    },
+    {
+     "slug": "davit",
+     "title": "Davit",
+     "aka": [
+      "davits?"
+     ],
+     "mh": [
+      "G2"
+     ],
+     "ch": [
+      "2",
+      "5",
+      "8"
+     ],
+     "home": "5",
+     "terms": [
+      "davit"
+     ]
+    },
+    {
+     "slug": "a-frame",
+     "title": "A-frame and portable gantry",
+     "aka": [
+      "a-frames?",
+      "portable gantr(y|ies)"
+     ],
+     "mh": [
+      "G3"
+     ],
+     "ch": [
+      "2",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "A-frame",
+      "portable gantry"
+     ]
+    },
+    {
+     "slug": "hoist-trestle",
+     "title": "Hoist trestle",
+     "aka": [
+      "hoist trestles?",
+      "trestles?"
+     ],
+     "mh": [
+      "G3"
+     ],
+     "ch": [
+      "2",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "hoist trestle"
+     ]
+    },
+    {
+     "slug": "jib-crane",
+     "title": "Jib crane",
+     "aka": [
+      "jib cranes?"
+     ],
+     "mh": [
+      "G3",
+      "G4"
+     ],
+     "ch": [
+      "2",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "jib crane"
+     ]
+    },
+    {
+     "slug": "overhead-travelling-crane",
+     "title": "Overhead travelling crane",
+     "aka": [
+      "overhead (travelling |traveling )?cranes?",
+      "travel(l)?ing cranes?",
+      "bridge cranes?",
+      "gantry cranes?"
+     ],
+     "mh": [
+      "G4"
+     ],
+     "ch": [
+      "2",
+      "5",
+      "8"
+     ],
+     "home": "5",
+     "terms": [
+      "overhead travelling crane",
+      "overhead crane"
+     ]
+    },
+    {
+     "slug": "floor-crane",
+     "title": "Floor crane",
+     "aka": [
+      "floor cranes?"
+     ],
+     "mh": [
+      "G3"
+     ],
+     "ch": [
+      "1",
+      "2",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "floor crane"
+     ]
+    },
+    {
+     "slug": "jacking",
+     "title": "Jacks and jacking",
+     "aka": [
+      "jacks?\\b",
+      "jacking"
+     ],
+     "mh": [
+      "G3"
+     ],
+     "ch": [
+      "5",
+      "8"
+     ],
+     "home": "5",
+     "terms": [
+      "jack",
+      "jacking"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rigging",
+   "cards": [
+    {
+     "slug": "rigging-tools",
+     "title": "Rigging tools",
+     "aka": [
+      "rigging"
+     ],
+     "mh": [
+      "G6"
+     ],
+     "ch": [
+      "4",
+      "5"
+     ],
+     "home": "pending: Q2",
+     "terms": [
+      "rigging tools",
+      "rigging"
+     ]
+    },
+    {
+     "slug": "loose-gear",
+     "title": "Loose gear",
+     "aka": [
+      "loose gear",
+      "lifting accessor(y|ies)",
+      "lifting gear"
+     ],
+     "mh": [
+      "G6"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "pending: Q2",
+     "terms": [
+      "loose gear",
+      "lifting accessory",
+      "lifting gear"
+     ]
+    },
+    {
+     "slug": "sling",
+     "title": "Sling",
+     "aka": [
+      "slings?\\b",
+      "sling angle"
+     ],
+     "mh": [
+      "G6"
+     ],
+     "ch": [
+      "4",
+      "5"
+     ],
+     "home": "pending: Q2",
+     "terms": [
+      "sling"
+     ]
+    },
+    {
+     "slug": "shackle",
+     "title": "Shackle",
+     "aka": [
+      "shackles?"
+     ],
+     "mh": [
+      "G6"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "pending: Q2",
+     "terms": [
+      "shackle"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rating and inspection",
+   "cards": [
+    {
+     "slug": "safe-working-load",
+     "title": "Safe working load (SWL)",
+     "aka": [
+      "safe working loads?",
+      "\\bSWL\\b",
+      "\\bWLL\\b",
+      "working load limit",
+      "capacity marking",
+      "rated (load|capacity)"
+     ],
+     "mh": [
+      "G5"
+     ],
+     "ch": [
+      "2",
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "safe working load",
+      "SWL"
+     ]
+    },
+    {
+     "slug": "load-test",
+     "title": "Load test",
+     "aka": [
+      "load test(s|ing)?",
+      "proof (load|test)"
+     ],
+     "mh": [
+      "G5"
+     ],
+     "ch": [
+      "5",
+      "7"
+     ],
+     "home": "5",
+     "terms": [
+      "load test"
+     ]
+    },
+    {
+     "slug": "thorough-examination",
+     "title": "Thorough examination and periodic inspection",
+     "aka": [
+      "thorough examination",
+      "periodic inspection",
+      "examination scheme",
+      "\\bLOLER\\b",
+      "certif(y|ied|ication) .{0,30}lifting"
+     ],
+     "mh": [
+      "G5"
+     ],
+     "ch": [
+      "2",
+      "5",
+      "7"
+     ],
+     "home": "5",
+     "terms": [
+      "thorough examination"
+     ]
+    },
+    {
+     "slug": "lifting-device-schedule",
+     "title": "Lifting device schedule",
+     "aka": [
+      "lifting device (schedule|register)",
+      "device register"
+     ],
+     "mh": [
+      "G5",
+      "I2"
+     ],
+     "ch": [
+      "5",
+      "7"
+     ],
+     "home": "5",
+     "terms": [
+      "lifting device schedule"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Cranes",
+   "cards": [
+    {
+     "slug": "mobile-crane",
+     "title": "Mobile crane",
+     "aka": [
+      "mobile cranes?"
+     ],
+     "mh": [
+      "F1",
+      "F2"
+     ],
+     "ch": [
+      "2",
+      "3",
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "mobile crane"
+     ]
+    },
+    {
+     "slug": "pedestal-crane",
+     "title": "Pedestal crane",
+     "aka": [
+      "pedestal cranes?",
+      "offshore cranes?",
+      "platform cranes?"
+     ],
+     "mh": [
+      "F5"
+     ],
+     "ch": [
+      "3",
+      "4"
+     ],
+     "home": "3",
+     "terms": [
+      "pedestal crane"
+     ]
+    },
+    {
+     "slug": "crane-staging",
+     "title": "Crane staging",
+     "aka": [
+      "crane (staging|positions?|set-?up|access)",
+      "set-?up area",
+      "set-?up positions?",
+      "candidate (crane )?positions?"
+     ],
+     "mh": [
+      "F1"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "crane staging",
+      "set-up position"
+     ]
+    },
+    {
+     "slug": "lift-list",
+     "title": "Lift list",
+     "aka": [
+      "lift lists?"
+     ],
+     "mh": [
+      "F2"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "lift list"
+     ]
+    },
+    {
+     "slug": "ground-bearing-pressure",
+     "title": "Ground loads",
+     "aka": [
+      "ground bearing",
+      "outriggers?",
+      "crane pads?",
+      "ground conditions?",
+      "ground loads?"
+     ],
+     "mh": [
+      "F4"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "ground load",
+      "ground bearing pressure"
+     ]
+    },
+    {
+     "slug": "load-chart",
+     "title": "Load chart and crane radius",
+     "aka": [
+      "load charts?",
+      "crane radius",
+      "\\bradius\\b",
+      "crane capacity"
+     ],
+     "mh": [
+      "F2"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "load chart"
+     ]
+    },
+    {
+     "slug": "hook-load",
+     "title": "Hook load",
+     "aka": [
+      "hook loads?"
+     ],
+     "mh": [
+      "F2"
+     ],
+     "ch": [
+      "4",
+      "5"
+     ],
+     "home": "4",
+     "terms": [
+      "hook load"
+     ]
+    },
+    {
+     "slug": "preliminary-lifting-capacity-calculation",
+     "title": "Preliminary lifting capacity calculation",
+     "aka": [
+      "preliminary lifting capacity calculation"
+     ],
+     "mh": [
+      "F2"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "preliminary lifting capacity calculation"
+     ]
+    },
+    {
+     "slug": "lifting-plan",
+     "title": "Lifting plan (boundary of Ch. 4)",
+     "aka": [
+      "lift(ing)? plans?"
+     ],
+     "mh": [
+      "F3"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "lifting plan"
+     ]
+    },
+    {
+     "slug": "parallel-operations",
+     "title": "Parallel work",
+     "aka": [
+      "parallel (operations?|activit(y|ies)|lifts?|work)",
+      "SIMOPs?",
+      "parallel work"
+     ],
+     "mh": [
+      "F2",
+      "I5"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "parallel work",
+      "parallel activities",
+      "parallel lifts"
+     ]
+    },
+    {
+     "slug": "lifting-over-live-plant",
+     "title": "Lifting over live plant",
+     "aka": [
+      "over live (plant|equipment|piping|lines?)",
+      "live plant"
+     ],
+     "mh": [
+      "K1",
+      "F3"
+     ],
+     "ch": [
+      "3",
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "over live plant",
+      "lifting over live plant"
+     ]
+    },
+    {
+     "slug": "dropped-objects",
+     "title": "Dropped objects",
+     "aka": [
+      "dropped (objects?|loads?)",
+      "exclusion zones?",
+      "barriered (zone|area)s?"
+     ],
+     "mh": [
+      "K1"
+     ],
+     "ch": [
+      "3",
+      "4",
+      "5"
+     ],
+     "home": "3",
+     "terms": [
+      "dropped object"
+     ]
+    },
+    {
+     "slug": "crane-utilisation",
+     "title": "Crane utilisation",
+     "aka": [
+      "utili[sz]ation"
+     ],
+     "mh": [
+      "F2"
+     ],
+     "ch": [
+      "4"
+     ],
+     "home": "4",
+     "terms": [
+      "crane utilisation",
+      "utilisation"
+     ],
+     "note": "Ch. 4 term: hook load ÷ chart capacity (§4.4.5). \"Utilisation\" alone is linked: in the drafts it occurs only in Ch. 4, in this sense."
+    }
+   ]
+  },
+  {
+   "group": "Transport and areas",
+   "cards": [
+    {
+     "slug": "transport-trolley",
+     "title": "Transport trolley",
+     "aka": [
+      "hand trolleys?",
+      "platform trucks?",
+      "pallet trucks?",
+      "trolleys?"
+     ],
+     "mh": [
+      "E4"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "transport trolley",
+      "hand trolley",
+      "platform truck",
+      "pallet truck"
+     ]
+    },
+    {
+     "slug": "forklift",
+     "title": "Forklift",
+     "aka": [
+      "fork-?lifts?"
+     ],
+     "mh": [
+      "E4"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "forklift"
+     ]
+    },
+    {
+     "slug": "rollers-and-skates",
+     "title": "Rollers and skates",
+     "aka": [
+      "rollers?\\b",
+      "skates?\\b",
+      "skidding"
+     ],
+     "mh": [
+      "E4"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "skates",
+      "rollers"
+     ]
+    },
+    {
+     "slug": "handling-route",
+     "title": "Handling route",
+     "aka": [
+      "removal (routes?|paths?)",
+      "transport routes?",
+      "access ?ways?",
+      "travel paths?",
+      "handling routes?"
+     ],
+     "mh": [
+      "E1"
+     ],
+     "ch": [
+      "1",
+      "3",
+      "6"
+     ],
+     "home": "3",
+     "terms": [
+      "handling route"
+     ]
+    },
+    {
+     "slug": "handling-way",
+     "title": "Handling way",
+     "aka": [
+      "handling ways?"
+     ],
+     "mh": [
+      "E1"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "handling way"
+     ],
+     "note": "MEMORY.md decision log 2026-12-07 (Smaller rulings): a defined term, distinct from “handling route”; one kind of leg within a route."
+    },
+    {
+     "slug": "laydown-zone",
+     "title": "Laydown zone",
+     "aka": [
+      "lay-?down zones?",
+      "lay-?down areas?",
+      "lay-?down"
+     ],
+     "mh": [
+      "E2"
+     ],
+     "ch": [
+      "3",
+      "4"
+     ],
+     "home": "3",
+     "note": "MEMORY.md Terminology: “laydown zone”, never “laydown area” (author, 2026-12-07). The alias “laydown area” stays only to find the literature.",
+     "terms": [
+      "laydown zone"
+     ],
+     "former": [
+      "laydown-area"
+     ]
+    },
+    {
+     "slug": "hatch",
+     "title": "Hatch",
+     "aka": [
+      "hatch(es|way)?\\b"
+     ],
+     "mh": [
+      "E3"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "hatch"
+     ]
+    },
+    {
+     "slug": "transfer-point",
+     "title": "Transfer point",
+     "aka": [
+      "transfer points?"
+     ],
+     "mh": [
+      "E3"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "transfer point"
+     ]
+    },
+    {
+     "slug": "drop-zone",
+     "title": "Drop zone",
+     "aka": [
+      "drop (zones?|areas?)"
+     ],
+     "mh": [
+      "E3"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "drop zone"
+     ]
+    },
+    {
+     "slug": "under-sky",
+     "title": "Under sky",
+     "aka": [
+      "under sky",
+      "open to the sky",
+      "eye to the sky"
+     ],
+     "mh": [
+      "E3",
+      "F1"
+     ],
+     "ch": [
+      "3",
+      "4"
+     ],
+     "home": "3",
+     "terms": [
+      "under sky"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Scaffolding and other aids",
+   "cards": [
+    {
+     "slug": "scaffolding",
+     "title": "Scaffolding",
+     "aka": [
+      "scaffold(s|ing)?"
+     ],
+     "mh": [
+      "K2"
+     ],
+     "ch": [
+      "5",
+      "6"
+     ],
+     "home": "5",
+     "terms": [
+      "scaffolding"
+     ]
+    },
+    {
+     "slug": "other-aids",
+     "title": "Other aids",
+     "aka": [
+      "other aids?",
+      "access aids?"
+     ],
+     "mh": [
+      "K2",
+      "G6"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "note": "MEMORY.md Terminology: “access aid” is dropped and replaced by “other aids” (Ch. 5 title “Lifting devices, scaffolding and other aids”; author, 2026-12-07). Scaffolding is named as scaffolding.",
+     "terms": [
+      "other aids"
+     ],
+     "former": [
+      "access-aid"
+     ]
+    },
+    {
+     "slug": "mewp",
+     "title": "Mobile elevating work platform (MEWP)",
+     "aka": [
+      "\\bMEWPs?\\b",
+      "boom lifts?",
+      "cherry pickers?",
+      "mobile (elevating work )?platforms?",
+      "lift cages?",
+      "mobile platforms?",
+      "mobile working platforms?"
+     ],
+     "mh": [
+      "K2",
+      "D3"
+     ],
+     "ch": [
+      "5",
+      "6"
+     ],
+     "home": "5",
+     "terms": [
+      "mobile elevating work platform",
+      "MEWP",
+      "boom lift",
+      "mobile platform",
+      "mobile working platform",
+      "cherry picker"
+     ]
+    },
+    {
+     "slug": "mobile-scaffold-tower",
+     "title": "Mobile scaffold tower",
+     "aka": [
+      "mobile scaffold(ing)? towers?",
+      "movable scaffold(ing)? towers?",
+      "scaffold towers?"
+     ],
+     "mh": [
+      "K2"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "mobile scaffold tower",
+      "mobile scaffolding tower"
+     ],
+     "note": "MEMORY.md decision log 2026-12-07 (Cherry picker vs mobile scaffold tower): never interchangeable with a cherry picker."
+    },
+    {
+     "slug": "ladder",
+     "title": "Ladder",
+     "aka": [
+      "ladders?\\b"
+     ],
+     "mh": [
+      "K2",
+      "D3"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "ladder"
+     ]
+    },
+    {
+     "slug": "rope-access",
+     "title": "Rope access",
+     "aka": [
+      "rope access"
+     ],
+     "mh": [
+      "K2"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "rope access"
+     ]
+    },
+    {
+     "slug": "lifting-beam",
+     "title": "Lifting beam",
+     "aka": [
+      "lifting beams?",
+      "spreader( beam| bar)?s?",
+      "below-the-hook"
+     ],
+     "mh": [
+      "G6"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "lifting beam",
+      "spreader beam",
+      "spreader"
+     ],
+     "note": "MEMORY.md Terminology: below-the-hook spreader only (author: “a very important crucial distinction”). Beams that are part of the structure are structural beams with lifting points or monorail beams, never lifting beams."
+    },
+    {
+     "slug": "lifting-cage",
+     "title": "Lifting cage",
+     "aka": [
+      "lifting cages?",
+      "custom-made cages?",
+      "special (lifting )?cages?",
+      "(personnel|suspended|cargo|crane-suspended|man) baskets?",
+      "baskets? for persons"
+     ],
+     "mh": [
+      "G6"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "lifting cage"
+     ]
+    },
+    {
+     "slug": "multi-leg-chain",
+     "title": "Multi-leg chain",
+     "aka": [
+      "multi-leg (chain|sling)s?",
+      "(two|three|four|2|3|4)-leg (chain|sling)s?",
+      "chain slings?"
+     ],
+     "mh": [
+      "G6"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "multi-leg chain"
+     ]
+    },
+    {
+     "slug": "movement-tools",
+     "title": "Movement tools",
+     "aka": [
+      "movement tools?"
+     ],
+     "mh": [
+      "E4",
+      "G6"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "movement tool"
+     ],
+     "note": "Named by the author among the lifting aids in Ch. 5 (brief, 2026-12-07); what it covers is to be defined by him."
+    },
+    {
+     "slug": "bundle-extractor",
+     "title": "Bundle extractor",
+     "aka": [
+      "bundle (extractors?|pullers?)",
+      "extractors?"
+     ],
+     "mh": [
+      "G3",
+      "J05"
+     ],
+     "ch": [
+      "5",
+      "8"
+     ],
+     "home": "5",
+     "terms": [
+      "bundle extractor",
+      "bundle puller"
+     ],
+     "note": "MEMORY.md Open questions 10, settled: own section in Ch. 5, under other aids (2026-12-07)."
+    }
+   ]
+  },
+  {
+   "group": "Access and space",
+   "cards": [
+    {
+     "slug": "permanent-access",
+     "title": "Permanent access",
+     "aka": [
+      "permanent access",
+      "platforms?\\b",
+      "fixed ladders?"
+     ],
+     "mh": [
+      "D3"
+     ],
+     "ch": [
+      "1",
+      "6",
+      "8"
+     ],
+     "home": "pending: Q6",
+     "terms": [
+      "permanent access"
+     ]
+    },
+    {
+     "slug": "headroom",
+     "title": "Headroom",
+     "aka": [
+      "headroom",
+      "hook height",
+      "clear heights?"
+     ],
+     "mh": [
+      "C4"
+     ],
+     "ch": [
+      "2",
+      "3",
+      "5"
+     ],
+     "home": "2",
+     "terms": [
+      "headroom"
+     ]
+    },
+    {
+     "slug": "maintenance-clearance",
+     "title": "Pull space",
+     "aka": [
+      "maintenance clearances?",
+      "removal space",
+      "pull (space|area|length)",
+      "withdrawal (space|area|length)"
+     ],
+     "mh": [
+      "D2"
+     ],
+     "ch": [
+      "1",
+      "6",
+      "8"
+     ],
+     "home": "pending: Q6",
+     "terms": [
+      "pull space",
+      "removal space",
+      "maintenance clearance"
+     ]
+    },
+    {
+     "slug": "removal-envelope",
+     "title": "Removal envelope",
+     "aka": [
+      "removal envelopes?"
+     ],
+     "mh": [
+      "D2"
+     ],
+     "ch": [
+      "3",
+      "6"
+     ],
+     "home": "3",
+     "terms": [
+      "removal envelope"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Method and study",
+   "cards": [
+    {
+     "slug": "lifting-matrix",
+     "title": "Lifting matrix",
+     "aka": [
+      "lifting matri(x|ces)",
+      "handling matri(x|ces)"
+     ],
+     "mh": [
+      "C2"
+     ],
+     "ch": [
+      "2"
+     ],
+     "home": "2",
+     "terms": [
+      "lifting matrix"
+     ]
+    },
+    {
+     "slug": "risk-matrix",
+     "title": "Risk matrix",
+     "aka": [
+      "risk matri(x|ces)",
+      "risk[- ]mitigation matri(x|ces)",
+      "likelihood",
+      "probability × consequence",
+      "ISO 31000",
+      "IEC 31010"
+     ],
+     "mh": [
+      "C3",
+      "A4"
+     ],
+     "ch": [
+      "2"
+     ],
+     "home": "2",
+     "terms": [
+      "risk matrix",
+      "risk-mitigation matrix"
+     ],
+     "note": "Author's idea (MEMORY.md, 2026-12-07): the lifting matrix is a risk-mitigation matrix; read inversely it is a risk matrix (handling is a risk in itself; frequency is the likelihood dimension). Reader text waits for the ISO 31000 / IEC 31010 sources to settle."
+    },
+    {
+     "slug": "removable-equipment-component",
+     "title": "Removable equipment component",
+     "aka": [
+      "removable equipment components?",
+      "removable equipment parts?",
+      "equipment parts?",
+      "removable parts?"
+     ],
+     "mh": [
+      "C2"
+     ],
+     "ch": [
+      "2",
+      "8"
+     ],
+     "home": "2",
+     "note": "MEMORY.md Terminology: “removable equipment component”, “removable equipment part” and “equipment part”, used interchangeably by context (author, 2026-12-07); replaces GhostWriter’s proposed “removable part”, which stays an alias only to find older draft text.",
+     "terms": [
+      "removable equipment component",
+      "removable equipment part",
+      "equipment part"
+     ],
+     "former": [
+      "removable-part"
+     ]
+    },
+    {
+     "slug": "weight-band",
+     "title": "Weight band",
+     "aka": [
+      "weight bands?"
+     ],
+     "mh": [
+      "C1",
+      "C2"
+     ],
+     "ch": [
+      "2"
+     ],
+     "home": "2",
+     "terms": [
+      "weight band"
+     ]
+    },
+    {
+     "slug": "frequency-band",
+     "title": "Frequency band",
+     "aka": [
+      "frequency bands?"
+     ],
+     "mh": [
+      "B2",
+      "C2"
+     ],
+     "ch": [
+      "2"
+     ],
+     "home": "2",
+     "terms": [
+      "frequency band"
+     ]
+    },
+    {
+     "slug": "zone",
+     "title": "Zone (lifting matrix)",
+     "aka": [
+      "zone grid",
+      "\\bW\\d-F\\d\\b",
+      "handling zones?",
+      "\\bzones?\\b(?! ?(1|2|0)\\b)(?=.{0,40}(grid|weight|frequen|matrix))"
+     ],
+     "mh": [
+      "C2"
+     ],
+     "ch": [
+      "2"
+     ],
+     "home": "2",
+     "terms": [
+      "zone grid"
+     ],
+     "note": "In the text, a zone is named by its code (e.g. zone W3-F2); only \"zone grid\" is linked, because \"zone\" alone also appears in laydown zone and exclusion zone."
+    },
+    {
+     "slug": "handling-class",
+     "title": "Handling class",
+     "aka": [
+      "handling class(es)?",
+      "method class(es)?",
+      "sub-class(es)?"
+     ],
+     "mh": [
+      "C2"
+     ],
+     "ch": [
+      "2",
+      "5"
+     ],
+     "home": "2",
+     "terms": [
+      "handling class"
+     ]
+    },
+    {
+     "slug": "removal-frequency",
+     "title": "Removal frequency",
+     "aka": [
+      "removal frequenc(y|ies)",
+      "maintenance frequenc(y|ies)",
+      "maintenance intervals?"
+     ],
+     "mh": [
+      "B2"
+     ],
+     "ch": [
+      "2"
+     ],
+     "home": "2",
+     "terms": [
+      "removal frequency"
+     ]
+    },
+    {
+     "slug": "item-weight",
+     "title": "Weight to consider",
+     "aka": [
+      "weight to consider",
+      "item weights?",
+      "typical weights?",
+      "estimated weights?"
+     ],
+     "mh": [
+      "C2"
+     ],
+     "ch": [
+      "2",
+      "8"
+     ],
+     "home": "2",
+     "terms": [
+      "weight to consider"
+     ]
+    },
+    {
+     "slug": "manual-handling",
+     "title": "Manual handling",
+     "aka": [
+      "manual (handling|lifting)",
+      "manual materials handling",
+      "NIOSH"
+     ],
+     "mh": [
+      "C1"
+     ],
+     "ch": [
+      "2"
+     ],
+     "home": "2",
+     "terms": [
+      "manual handling"
+     ]
+    },
+    {
+     "slug": "transportation-philosophy",
+     "title": "Transportation philosophy",
+     "aka": [
+      "transportation philosophy",
+      "transport philosophy"
+     ],
+     "mh": [
+      "E1"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "transportation philosophy"
+     ]
+    },
+    {
+     "slug": "transport-class",
+     "title": "Transport class",
+     "aka": [
+      "transport class(es)?"
+     ],
+     "mh": [
+      "E4"
+     ],
+     "ch": [
+      "3"
+     ],
+     "home": "3",
+     "terms": [
+      "transport class"
+     ]
+    },
+    {
+     "slug": "handling-sequence",
+     "title": "Handling sequence",
+     "aka": [
+      "handling sequences?"
+     ],
+     "mh": [
+      "E1"
+     ],
+     "ch": [
+      "3",
+      "7"
+     ],
+     "home": "3",
+     "terms": [
+      "handling sequence"
+     ]
+    },
+    {
+     "slug": "mechanical-handling-study",
+     "title": "Mechanical handling study",
+     "aka": [
+      "mechanical handling stud(y|ies)",
+      "materials? handling stud(y|ies)"
+     ],
+     "mh": [
+      "H5"
+     ],
+     "ch": [
+      "1",
+      "6",
+      "7"
+     ],
+     "home": "7",
+     "terms": [
+      "mechanical handling study"
+     ]
+    },
+    {
+     "slug": "mechanical-handling-philosophy",
+     "title": "Mechanical Handling Philosophy",
+     "aka": [
+      "mechanical handling philosophy"
+     ],
+     "mh": [
+      "H5"
+     ],
+     "ch": [
+      "7"
+     ],
+     "home": "7",
+     "terms": [
+      "mechanical Handling Philosophy"
+     ]
+    },
+    {
+     "slug": "feedback-register",
+     "title": "Feedback register",
+     "aka": [
+      "feedback registers?"
+     ],
+     "mh": [
+      "H5",
+      "I1"
+     ],
+     "ch": [
+      "6",
+      "7"
+     ],
+     "home": "7",
+     "terms": [
+      "feedback register"
+     ]
+    },
+    {
+     "slug": "material-handling-plan",
+     "title": "Material handling plan",
+     "aka": [
+      "materials? handling plan"
+     ],
+     "mh": [
+      "H5",
+      "E1"
+     ],
+     "ch": [
+      "3",
+      "4",
+      "7"
+     ],
+     "home": "pending: Q12",
+     "terms": [
+      "material handling plan"
+     ],
+     "note": "Title without \"(NORSOK R-003)\": RES has not read R-003, so it is unverified that R-003 uses or defines the term (RES check 2026-12-08). Home pending: Open question 12."
+    },
+    {
+     "slug": "model-review",
+     "title": "Model review (30/60/90%)",
+     "aka": [
+      "model reviews?",
+      "design reviews?",
+      "3D model"
+     ],
+     "mh": [
+      "H1"
+     ],
+     "ch": [
+      "6"
+     ],
+     "home": "6",
+     "terms": [
+      "model review"
+     ]
+    },
+    {
+     "slug": "entry-criteria",
+     "title": "Entry criteria",
+     "aka": [
+      "entry criteri(a|on)"
+     ],
+     "mh": [
+      "H1",
+      "H2"
+     ],
+     "ch": [
+      "6"
+     ],
+     "home": "6",
+     "terms": [
+      "entry criteria"
+     ]
+    },
+    {
+     "slug": "as-built-review",
+     "title": "As-built review",
+     "aka": [
+      "as-built",
+      "as-planned"
+     ],
+     "mh": [
+      "I2"
+     ],
+     "ch": [
+      "6",
+      "7"
+     ],
+     "home": "6",
+     "terms": [
+      "as-built review",
+      "as-built mechanical handling",
+      "as-planned mechanical handling study",
+      "as-planned study"
+     ]
+    },
+    {
+     "slug": "management-of-change",
+     "title": "Management of change (MOC)",
+     "aka": [
+      "management of change",
+      "\\bMOCs?\\b"
+     ],
+     "mh": [
+      "I1"
+     ],
+     "ch": [
+      "7"
+     ],
+     "home": "7",
+     "terms": [
+      "management of change",
+      "MOC"
+     ]
+    },
+    {
+     "slug": "handling-work-instruction",
+     "title": "Handling work instruction",
+     "aka": [
+      "handling work instructions?",
+      "work instructions?"
+     ],
+     "mh": [
+      "I3"
+     ],
+     "ch": [
+      "7"
+     ],
+     "home": "7",
+     "terms": [
+      "handling work instruction"
+     ]
+    },
+    {
+     "slug": "shutdown-handling-procedure",
+     "title": "Shutdown handling procedure",
+     "aka": [
+      "shutdown handling procedures?"
+     ],
+     "mh": [
+      "I5"
+     ],
+     "ch": [
+      "7"
+     ],
+     "home": "7",
+     "terms": [
+      "shutdown handling procedure"
+     ]
+    },
+    {
+     "slug": "shutdown",
+     "title": "Shutdown",
+     "aka": [
+      "shutdowns?",
+      "turnarounds?",
+      "shutdown cycles?"
+     ],
+     "mh": [
+      "I5"
+     ],
+     "ch": [
+      "2",
+      "4",
+      "7"
+     ],
+     "home": "7",
+     "note": "MEMORY.md Terminology: “shutdown” is the term; “turnaround” a synonym mentioned once (author, 2026-12-07).",
+     "terms": [
+      "shutdown",
+      "turnaround"
+     ]
+    },
+    {
+     "slug": "cmms-task-list",
+     "title": "CMMS task list",
+     "aka": [
+      "\\bCMMS\\b",
+      "task lists?",
+      "SAP PM",
+      "work orders?"
+     ],
+     "mh": [
+      "I4"
+     ],
+     "ch": [
+      "7"
+     ],
+     "home": "7",
+     "terms": [
+      "CMMS task list",
+      "task list",
+      "CMMS"
+     ]
+    },
+    {
+     "slug": "criticality",
+     "title": "Criticality",
+     "aka": [
+      "criticality",
+      "critical (items?|equipment|valves?)",
+      "Z-008"
+     ],
+     "mh": [
+      "B3"
+     ],
+     "ch": [
+      "2",
+      "7"
+     ],
+     "home": "2",
+     "terms": [
+      "criticality"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Design provisions",
+   "cards": [
+    {
+     "slug": "removable-spool",
+     "title": "Removable spool",
+     "aka": [
+      "removable spools?",
+      "spools?\\b",
+      "break-?out flanges?",
+      "break flanges?"
+     ],
+     "mh": [
+      "J10"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "removable spool",
+      "spool"
+     ]
+    },
+    {
+     "slug": "blinding",
+     "title": "Blinding (blinds and spades)",
+     "aka": [
+      "blind(s|ing)?\\b",
+      "spades?\\b",
+      "spectacle blinds?",
+      "figure-?8s?",
+      "line blanks?",
+      "spectacle blanks?",
+      "paddle (blanks?|spacers?)",
+      "blank design"
+     ],
+     "mh": [
+      "I6",
+      "J10"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "blinding",
+      "blind",
+      "spade",
+      "spectacle blind"
+     ]
+    },
+    {
+     "slug": "isolation",
+     "title": "Isolation",
+     "aka": [
+      "isolation",
+      "double block and bleed",
+      "lockout"
+     ],
+     "mh": [
+      "I6"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "pending: Q3",
+     "terms": [
+      "isolation"
+     ]
+    },
+    {
+     "slug": "pipe-support",
+     "title": "Pipe support",
+     "aka": [
+      "pipe supports?",
+      "piping supports?",
+      "supported piping"
+     ],
+     "mh": [
+      "J10"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "pipe support"
+     ]
+    },
+    {
+     "slug": "skid",
+     "title": "Skid",
+     "aka": [
+      "skids?\\b",
+      "packages?\\b"
+     ],
+     "mh": [
+      "H4"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "1",
+     "terms": [
+      "skid"
+     ]
+    },
+    {
+     "slug": "cable-tray",
+     "title": "Cable tray",
+     "aka": [
+      "cable trays?"
+     ],
+     "mh": [
+      "D2"
+     ],
+     "ch": [
+      "1",
+      "6",
+      "7"
+     ],
+     "home": "1",
+     "terms": [
+      "cable tray"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Safety of handling work",
+   "cards": [
+    {
+     "slug": "confined-space",
+     "title": "Confined space",
+     "aka": [
+      "confined spaces?"
+     ],
+     "mh": [
+      "K3"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "pending: Q9",
+     "terms": [
+      "confined space"
+     ]
+    },
+    {
+     "slug": "working-at-height",
+     "title": "Working at height",
+     "aka": [
+      "work(ing)? at height",
+      "WAHR",
+      "fall protection"
+     ],
+     "mh": [
+      "K2"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "working at height",
+      "work at height"
+     ]
+    },
+    {
+     "slug": "hazardous-area",
+     "title": "Hazardous area",
+     "aka": [
+      "hazardous areas?",
+      "ATEX",
+      "ignition sources?"
+     ],
+     "mh": [
+      "K2"
+     ],
+     "ch": [
+      "5"
+     ],
+     "home": "5",
+     "terms": [
+      "hazardous area"
+     ]
+    },
+    {
+     "slug": "permit-to-work",
+     "title": "Permit to work",
+     "aka": [
+      "permits? to work",
+      "permit and close-out",
+      "\\bPTW\\b"
+     ],
+     "mh": [
+      "I6"
+     ],
+     "ch": [
+      "5",
+      "7"
+     ],
+     "home": "pending: Q3",
+     "terms": [
+      "permit to work"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Items",
+   "cards": [
+    {
+     "slug": "pump",
+     "title": "Pump",
+     "aka": [
+      "pumps?\\b"
+     ],
+     "mh": [
+      "J02"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "pump"
+     ]
+    },
+    {
+     "slug": "electric-motor",
+     "title": "Electric motor",
+     "aka": [
+      "(electric )?motors?\\b"
+     ],
+     "mh": [
+      "J04",
+      "J13"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "electric motor"
+     ]
+    },
+    {
+     "slug": "tube-bundle",
+     "title": "Tube bundle",
+     "aka": [
+      "(tube )?bundles?\\b"
+     ],
+     "mh": [
+      "J05",
+      "J07"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "tube bundle",
+      "bundle"
+     ]
+    },
+    {
+     "slug": "air-cooler",
+     "title": "Air cooler",
+     "aka": [
+      "air coolers?",
+      "air-cooled heat exchangers?",
+      "fin-?fans?"
+     ],
+     "mh": [
+      "J07"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "air cooler"
+     ]
+    },
+    {
+     "slug": "safety-valve",
+     "title": "Safety valve (PSV)",
+     "aka": [
+      "\\bPSVs?\\b",
+      "(pressure )?(safety|relief) valves?"
+     ],
+     "mh": [
+      "J09"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "safety valve",
+      "PSV",
+      "pressure safety valve"
+     ]
+    },
+    {
+     "slug": "valve",
+     "title": "Valve",
+     "aka": [
+      "valves?\\b"
+     ],
+     "mh": [
+      "J08"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "valve"
+     ]
+    },
+    {
+     "slug": "filter-element",
+     "title": "Filter element",
+     "aka": [
+      "filter (elements?|cartridges?|baskets?)",
+      "filters?\\b",
+      "strainers?"
+     ],
+     "mh": [
+      "J11"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "filter element"
+     ]
+    },
+    {
+     "slug": "catalyst",
+     "title": "Catalyst",
+     "aka": [
+      "catalyst"
+     ],
+     "mh": [
+      "J12"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "catalyst"
+     ]
+    },
+    {
+     "slug": "burner",
+     "title": "Burner",
+     "aka": [
+      "burners?"
+     ],
+     "mh": [
+      "J14"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "burner"
+     ]
+    },
+    {
+     "slug": "vessel",
+     "title": "Vessel",
+     "aka": [
+      "vessels?\\b",
+      "drums?\\b",
+      "pressure vessels?"
+     ],
+     "mh": [
+      "J01"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "vessel",
+      "pressure vessel",
+      "drum"
+     ]
+    },
+    {
+     "slug": "manway",
+     "title": "Manway",
+     "aka": [
+      "manways?",
+      "manholes?",
+      "manway covers?"
+     ],
+     "mh": [
+      "J01"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "manway",
+      "manhole"
+     ]
+    },
+    {
+     "slug": "column-internals",
+     "title": "Column and vessel internals",
+     "aka": [
+      "internals",
+      "(?<!cable )trays?\\b",
+      "packing\\b",
+      "demisters?"
+     ],
+     "mh": [
+      "J12"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "column internals",
+      "vessel internals"
+     ]
+    },
+    {
+     "slug": "rotating-machinery",
+     "title": "Rotating machinery",
+     "aka": [
+      "rotating (machinery|equipment)"
+     ],
+     "mh": [
+      "J02",
+      "J03",
+      "J04"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "rotating machinery"
+     ]
+    },
+    {
+     "slug": "compressor",
+     "title": "Compressor",
+     "aka": [
+      "compressors?"
+     ],
+     "mh": [
+      "J03"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "pending: Q5",
+     "terms": [
+      "compressor"
+     ]
+    },
+    {
+     "slug": "spared-machine",
+     "title": "Spared and unspared machines",
+     "aka": [
+      "(un)?spared (machines?|pumps?|equipment|compressors?)"
+     ],
+     "mh": [
+      "B3",
+      "J02"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "spared machine",
+      "unspared machine"
+     ]
+    },
+    {
+     "slug": "heat-exchanger",
+     "title": "Heat exchanger",
+     "aka": [
+      "(heat )?exchangers?",
+      "shell[- ]and[- ]tube"
+     ],
+     "mh": [
+      "J05",
+      "J06"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "heat exchanger",
+      "shell-and-tube exchanger",
+      "exchanger"
+     ]
+    },
+    {
+     "slug": "double-pipe-exchanger",
+     "title": "Double-pipe exchanger",
+     "aka": [
+      "double[- ]pipe (heat )?exchangers?",
+      "hairpin"
+     ],
+     "mh": [
+      "J06"
+     ],
+     "ch": [
+      "2",
+      "3",
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "double-pipe exchanger"
+     ],
+     "note": "MEMORY.md decision log 2026-12-07 (author): removable and non-removable types exist; removable: plan pull space and a handling method; non-removable: head reachable, space for cleaning in place."
+    },
+    {
+     "slug": "piping",
+     "title": "Piping",
+     "aka": [
+      "piping\\b",
+      "pipework",
+      "pipe spools?"
+     ],
+     "mh": [
+      "J10"
+     ],
+     "ch": [
+      "1",
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "piping"
+     ]
+    },
+    {
+     "slug": "expansion-joint",
+     "title": "Expansion joint",
+     "aka": [
+      "expansion joints?",
+      "bellows"
+     ],
+     "mh": [
+      "J10"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "expansion joint",
+      "bellows"
+     ]
+    },
+    {
+     "slug": "instrument",
+     "title": "Instrument",
+     "aka": [
+      "instruments?\\b",
+      "transmitters?",
+      "analy[sz]ers?"
+     ],
+     "mh": [
+      "J17"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "instrument"
+     ]
+    },
+    {
+     "slug": "rupture-disc",
+     "title": "Rupture disc",
+     "aka": [
+      "rupture dis[ck]s?",
+      "bursting dis[ck]s?"
+     ],
+     "mh": [
+      "J09"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "rupture disc"
+     ]
+    },
+    {
+     "slug": "transformer",
+     "title": "Transformer",
+     "aka": [
+      "transformers?"
+     ],
+     "mh": [
+      "J13"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "transformer"
+     ]
+    },
+    {
+     "slug": "fired-heater",
+     "title": "Fired heater",
+     "aka": [
+      "fired heaters?",
+      "furnaces?"
+     ],
+     "mh": [
+      "J14"
+     ],
+     "ch": [
+      "8"
+     ],
+     "home": "8",
+     "terms": [
+      "fired heater"
+     ]
+    }
+   ]
+  }
+ ]
+}

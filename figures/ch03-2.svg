@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="175mm" height="118mm" viewBox="0 0 175 118" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 3.2 Route table, extract</title>
+<rect x="0" y="0" width="175" height="118" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchk" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+</defs>
+<rect x="1" y="1" width="173" height="8.9" fill="#dde7f0" stroke="none"/>
+<text x="2" y="4.3" font-weight="bold">Tag</text>
+<text x="13" y="4.3" font-weight="bold">Removable</text>
+<text x="13" y="7.55" font-weight="bold">equipment part</text>
+<text x="36" y="4.3" font-weight="bold">Leg</text>
+<text x="43" y="4.3" font-weight="bold">From</text>
+<text x="60.5" y="4.3" font-weight="bold">To</text>
+<text x="79" y="4.3" font-weight="bold">Method</text>
+<text x="102" y="4.3" font-weight="bold">Transport</text>
+<text x="102" y="7.55" font-weight="bold">class</text>
+<text x="116" y="4.3" font-weight="bold">Route conditions</text>
+<text x="152" y="4.3" font-weight="bold">Handling safety</text>
+<line x1="1" y1="1" x2="174" y2="1" stroke="#000" stroke-width="0.6"/>
+<line x1="1" y1="9.9" x2="174" y2="9.9" stroke="#000" stroke-width="0.35"/>
+<text x="2" y="13.2">P-301</text>
+<text x="13" y="13.2">Rotating</text>
+<text x="13" y="16.45">assembly, 650 kg,</text>
+<text x="13" y="19.7">1.6 × 0.7 × 0.8 m</text>
+<text x="38.5" y="13.2" text-anchor="middle">1</text>
+<text x="43" y="13.2">Pump</text>
+<text x="43" y="16.45">baseplate,</text>
+<text x="43" y="19.7">+6.5 m</text>
+<text x="60.5" y="13.2">Trolley beside</text>
+<text x="60.5" y="16.45">pump</text>
+<text x="79" y="13.2">C1 fixed lifting</text>
+<text x="79" y="16.45">point and chain</text>
+<text x="79" y="19.7">hoist (Ch. 2)</text>
+<text x="108" y="13.2" text-anchor="middle">—</text>
+<text x="116" y="13.2">Padeye above pump; 1.2 m</text>
+<text x="116" y="16.45">clear floor beside baseplate</text>
+<text x="152" y="13.2">No person under</text>
+<text x="152" y="16.45">the load</text>
+<line x1="1" y1="22.05" x2="174" y2="22.05" stroke="#808080" stroke-width="0.2"/>
+<text x="2" y="25.35">P-301</text>
+<text x="13" y="25.35">Rotating</text>
+<text x="13" y="28.6">assembly</text>
+<text x="38.5" y="25.35" text-anchor="middle">2</text>
+<text x="43" y="25.35">Trolley</text>
+<text x="43" y="28.6">beside pump</text>
+<text x="60.5" y="25.35">TP-1, deck</text>
+<text x="60.5" y="28.6">edge</text>
+<text x="79" y="25.35">Hand trolley, 14 m</text>
+<text x="108" y="25.35" text-anchor="middle">2</text>
+<text x="116" y="25.35">Handling way 1.5 m wide</text>
+<text x="116" y="28.6">(Eq. 3.1), 2.5 m clear height;</text>
+<text x="116" y="31.85">level; deck rated for a 2.5 kN</text>
+<text x="116" y="35.1">wheel load (Eq. 3.2); no</text>
+<text x="116" y="38.35">kerbs or drain covers</text>
+<text x="152" y="25.35">Route marked;</text>
+<text x="152" y="28.6">does not block an</text>
+<text x="152" y="31.85">escape route</text>
+<text x="152" y="35.1">during the move</text>
+<line x1="1" y1="40.7" x2="174" y2="40.7" stroke="#808080" stroke-width="0.2"/>
+<text x="2" y="44">P-301</text>
+<text x="13" y="44">Rotating</text>
+<text x="13" y="47.25">assembly</text>
+<text x="38.5" y="44" text-anchor="middle">3</text>
+<text x="43" y="44">TP-1, +6.5 m</text>
+<text x="60.5" y="44">Local laydown</text>
+<text x="60.5" y="47.25">zone LZ-L1,</text>
+<text x="60.5" y="50.5">grade</text>
+<text x="79" y="44">C2 monorail</text>
+<text x="79" y="47.25">extension beyond</text>
+<text x="79" y="50.5">deck edge</text>
+<text x="108" y="44" text-anchor="middle">—</text>
+<text x="116" y="44">Beam 2.0 m beyond deck</text>
+<text x="116" y="47.25">edge; removable handrail</text>
+<text x="116" y="50.5">section; 6.5 m clear drop</text>
+<text x="152" y="44">Drop zone</text>
+<text x="152" y="47.25">barriered during</text>
+<text x="152" y="50.5">lowering; fall</text>
+<text x="152" y="53.75">protection at open</text>
+<text x="152" y="57">edge</text>
+<line x1="1" y1="59.35" x2="174" y2="59.35" stroke="#808080" stroke-width="0.2"/>
+<text x="2" y="62.65">P-301</text>
+<text x="13" y="62.65">Rotating</text>
+<text x="13" y="65.9">assembly</text>
+<text x="38.5" y="62.65" text-anchor="middle">4</text>
+<text x="43" y="62.65">LZ-L1, grade</text>
+<text x="60.5" y="62.65">LZ-3</text>
+<text x="79" y="62.65">Forklift, 40 m</text>
+<text x="108" y="62.65" text-anchor="middle">3</text>
+<text x="116" y="62.65">Paved route; 3.2 m clear</text>
+<text x="116" y="65.9">height under pipe rack</text>
+<text x="116" y="69.15">crossing</text>
+<text x="152" y="62.65">Route separated</text>
+<text x="152" y="65.9">from walkway</text>
+<line x1="1" y1="71.5" x2="174" y2="71.5" stroke="#808080" stroke-width="0.2"/>
+<text x="2" y="74.8">P-301</text>
+<text x="13" y="74.8">Rotating</text>
+<text x="13" y="78.05">assembly</text>
+<text x="38.5" y="74.8" text-anchor="middle">—</text>
+<text x="43" y="74.8">LZ-3</text>
+<text x="60.5" y="74.8">Workshop</text>
+<text x="79" y="74.8">Truck with loader</text>
+<text x="79" y="78.05">crane</text>
+<text x="108" y="74.8" text-anchor="middle">4</text>
+<text x="116" y="74.8">LZ-3 reachable by truck;</text>
+<text x="116" y="78.05">rated for the load</text>
+<text x="152" y="74.8">No lifting path</text>
+<text x="152" y="78.05">from LZ-3 crosses</text>
+<text x="152" y="81.3">equipment in</text>
+<text x="152" y="84.55">service</text>
+<line x1="1" y1="86.9" x2="174" y2="86.9" stroke="#808080" stroke-width="0.2"/>
+<line x1="1" y1="86.9" x2="174" y2="86.9" stroke="#000" stroke-width="0.6"/>
+<line x1="12" y1="1" x2="12" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="35" y1="1" x2="35" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="42" y1="1" x2="42" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="59.5" y1="1" x2="59.5" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="78" y1="1" x2="78" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="101" y1="1" x2="101" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="115" y1="1" x2="115" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<line x1="151" y1="1" x2="151" y2="86.9" stroke="#808080" stroke-width="0.15"/>
+<text x="1" y="90.5" font-style="italic">Key: C1, C2: handling sub-classes of the lifting matrix (§2.4.5), used for the lifts. 2, 3, 4: transport classes (Table 3.1), used for horizontal legs and the</text>
+<text x="1" y="93.75" font-style="italic">pickup. A leg carries one code or the other, never both. TP: transfer point (§3.4.6). LZ: laydown zone (§3.4.2); LZ-L: local laydown zone.</text>
+<text x="1" y="97.6" font-style="italic">Values illustrative. Onshore process structure, 60% model review.</text>
+</svg>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="118mm" height="128mm" viewBox="0 0 118 128" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 8.2 The pull space as a volume</title>
+<rect x="0" y="0" width="118" height="128" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+</defs>
+<text xml:space="preserve" x="2" y="5.5" font-weight="bold" font-size="2.9"><tspan>Plan</tspan></text>
+<rect x="76.6" y="14.24" width="30.4" height="39.52" fill="#e6e6e6" stroke="none"/>
+<line x1="76.6" y1="14.24" x2="76.6" y2="53.76" stroke="#000" stroke-width="0.35"/>
+<rect x="75.7" y="14.24" width="0.9" height="39.52" fill="#fff" stroke="#808080" stroke-width="0.2"/>
+<rect x="38.6" y="30.2" width="33.06" height="7.6" fill="url(#hatchb)" stroke="#4a6f8f" stroke-width="0.35"/>
+<rect x="15.8" y="47.3" width="57" height="2.28" fill="#fff" stroke="#808080" stroke-width="0.2"/>
+<line x1="17.7" y1="47.3" x2="17.7" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="21.5" y1="47.3" x2="21.5" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="25.3" y1="47.3" x2="25.3" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="29.1" y1="47.3" x2="29.1" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="32.9" y1="47.3" x2="32.9" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="36.7" y1="47.3" x2="36.7" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="40.5" y1="47.3" x2="40.5" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="44.3" y1="47.3" x2="44.3" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="48.1" y1="47.3" x2="48.1" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="51.9" y1="47.3" x2="51.9" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="55.7" y1="47.3" x2="55.7" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="59.5" y1="47.3" x2="59.5" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="63.3" y1="47.3" x2="63.3" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="67.1" y1="47.3" x2="67.1" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="70.9" y1="47.3" x2="70.9" y2="49.58" stroke="#808080" stroke-width="0.15"/>
+<line x1="34.8" y1="41.6" x2="69" y2="41.6" stroke="#808080" stroke-width="0.3"/>
+<path d="M54.2,40.6 L57.2,42.6 L57.2,40.6 L54.2,42.6 Z" fill="#fff" stroke="#808080" stroke-width="0.2"/>
+<rect x="45.2" y="25.78" width="2" height="2" fill="#fff" stroke="#808080" stroke-width="0.2"/>
+<line x1="34.8" y1="26.78" x2="50" y2="26.78" stroke="#808080" stroke-width="0.3"/>
+<circle cx="67.48" cy="25.64" r="1" fill="#fff" stroke="#808080" stroke-width="0.2"/>
+<line x1="66.78" y1="24.94" x2="68.18" y2="26.34" stroke="#808080" stroke-width="0.15"/>
+<line x1="66.78" y1="26.34" x2="68.18" y2="24.94" stroke="#808080" stroke-width="0.15"/>
+<rect x="14.28" y="31.72" width="24.32" height="4.56" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="38.2" y="30.96" width="0.8" height="6.08" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="17.84" y="30.58" width="2" height="6.84" fill="none" stroke="#000" stroke-width="0.25"/>
+<rect x="33.04" y="30.58" width="2" height="6.84" fill="none" stroke="#000" stroke-width="0.25"/>
+<rect x="27.2" y="32.1" width="22.8" height="3.8" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<rect x="38.6" y="31.15" width="29.26" height="5.7" fill="none" stroke="#000" stroke-width="0.35"/>
+<line x1="12" y1="34" x2="105.48" y2="34" stroke="#000" stroke-width="0.2" stroke-dasharray="4 0.8 0.8 0.8"/>
+<circle cx="53.23" cy="34" r="1.1" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="51.63" y1="34" x2="54.83" y2="34" stroke="#000" stroke-width="0.2"/>
+<rect x="79.26" y="20.32" width="25.08" height="27.36" fill="none" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 0.8"/>
+<rect x="82.3" y="29.06" width="19" height="9.88" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<line x1="85.72" y1="38.94" x2="81.92" y2="44.26" stroke="#000" stroke-width="0.3"/>
+<rect x="81.02" y="43.36" width="1.8" height="1.8" fill="#808080" stroke="#000" stroke-width="0.25"/>
+<line x1="85.72" y1="29.06" x2="81.92" y2="23.74" stroke="#000" stroke-width="0.3"/>
+<rect x="81.02" y="22.84" width="1.8" height="1.8" fill="#808080" stroke="#000" stroke-width="0.25"/>
+<line x1="97.88" y1="38.94" x2="101.68" y2="44.26" stroke="#000" stroke-width="0.3"/>
+<rect x="100.78" y="43.36" width="1.8" height="1.8" fill="#808080" stroke="#000" stroke-width="0.25"/>
+<line x1="97.88" y1="29.06" x2="101.68" y2="23.74" stroke="#000" stroke-width="0.3"/>
+<rect x="100.78" y="22.84" width="1.8" height="1.8" fill="#808080" stroke="#000" stroke-width="0.25"/>
+<circle cx="87.24" cy="34" r="1.6" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text xml:space="preserve" x="15.04" y="29.52" font-size="2.5"><tspan>exchanger</tspan></text>
+<text xml:space="preserve" x="34.04" y="40.42" text-anchor="middle" font-size="2.5"><tspan>fixed saddle</tspan></text>
+<text xml:space="preserve" x="38.6" y="52.98" text-anchor="middle" font-size="2.5"><tspan>channel flange</tspan></text>
+<line x1="38.6" y1="50.48" x2="38.6" y2="37.44" stroke="#000" stroke-width="0.18"/>
+<text xml:space="preserve" x="91.8" y="17.24" text-anchor="middle" font-size="2.5"><tspan>road</tspan></text>
+<text xml:space="preserve" x="91.8" y="51.08" text-anchor="middle" font-size="2.5"><tspan>crane staging area</tspan></text>
+<text xml:space="preserve" x="55.7" y="45.5" text-anchor="middle" font-size="2.5" fill="#808080"><tspan>valve</tspan></text>
+<text xml:space="preserve" x="14.8" y="49.34" text-anchor="end" font-size="2.5" fill="#808080"><tspan>cable tray</tspan></text>
+<text xml:space="preserve" x="75.2" y="16.64" text-anchor="end" font-size="2.5" fill="#808080"><tspan>kerb</tspan></text>
+<line x1="38.6" y1="29.4" x2="38.6" y2="4.2" stroke="#000" stroke-width="0.15"/>
+<line x1="67.86" y1="29.4" x2="67.86" y2="4.2" stroke="#000" stroke-width="0.15"/>
+<line x1="71.66" y1="29.4" x2="71.66" y2="4.2" stroke="#000" stroke-width="0.15"/>
+<line x1="38.6" y1="11" x2="67.86" y2="11" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="67.86" y1="11" x2="71.66" y2="11" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="38.6" y1="5" x2="71.66" y2="5" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text xml:space="preserve" x="53.23" y="10.2" text-anchor="middle"><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">x</tspan><tspan dy="-0.6">​</tspan></text>
+<text xml:space="preserve" x="72.86" y="11.9"><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">w</tspan><tspan dy="-0.6">​</tspan></text>
+<text xml:space="preserve" x="72.86" y="5.9"><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">ps</tspan><tspan dy="-0.6"> ≥ max(</tspan><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">tb</tspan><tspan dy="-0.6">, </tspan><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">x</tspan><tspan dy="-0.6">) + </tspan><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">w</tspan><tspan dy="-0.6">  (Eq. 8.1)</tspan></text>
+<rect x="35.02" y="22.205" width="14.76" height="3" fill="#fff"/>
+<text xml:space="preserve" x="42.4" y="24.58" text-anchor="middle" font-size="2.5" fill="#808080"><tspan>pipe support</tspan></text>
+<rect x="60.308" y="21.065" width="14.344" height="3" fill="#fff"/>
+<text xml:space="preserve" x="67.48" y="23.44" text-anchor="middle" font-size="2.5" fill="#808080"><tspan>lighting pole</tspan></text>
+<line x1="72.46" y1="30.2" x2="74.66" y2="30.2" stroke="#000" stroke-width="0.15"/>
+<line x1="72.46" y1="37.8" x2="74.66" y2="37.8" stroke="#000" stroke-width="0.15"/>
+<line x1="73.86" y1="30.2" x2="73.86" y2="37.8" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="76.844" y1="38.574" x2="74.16" y2="35.5" stroke="#000" stroke-width="0.18"/>
+<circle cx="78.16" cy="40.08" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="78.16" y="40.98" text-anchor="middle" font-weight="bold" font-size="2.5">5</text>
+<line x1="102.41" y1="13.198" x2="100.92" y2="20.32" stroke="#000" stroke-width="0.18"/>
+<circle cx="102.82" cy="11.24" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="102.82" y="12.14" text-anchor="middle" font-weight="bold" font-size="2.5">6</text>
+<line x1="56.758" y1="27.652" x2="50.3" y2="26.78" stroke="#000" stroke-width="0.18"/>
+<circle cx="58.74" cy="27.92" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="58.74" y="28.82" text-anchor="middle" font-weight="bold" font-size="2.5">7</text>
+<line x1="60.54" y1="27.02" x2="66.58" y2="26.04" stroke="#000" stroke-width="0.18"/>
+<line x1="19.6" y1="51.58" x2="19.6" y2="49.78" stroke="#000" stroke-width="0.18"/>
+<circle cx="19.6" cy="53.58" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="19.6" y="54.48" text-anchor="middle" font-weight="bold" font-size="2.5">7</text>
+<text xml:space="preserve" x="2" y="62" font-weight="bold" font-size="2.9"><tspan>Elevation</tspan></text>
+<line x1="12" y1="98" x2="107" y2="98" stroke="#000" stroke-width="0.6"/>
+<rect x="12" y="98" width="95" height="1.0" fill="url(#hatch)" stroke="none"/>
+<rect x="75.7" y="97.24" width="0.9" height="0.76" fill="#fff" stroke="#808080" stroke-width="0.2"/>
+<rect x="38.6" y="87.36" width="33.06" height="8.36" fill="none" stroke="#4a6f8f" stroke-width="0.35"/>
+<path d="M16.64,98 L21.04,98 L20.04,94.58 L17.64,94.58 Z" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<path d="M31.84,98 L36.24,98 L35.24,94.58 L32.84,94.58 Z" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text xml:space="preserve" x="34.04" y="96.86" text-anchor="middle" font-weight="bold" font-size="2.5"><tspan>F</tspan></text>
+<rect x="14.28" y="90.02" width="24.32" height="4.56" rx="0.4" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="38.2" y="89.26" width="0.8" height="6.08" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="27.2" y="90.4" width="22.8" height="3.8" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8"/>
+<rect x="38.6" y="88.12" width="29.26" height="1.52" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="39" y="89.64" width="0.9" height="5.32" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="66.56" y="89.64" width="1.3" height="4.56" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="46.2" y1="89.64" x2="46.2" y2="94.77" stroke="#808080" stroke-width="0.2"/>
+<line x1="53.23" y1="89.64" x2="53.23" y2="94.77" stroke="#808080" stroke-width="0.2"/>
+<line x1="60.26" y1="89.64" x2="60.26" y2="94.77" stroke="#808080" stroke-width="0.2"/>
+<line x1="41.64" y1="94.77" x2="66.72" y2="94.77" stroke="#808080" stroke-width="0.2"/>
+<path d="M43.16,88.12 L53.23,81.66 L63.3,88.12" fill="none" stroke="#000" stroke-width="0.25"/>
+<path d="M53.23,81.66 q-1.0,0 -1.0,-0.9 M53.23,81.66 L53.23,80.14" fill="none" stroke="#000" stroke-width="0.35"/>
+<rect x="52.03" y="76.72" width="2.4" height="3.42" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="53.23" y1="76.72" x2="53.23" y2="66.08" stroke="#000" stroke-width="0.2"/>
+<text xml:space="preserve" x="54.23" y="68.08" font-size="2.5"><tspan>to crane</tspan></text>
+<rect x="79.64" y="91.92" width="24.32" height="2.28" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<circle cx="83.44" cy="95.91" r="1.71" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="88" cy="95.91" r="1.71" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="96.36" cy="95.91" r="1.71" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="100.92" cy="95.91" r="1.71" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<rect x="80.26" y="97.43" width="1.8" height="0.57" fill="#808080" stroke="#000" stroke-width="0.2"/>
+<line x1="81.16" y1="97.43" x2="81.16" y2="94.2" stroke="#000" stroke-width="0.3"/>
+<rect x="101.54" y="97.43" width="1.8" height="0.57" fill="#808080" stroke="#000" stroke-width="0.2"/>
+<line x1="102.44" y1="97.43" x2="102.44" y2="94.2" stroke="#000" stroke-width="0.3"/>
+<rect x="81.16" y="87.36" width="15.2" height="4.56" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="85.72" y1="88.12" x2="69.19" y2="66.08" stroke="#000" stroke-width="0.6"/>
+<text xml:space="preserve" x="91.8" y="102.4" text-anchor="middle" font-size="2.5"><tspan>crane staging area</tspan></text>
+<line x1="72.46" y1="87.36" x2="74.66" y2="87.36" stroke="#000" stroke-width="0.15"/>
+<line x1="72.46" y1="95.72" x2="74.66" y2="95.72" stroke="#000" stroke-width="0.15"/>
+<line x1="73.86" y1="87.36" x2="73.86" y2="95.72" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="75.607" y1="81.682" x2="74.06" y2="87.06" stroke="#000" stroke-width="0.18"/>
+<circle cx="76.16" cy="79.76" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="76.16" y="80.66" text-anchor="middle" font-weight="bold" font-size="2.5">5</text>
+<line x1="100.722" y1="84.936" x2="99.4" y2="87.36" stroke="#000" stroke-width="0.18"/>
+<circle cx="101.68" cy="83.18" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="101.68" y="84.08" text-anchor="middle" font-weight="bold" font-size="2.5">6</text>
+<line x1="73.709" y1="101.836" x2="76" y2="98.4" stroke="#000" stroke-width="0.18"/>
+<circle cx="72.6" cy="103.5" r="2" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<text x="72.6" y="104.4" text-anchor="middle" font-weight="bold" font-size="2.5">7</text>
+<line x1="27.2" y1="95" x2="27.2" y2="103.8" stroke="#000" stroke-width="0.15"/>
+<line x1="50" y1="95" x2="50" y2="103.8" stroke="#000" stroke-width="0.15"/>
+<line x1="27.2" y1="103" x2="50" y2="103" stroke="#000" stroke-width="0.18" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<rect x="36.335" y="99.73" width="4.531" height="3.12" fill="#fff"/>
+<text xml:space="preserve" x="38.6" y="102.2" text-anchor="middle"><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">tb</tspan><tspan dy="-0.6">​</tspan></text>
+<text xml:space="preserve" x="15.04" y="85.42" font-size="2.5"><tspan>bundle, half</tspan></text>
+<text xml:space="preserve" x="15.04" y="88.37" font-size="2.5"><tspan>withdrawn</tspan></text>
+<text xml:space="preserve" x="44.68" y="84.32" text-anchor="end" font-size="2.5"><tspan>extractor</tspan></text>
+<line x1="42.78" y1="84.92" x2="40.88" y2="87.92" stroke="#000" stroke-width="0.18"/>
+<text xml:space="preserve" x="2" y="110.5" font-size="2.5"><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">tb</tspan><tspan dy="-0.6"> bundle length;  </tspan><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">x</tspan><tspan dy="-0.6"> extractor length (where one is used);  </tspan><tspan font-style="italic">L</tspan><tspan dy="0.6" font-size="2.5">w</tspan><tspan dy="-0.6"> working allowance.</tspan></text>
+<text xml:space="preserve" x="2" y="113.5" font-size="2.5"><tspan>5  Width and height of the volume: bundle with handling clearance, at bundle height.</tspan></text>
+<text xml:space="preserve" x="2" y="116.5" font-size="2.5"><tspan>6  Crane staging area in line with the pull axis.</tspan></text>
+<text xml:space="preserve" x="2" y="119.5" font-size="2.5"><tspan>7  Items that are kept out of the volume for the life of the plant.</tspan></text>
+<text xml:space="preserve" x="2" y="124.1" font-style="italic" font-size="2.5"><tspan>The extractor, not the bundle, sets the pull space (Chapter 5).</tspan></text>
+<text xml:space="preserve" x="116" y="124.1" text-anchor="end" font-style="italic" font-size="2.5"><tspan>[CHECK: author, formula]</tspan></text>
+</svg>

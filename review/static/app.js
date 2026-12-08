@@ -1,13 +1,14 @@
 /* Book audit tool — front end. Talks to review/desk.py (127.0.0.1 only).
-   Routes: #/  overview · #/ch/<chapter>/<file>[/<key>] chapter file · #/notes notes log */
+   Routes: #/  overview · #/ch/<chapter>/<file>[/<key>] chapter file · #/card/<file>[/<key>] knowledge card · #/notes notes log */
 (function () {
   "use strict";
   var TYPES = [["comment", "Comment"], ["question", "Question"], ["cut", "Cut"], ["expand", "Expand"], ["fact", "Fact check"], ["rewrite", "Rewrite"]];
   var TYPE_LABEL = {}; TYPES.forEach(function (t) { TYPE_LABEL[t[0]] = t[1]; }); TYPE_LABEL.voice = "Voice";
-  var FILE_LABEL = { "draft.md": "Draft", "plan.md": "Plan", "brief.md": "Brief", "notes.md": "Notes" };
+  var FILE_LABEL = { "draft.md": "Draft", "plan.md": "Plan", "brief.md": "Brief", "notes.md": "Notes", "research.md": "Research", "extracts.md": "Extracts" };
   var side = document.getElementById("side"), main = document.getElementById("main"), sp = document.getElementById("search-panel");
-  var S = { chapters: [], statuses: [], book: "", wpp: 350 }, R = { notes: [], paragraphs: {}, chapters: {} };
+  var S = { chapters: [], statuses: [], book: "", wpp: 350, cards: [], cardStatuses: [] }, R = { notes: [], paragraphs: {}, chapters: {} };
   var cur = { blocks: [], ch: null, f: null };
+  var cardLinks = false; // while a card renders, [Title](slug.md) links open that card
 
   // ---------- helpers ----------
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -31,7 +32,9 @@
   function chTitle(c) { return c.title.replace(/^Ch\.\s*\d+\s*[—-]\s*/, "").replace(/\s*[—-]\s*Brief$/, ""); }
   function chap(ch) { for (var i = 0; i < S.chapters.length; i++) if (S.chapters[i].ch === ch) return S.chapters[i]; return null; }
   function slug(s) { return s.replace(/[^A-Za-z0-9]+/g, "-"); }
-  function href(ch, f, key) { return "#/ch/" + ch + "/" + f + (key ? "/" + encodeURIComponent(key) : ""); }
+  function card(f) { for (var i = 0; i < S.cards.length; i++) if (S.cards[i].f === f) return S.cards[i]; return null; }
+  function whereLabel(ch, f) { if (ch === "cards") { var k = card(f); return "Card · " + (k ? k.title : f); } var c = chap(ch); return (c ? chCode(c.ch) : ch) + " · " + (FILE_LABEL[f] || f); }
+  function href(ch, f, key) { if (ch === "cards") return "#/card/" + f + (key ? "/" + encodeURIComponent(key) : ""); return "#/ch/" + ch + "/" + f + (key ? "/" + encodeURIComponent(key) : ""); }
   function notesWhere(fn) { return R.notes.filter(fn); }
   function openCount(fn) { return R.notes.filter(function (n) { return n.status !== "resolved" && (!fn || fn(n)); }).length; }
   function approvedKey(ch, f, key) { return ch + "/" + f + "#" + key; }
@@ -43,14 +46,25 @@
     var out = esc(s);
     out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
     out = out.replace(/\[CHECK(:[^\]]*)?\]/g, function (m) { return '<span class="check">' + m + "</span>"; });
+    out = out.replace(/\[\^([^\]\s]+)\]/g, function (m, id) { return '<sup class="fn-ref"><a href="javascript:void 0" data-fn="' + id + '" id="fnref-' + slug(id) + '">' + id + "</a></sup>"; });
+    if (cardLinks) out = out.replace(/\[([^\]]+)\]\(([a-z0-9][a-z0-9-]*\.md)\)/g, '<a href="#/card/$2">$1</a>');
     out = out.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    out = out.replace(/~~([^~]+)~~/g, "<del>$1</del>");
     out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
     out = out.replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, "$1<em>$2</em>");
     out = out.replace(/(^|\W)_([^_\s][^_]*?)_(?!\w)/g, "$1<em>$2</em>");
     return out;
   }
-  function renderBlock(b) {
+  var FN_DEF = /^\[\^([^\]\s]+)\]:\s*/;
+  var REF_HEAD = /^#{1,6}\s*(references|bibliography|endnotes|notes|further reading)\s*$/i;
+  function renderBlock(b, inRefs) {
     var t = b.text, lines = t.split("\n");
+    if (b.kind === "para" && FN_DEF.test(t)) {
+      var id = t.match(FN_DEF)[1], body = t.replace(FN_DEF, "").split("\n").map(function (l) { return l.trim(); }).join(" ");
+      return '<div class="fn" id="fn-' + slug(id) + '"><span class="fn-n">' + esc(id) + "</span><span class=\"fn-t\">" + inline(body) +
+        ' <a class="fn-back" href="javascript:void 0" data-fnback="' + esc(id) + '" title="Back to text">↩</a></span></div>';
+    }
+    if (inRefs && b.kind === "para") return '<ul class="refs">' + lines.filter(function (l) { return l.trim(); }).map(function (l) { return "<li>" + inline(l.trim()) + "</li>"; }).join("") + "</ul>";
     if (b.kind === "heading") { var m = t.match(/^(#{1,6})\s*(.*)$/); var lv = Math.min(m[1].length, 4); return "<h" + lv + ">" + inline(m[2]) + "</h" + lv + ">"; }
     if (b.kind === "code") return "<pre>" + esc(lines.slice(1, lines[lines.length - 1].trim().indexOf("```") === 0 ? -1 : undefined).join("\n")) + "</pre>";
     if (b.kind === "quote") return "<blockquote>" + lines.map(function (l) { return inline(l.replace(/^\s*>\s?/, "")); }).join("<br>") + "</blockquote>";
@@ -66,7 +80,11 @@
       var html = "", stack = [];
       lines.forEach(function (l) {
         var m = l.match(/^(\s*)([-*+]|\d+\.)\s+(.*)$/);
-        if (!m) { html += " " + inline(l.trim()); return; }
+        if (!m) {
+          var q = l.match(/^\s*>\s?(.*)$/);
+          html += q ? '<blockquote class="li-q">' + inline(q[1]) + "</blockquote>" : " " + inline(l.trim());
+          return;
+        }
         var depth = Math.floor(m[1].replace(/\t/g, "    ").length / 2), tag = /\d/.test(m[2]) ? "ol" : "ul";
         while (stack.length > depth + 1) html += "</li></" + stack.pop() + ">";
         if (stack.length === depth + 1) html += "</li>";
@@ -82,7 +100,7 @@
   // ---------- data ----------
   function loadAll() {
     return Promise.all([api("/api/chapters"), api("/api/review")]).then(function (res) {
-      S.chapters = res[0].chapters; S.statuses = res[0].statuses; S.book = res[0].book || ""; S.wpp = res[0].wordsPerPage;
+      S.chapters = res[0].chapters; S.statuses = res[0].statuses; S.cards = res[0].cards || []; S.cardStatuses = res[0].cardStatuses || []; S.book = res[0].book || ""; S.wpp = res[0].wordsPerPage;
       R = res[1];
     });
   }
@@ -98,12 +116,23 @@
       return '<a class="side-doc' + (isCur ? " cur" : "") + (c.status === "approved" ? " seen" : "") + '" href="' + href(c.ch, startFile(c)) + '">' +
         '<span class="code">' + chCode(c.ch) + "</span><span>" + esc(chTitle(c)) + "</span>" + (n ? '<span class="n">' + n + "</span>" : "") + "</a>" + files;
     }).join("");
+    var groups = [], byG = {};
+    S.cards.forEach(function (k) { if (k.f === "index.md") return; var g = k.group || "Other"; if (!byG[g]) { byG[g] = []; groups.push(g); } byG[g].push(k); });
+    var cardItems = '<a class="side-doc' + (route.page === "card" && route.f === "index.md" ? " cur" : "") + '" href="#/card/index.md"><span class="code">All</span><span>Index of cards</span></a>' +
+      groups.map(function (g) {
+        return '<div class="side-grp">' + esc(g) + "</div>" + byG[g].map(function (k) {
+          return '<a class="side-doc' + (route.page === "card" && route.f === k.f ? " cur" : "") + (k.status === "approved" ? " seen" : "") + '" href="#/card/' + esc(k.f) + '">' +
+            '<span class="code">' + (k.status === "approved" ? "✓" : "·") + "</span><span>" + esc(k.title) + "</span>" + (k.open ? '<span class="n">' + k.open + "</span>" : "") + "</a>";
+        }).join("");
+      }).join("");
+    var nCards = S.cards.filter(function (k) { return k.f !== "index.md"; }).length, cardsDone = S.cards.filter(function (k) { return k.f !== "index.md" && k.status === "approved"; }).length;
     var done = S.chapters.filter(function (c) { return c.status === "approved"; }).length;
     var totalOpen = openCount();
     side.innerHTML =
       '<div class="side-brand"><a href="#/">MH Book</a><span class="t">Book audit tool</span></div>' +
       '<div class="side-search"><input type="search" placeholder="Search the manuscript…" aria-label="Search"><kbd>/</kbd></div>' +
       '<div class="side-sec' + (open.ch ? " open" : "") + '" data-id="ch"><button class="hd"><span class="car">▶</span>Chapters<span class="cnt">' + done + " / " + S.chapters.length + ' approved</span></button><div class="items">' + items + "</div></div>" +
+      (nCards ? '<div class="side-sec' + (open.cards ? " open" : "") + '" data-id="cards"><button class="hd"><span class="car">▶</span>Cards<span class="cnt">' + cardsDone + " / " + nCards + ' approved</span></button><div class="items">' + cardItems + "</div></div>" : "") +
       '<div class="side-pages"><a href="#/"' + (route.page === "home" ? ' class="cur"' : "") + ">Overview</a>" +
       '<a href="#/notes"' + (route.page === "notes" ? ' class="cur"' : "") + '>Notes log <span class="badge">' + (totalOpen || "") + "</span></a></div>" +
       '<div class="side-foot">Notes are saved to <code>review/review.json</code>. Ask Claude to “pick up” when you are done.<br>' +
@@ -122,12 +151,14 @@
   function parseRoute() {
     var h = location.hash.replace(/^#\/?/, "").split("/");
     if (h[0] === "ch" && h[1]) return { page: "ch", ch: h[1], f: h[2] || "draft.md", key: h[3] ? decodeURIComponent(h.slice(3).join("/")) : null };
+    if (h[0] === "card" || h[0] === "cards") return { page: "card", ch: "cards", f: h[1] || "index.md", key: h[2] ? decodeURIComponent(h.slice(2).join("/")) : null };
     if (h[0] === "notes") return { page: "notes" };
     return { page: "home" };
   }
   function render() {
     var r = parseRoute(); buildSide();
     if (r.page === "ch") return renderChapter(r);
+    if (r.page === "card") return renderCard(r);
     if (r.page === "notes") return renderNotesPage();
     renderHome();
   }
@@ -156,8 +187,17 @@
       "<li><strong>Hover a paragraph</strong>: <em>+ Note</em> (comment, question, cut, expand, fact check), <em>Rewrite</em> (write your own version; it is stored next to the original, the manuscript is not changed), <em>✓ Approve</em>.</li>" +
       "<li><strong>Dictate</strong> with 🎤 in any note (Chrome or Edge). Pick the language at the bottom of the menu.</li>" +
       "<li><strong>Tell Claude to pick up</strong>. Claude applies the clear notes, answers the rest in the thread under each note and asks you about anything open. Reply in the thread, then <em>Resolve</em>.</li>" +
+      "<li><strong>Cards</strong> (left, below the chapters): one knowledge card per keyword. Note and approve them like chapter text, and set each card's status in its header.</li>" +
       "<li>Set the <strong>chapter status</strong> in its header: brief → drafting → author review → revising → approved.</li></ol></section>" +
-      '<section class="ov-tier"><h3>Chapters<span class="cnt">' + S.chapters.filter(function (c) { return c.status === "approved"; }).length + " / " + S.chapters.length + ' approved</span></h3><div class="ov-grp">' + rows + "</div></section>";
+      '<section class="ov-tier"><h3>Chapters<span class="cnt">' + S.chapters.filter(function (c) { return c.status === "approved"; }).length + " / " + S.chapters.length + ' approved</span></h3><div class="ov-grp">' + rows + "</div></section>" + cardsTier();
+  }
+  function cardsTier() {
+    var list = S.cards.filter(function (k) { return k.f !== "index.md"; }); if (!list.length) return "";
+    var by = {}; list.forEach(function (k) { by[k.status] = (by[k.status] || 0) + 1; });
+    var open = list.reduce(function (a, k) { return a + k.open; }, 0);
+    return '<section class="ov-tier"><h3>Knowledge cards<span class="cnt">' + (by.approved || 0) + " / " + list.length + ' approved</span></h3><div class="ov-grp">' +
+      '<a class="ov-doc" href="#/card/index.md"><span class="code">Cards</span><span>One card per keyword: the author’s words, literature by register ID, research, standards' + (open ? ' <span class="badge">' + open + "</span>" : "") + "</span>" +
+      '<span class="wc">' + S.cardStatuses.map(function (st) { return by[st] ? '<span class="pill st-' + slug(st) + '">' + by[st] + " " + esc(st) + "</span>" : ""; }).join(" ") + "</span></a></div></section>";
   }
 
   // ---------- chapter page ----------
@@ -169,6 +209,7 @@
     api("/api/file?ch=" + encodeURIComponent(c.ch) + "&f=" + encodeURIComponent(r.f)).then(function (d) {
       cur = { blocks: d.blocks, ch: c.ch, f: r.f };
       var onlyNotes = lsGet("only-notes", false);
+      var inRefs = false;
       var paras = d.blocks.filter(function (b) { return b.kind !== "heading"; });
       var approved = paras.filter(function (b) { return R.paragraphs[approvedKey(c.ch, r.f, b.key)]; }).length;
       var fileOpen = openCount(function (n) { return n.ch === c.ch && n.f === r.f; });
@@ -185,24 +226,74 @@
         '<span class="sep"></span><button class="btn btn-sm btn-note" data-act="file-note">+ Note on this file</button>' +
         '<label class="chk"><input type="checkbox" data-act="only-notes"' + (onlyNotes ? " checked" : "") + "> Only blocks with notes</label></div>" +
         '<div class="notes-mount" data-key="_file"></div></section>' +
-        '<div class="doc-grid"><nav class="toc"><h2>Contents</h2><ul>' + d.blocks.filter(function (b) { return b.kind === "heading"; }).map(function (b) {
+        docGrid(d, c.ch, r.f, onlyNotes);
+      main.innerHTML = html;
+      wireDoc(r);
+    });
+  }
+
+  // ---------- shared document view (chapter files and cards) ----------
+  function docGrid(d, ch, f, onlyNotes) {
+    var c = { ch: ch }, r = { f: f }, inRefs = false;
+    return '<div class="doc-grid"><nav class="toc"><h2>Contents</h2><ul>' + d.blocks.filter(function (b) { return b.kind === "heading"; }).map(function (b) {
           var lv = Math.min(4, Math.max(2, (b.text.match(/^#+/) || ["##"])[0].length));
           return '<li class="toc-l' + lv + '"><a href="' + href(c.ch, r.f, b.key) + '">' + esc(b.text.replace(/^#+\s*/, "")) + "</a></li>";
         }).join("") + "</ul></nav>" +
         '<article class="doc-body">' + (d.blocks.length ? d.blocks.map(function (b) {
+          if (b.kind === "heading") inRefs = REF_HEAD.test(b.text);
           var hasN = notesWhere(function (n) { return n.ch === c.ch && n.f === r.f && n.key === b.key; });
           if (onlyNotes && !hasN.length) return "";
           var op = hasN.some(function (n) { return n.status !== "resolved"; }), ap = R.paragraphs[approvedKey(c.ch, r.f, b.key)];
           return '<div class="blk' + (op ? " has-open" : "") + (ap ? " approved" : "") + '" id="b-' + esc(b.key) + '" data-key="' + esc(b.key) + '">' +
             '<div class="hbtn"><button class="btn btn-note" data-act="note">+ Note</button><button class="btn" data-act="rewrite">Rewrite</button>' +
             (b.kind !== "heading" ? '<button class="btn' + (ap ? " on" : "") + '" data-act="approve">✓ ' + (ap ? "Approved" : "Approve") + "</button>" : "") + "</div>" +
-            '<div class="bt">' + renderBlock(b) + "</div>" +
+            '<div class="bt">' + renderBlock(b, inRefs) + "</div>" +
             '<div class="notes-mount" data-key="' + esc(b.key) + '"></div></div>';
         }).join("") : '<div class="doc-empty">This file is empty. Claude writes the draft here once the section plan is agreed.</div>') + "</article></div>";
-      main.innerHTML = html;
+  }
+  function wireDoc(r) {
+      main.querySelectorAll("[data-fn],[data-fnback]").forEach(function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          var fn = a.getAttribute("data-fn"), back = a.getAttribute("data-fnback");
+          var el = document.getElementById(fn ? "fn-" + slug(fn) : "fnref-" + slug(back));
+          if (!el) { toast("Footnote " + (fn || back) + " has no " + (fn ? "text" : "marker") + " in this file", true); return; }
+          var blk = el.closest(".blk") || el;
+          blk.scrollIntoView({ block: "center", behavior: "smooth" });
+          blk.classList.add("target"); setTimeout(function () { blk.classList.remove("target"); }, 1800);
+        });
+      });
       renderMounts();
       if (r.key) { var t = document.getElementById("b-" + r.key); if (t) { t.classList.add("target"); t.scrollIntoView({ block: "center" }); setTimeout(function () { t.classList.remove("target"); }, 2500); } }
       else window.scrollTo(0, 0);
+  }
+
+  // ---------- knowledge card page ----------
+  function renderCard(r) {
+    var k = card(r.f);
+    if (!k) { main.innerHTML = '<div class="notes-empty">Card not found.</div>'; return; }
+    document.title = "Card · " + k.title + " — Book Audit Tool";
+    api("/api/file?ch=cards&f=" + encodeURIComponent(r.f)).then(function (d) {
+      cur = { blocks: d.blocks, ch: "cards", f: r.f };
+      var onlyNotes = lsGet("only-notes", false);
+      var paras = d.blocks.filter(function (b) { return b.kind !== "heading"; });
+      var approved = paras.filter(function (b) { return R.paragraphs[approvedKey("cards", r.f, b.key)]; }).length;
+      var fileOpen = openCount(function (n) { return n.ch === "cards" && n.f === r.f; });
+      var html =
+        '<section class="doc-head"><div class="doc-kicker"><span class="code">Card</span><span>' + esc("cards/" + r.f) + "</span><span>" + paras.length + " blocks</span></div>" +
+        "<h1>" + esc(k.title) + "</h1>" +
+        '<dl class="doc-meta">' + (r.f !== "index.md" ? '<div><dt>Status</dt><dd><select data-act="card-status">' + S.cardStatuses.map(function (s) { return "<option" + (s === k.status ? " selected" : "") + ">" + esc(s) + "</option>"; }).join("") + "</select></dd></div>" : "") +
+        "<div><dt>Group</dt><dd>" + esc(k.group || "—") + "</dd></div>" +
+        "<div><dt>Open notes</dt><dd>" + fileOpen + "</dd></div>" +
+        "<div><dt>Approved</dt><dd>" + approved + " / " + paras.length + "</dd></div></dl>" +
+        '<div class="doc-actions"><a class="btn btn-sm' + (r.f === "index.md" ? " on" : "") + '" href="#/card/index.md">All cards</a>' +
+        '<span class="sep"></span><button class="btn btn-sm btn-note" data-act="file-note">+ Note on this card</button>' +
+        '<label class="chk"><input type="checkbox" data-act="only-notes"' + (onlyNotes ? " checked" : "") + "> Only blocks with notes</label></div>" +
+        '<div class="notes-mount" data-key="_file"></div></section>';
+      cardLinks = true;
+      try { html += docGrid(d, "cards", r.f, onlyNotes); } finally { cardLinks = false; }
+      main.innerHTML = html;
+      wireDoc(r);
     });
   }
 
@@ -226,7 +317,7 @@
       '<div class="nh"><span class="ty">' + esc(TYPE_LABEL[n.type] || n.type) + "</span><span>" + esc(n.id) + "</span>" +
       '<span class="st ' + esc(n.status) + '">' + esc(n.status) + "</span><span>" + fmtTs(n.created) + "</span>" +
       (stale ? '<span class="stale">paragraph changed since this note</span>' : "") +
-      (withWhere ? '<span class="where"><a href="' + href(n.ch, n.f, n.key === "_file" ? null : n.key) + '">' + esc((c ? chCode(c.ch) : n.ch) + " · " + (FILE_LABEL[n.f] || n.f)) + "</a></span>" : "") +
+      (withWhere ? '<span class="where"><a href="' + href(n.ch, n.f, n.key === "_file" ? null : n.key) + '">' + esc(whereLabel(n.ch, n.f)) + "</a></span>" : "") +
       (canDel ? '<button class="del" data-act="del-note" title="Delete note">✕</button>' : "") + "</div>" +
       ((withWhere || stale) && n.quote ? '<div class="nq">' + esc(n.quote.length > 280 ? n.quote.slice(0, 280) + "…" : n.quote) + "</div>" : "") +
       (n.text ? '<div class="nt">' + esc(n.text) + "</div>" : "") +
@@ -346,7 +437,7 @@
       list.innerHTML = d.hits.length ? d.hits.map(function (h) {
         var c = chap(h.ch), snip = esc(h.text);
         terms.forEach(function (t) { snip = snip.replace(new RegExp("(" + esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); });
-        return '<a class="sp-item" href="' + href(h.ch, h.f, h.key) + '"><div class="top"><span class="code">' + (c ? chCode(c.ch) : h.ch) + '</span><span class="doc">' + esc((c ? chTitle(c) : "") + " · " + (FILE_LABEL[h.f] || h.f)) + '</span></div><div class="snip">' + snip + "</div></a>";
+        return '<a class="sp-item" href="' + href(h.ch, h.f, h.key) + '"><div class="top"><span class="code">' + (h.ch === "cards" ? "Card" : c ? chCode(c.ch) : h.ch) + '</span><span class="doc">' + esc(h.ch === "cards" ? whereLabel(h.ch, h.f).replace(/^Card · /, "") : (c ? chTitle(c) : "") + " · " + (FILE_LABEL[h.f] || h.f)) + '</span></div><div class="snip">' + snip + "</div></a>";
       }).join("") : '<div class="sp-hint">No matches.</div>';
     });
   }
@@ -406,6 +497,9 @@
   document.addEventListener("change", function (e) {
     var t = e.target;
     if (t.matches("[data-act=only-notes]")) { lsSet("only-notes", t.checked); render(); }
+    else if (t.matches("[data-act=card-status]")) {
+      api("/api/card", { f: cur.f, status: t.value }).then(function () { var k = card(cur.f); if (k) k.status = t.value; buildSide(); toast("Card status: " + t.value); });
+    }
     else if (t.matches("[data-act=ch-status]")) {
       api("/api/chapter", { ch: cur.ch, status: t.value }).then(function () { var c = chap(cur.ch); if (c) c.status = t.value; buildSide(); toast("Status: " + t.value); });
     }
@@ -423,7 +517,7 @@
   window.addEventListener("focus", function () {
     if (main.querySelector(".note-form") || /TEXTAREA|INPUT/.test(document.activeElement.tagName)) return;
     var y = window.scrollY;
-    loadAll().then(function () { if (parseRoute().page === "ch" && !parseRoute().key) { render(); setTimeout(function () { window.scrollTo(0, y); }, 60); } else render(); });
+    loadAll().then(function () { if ((parseRoute().page === "ch" || parseRoute().page === "card") && !parseRoute().key) { render(); setTimeout(function () { window.scrollTo(0, y); }, 60); } else render(); });
   });
 
   loadAll().then(render);

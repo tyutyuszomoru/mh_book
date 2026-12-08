@@ -6,7 +6,7 @@ Claude uses to pick the notes up.
     python3 review/desk.py serve [--port 8765]   start the desk (http://127.0.0.1:8765)
     python3 review/desk.py open [--ch ch01]       list open notes (for Claude)
     python3 review/desk.py reply N-0001 "text" [--status answered|resolved|open]
-    python3 review/desk.py ids [ch01|all]         add paragraph IDs to draft files
+    python3 review/desk.py ids [ch01|all|cards]   add paragraph IDs to draft files (cards: c001…)
 
 Standard library only. All review data lives in review/review.json (tracked in git).
 The manuscript (chapters/*/*.md) is never modified by the server; only `ids` writes to it.
@@ -17,6 +17,7 @@ from urllib.parse import urlparse, parse_qs
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHAPTERS = os.path.join(ROOT, "chapters")
+CARDS = os.path.join(ROOT, "cards")
 STATIC = os.path.join(ROOT, "review", "static")
 DATA = os.path.join(ROOT, "review", "review.json")
 WORDS_PER_PAGE = 350
@@ -24,10 +25,12 @@ ID_RE = re.compile(r"^<!--\s*p:([A-Za-z0-9_-]+)\s*-->\s*$")
 COMMENT_RE = re.compile(r"^<!--.*-->\s*$")
 CH_RE = re.compile(r"^ch\d{2}-[a-z0-9-]+$")
 FILE_RE = re.compile(r"^[A-Za-z0-9_-]+\.md$")
+CARD_RE = re.compile(r"^[a-z0-9][a-z0-9-]*\.md$")   # cards/<slug>.md only: no subfolders, no _res/
 KEY_RE = re.compile(r"^(_file|h:[0-9a-f]{10}|[A-Za-z0-9_-]{1,40})$")
 NOTE_TYPES = {"comment", "question", "cut", "expand", "fact", "voice", "rewrite"}
 NOTE_STATUS = {"open", "answered", "resolved"}
 CHAPTER_STATUS = ["brief", "drafting", "author review", "revising", "approved"]
+CARD_STATUS = ["draft", "author review", "revising", "approved"]
 LOCK = threading.Lock()
 
 
@@ -110,7 +113,7 @@ def chapter_dirs():
 
 def chapter_files(ch):
     files = [f for f in os.listdir(os.path.join(CHAPTERS, ch)) if FILE_RE.match(f)]
-    order = {"draft.md": 0, "plan.md": 1, "brief.md": 2, "notes.md": 3}
+    order = {"draft.md": 0, "plan.md": 1, "brief.md": 2, "notes.md": 3, "research.md": 4, "extracts.md": 5}
     return sorted(files, key=lambda f: (order.get(f, 1), f))
 
 
@@ -129,7 +132,17 @@ def read(path):
         return fh.read()
 
 
+def card_files():
+    if not os.path.isdir(CARDS): return []
+    return sorted(f for f in os.listdir(CARDS) if CARD_RE.match(f) and os.path.isfile(os.path.join(CARDS, f)))
+
+
 def safe_path(ch, f):
+    if ch == "cards":
+        if not CARD_RE.match(f or ""): raise ValueError("bad card path")
+        p = os.path.join(CARDS, f)
+        if not os.path.isfile(p): raise FileNotFoundError(p)
+        return p
     if not (CH_RE.match(ch or "") and FILE_RE.match(f or "")): raise ValueError("bad path")
     p = os.path.join(CHAPTERS, ch, f)
     if not os.path.isfile(p): raise FileNotFoundError(p)
@@ -180,7 +193,20 @@ def chapters_summary():
                     "status": data["chapters"].get(ch, "brief")})
     try: book = re.sub(r"^#\s*", "", read(os.path.join(ROOT, "README.md")).split("\n", 1)[0]).strip()
     except OSError: book = "The book"
-    return {"chapters": out, "statuses": CHAPTER_STATUS, "wordsPerPage": WORDS_PER_PAGE, "book": book}
+    return {"chapters": out, "statuses": CHAPTER_STATUS, "wordsPerPage": WORDS_PER_PAGE, "book": book,
+            "cards": cards_summary(data), "cardStatuses": CARD_STATUS}
+
+
+def cards_summary(data):
+    """One entry per card file: title, group (from the **Group:** line), status, open notes."""
+    out, st = [], data.get("cards", {})
+    for f in card_files():
+        text = read(os.path.join(CARDS, f))
+        m = re.search(r"^#\s+(.+)$", text, re.M); g = re.search(r"\*\*Group:\*\*\s*([^·\n]+)", text)
+        out.append({"f": f, "title": m.group(1).strip() if m else f[:-3], "group": g.group(1).strip() if g else "",
+                    "status": st.get(f, "draft"),
+                    "open": sum(1 for n in data["notes"] if n["ch"] == "cards" and n["f"] == f and n["status"] != "resolved")})
+    return out
 
 
 # ---------- HTTP ----------
@@ -222,12 +248,13 @@ class Handler(BaseHTTPRequestHandler):
                 terms = [t for t in q.get("q", "").lower().split() if len(t) >= 2]
                 hits = []
                 if terms:
-                    for ch in chapter_dirs():
-                        for f in chapter_files(ch):
-                            for b in parse_blocks(read(os.path.join(CHAPTERS, ch, f))):
+                    sources = [(ch, f, os.path.join(CHAPTERS, ch, f)) for ch in chapter_dirs() for f in chapter_files(ch)]
+                    sources += [("cards", f, os.path.join(CARDS, f)) for f in card_files()]
+                    for ch, f, path in sources:
+                            for b in parse_blocks(read(path)):
                                 low = b["text"].lower()
                                 if all(t in low for t in terms):
-                                    score = sum(low.count(t) for t in terms) + (5 if f in draft_files(ch) else 0)
+                                    score = sum(low.count(t) for t in terms) + (5 if ch != "cards" and f in draft_files(ch) else 0)
                                     hits.append({"ch": ch, "f": f, "key": b["key"], "text": norm(b["text"])[:400], "score": score})
                 hits.sort(key=lambda h: -h["score"])
                 return self.send_json({"hits": hits[:60]})
@@ -282,6 +309,11 @@ class Handler(BaseHTTPRequestHandler):
                     if b.get("approved"): data["paragraphs"][k] = {"approved": now(), "hash": b.get("hash", "")}
                     else: data["paragraphs"].pop(k, None)
                     save(data); return self.send_json({"ok": True})
+                if u.path == "/api/card":
+                    if b.get("f") not in card_files() or b.get("status") not in CARD_STATUS:
+                        raise ValueError("bad card or status")
+                    data.setdefault("cards", {})[b["f"]] = b["status"]; save(data)
+                    return self.send_json({"ok": True})
                 if u.path == "/api/chapter":
                     if b.get("ch") not in chapter_dirs() or b.get("status") not in CHAPTER_STATUS:
                         raise ValueError("bad chapter or status")
@@ -335,26 +367,38 @@ def cmd_reply(args):
     print(f"{args.id}: replied, status={args.status}")
 
 
+def add_ids(data, ch, f, path, prefix):
+    """Give every block without an ID the next free <prefix>NNN. Existing IDs are never changed or reused."""
+    text = read(path); blocks = parse_blocks(text)
+    pat = re.compile(r"^" + prefix + r"(\d+)$")
+    used = {int(pat.match(b["pid"]).group(1)) for b in blocks if b["pid"] and pat.match(b["pid"])}
+    hw = data.setdefault("idmax", {})            # high-water mark per file: deleted IDs are never reused
+    nxt = max(max(used, default=0), hw.get(f"{ch}/{f}", 0)) + 1; lines = text.split("\n"); added = 0; remap = {}
+    missing = [b for b in blocks if not b["pid"]]
+    for b in missing:
+        b["newpid"] = f"{prefix}{nxt:03d}"; nxt += 1; remap["h:" + b["hash"]] = b["newpid"]
+    for b in sorted(missing, key=lambda b: -b["line"]):
+        lines.insert(b["line"], f"<!-- p:{b['newpid']} -->"); added += 1
+    hw[f"{ch}/{f}"] = nxt - 1
+    if added:
+        with open(path, "w", encoding="utf-8") as fh: fh.write("\n".join(lines))
+        for n in data["notes"]:
+            if n["ch"] == ch and n["f"] == f and n["key"] in remap: n["key"] = remap[n["key"]]
+        for k in list(data["paragraphs"]):
+            pre, _, key = k.partition("#")
+            if pre == f"{ch}/{f}" and key in remap: data["paragraphs"][f"{pre}#{remap[key]}"] = data["paragraphs"].pop(k)
+        print(f"{ch}/{f}: {added} ID(s) added")
+
+
 def cmd_ids(args):
-    data = load(); targets = chapter_dirs() if args.ch in (None, "all") else [c for c in chapter_dirs() if c.startswith(args.ch)]
+    data = load()
+    if args.ch == "cards":
+        for f in card_files(): add_ids(data, "cards", f, os.path.join(CARDS, f), "c")
+        save(data); return
+    targets = chapter_dirs() if args.ch in (None, "all") else [c for c in chapter_dirs() if c.startswith(args.ch)]
     for ch in targets:
         for f in id_files(ch):
-            path = os.path.join(CHAPTERS, ch, f); text = read(path); blocks = parse_blocks(text)
-            used = {int(b["pid"][1:]) for b in blocks if b["pid"] and re.match(r"^p\d+$", b["pid"])}
-            nxt = max(used, default=0) + 1; lines = text.split("\n"); added = 0; remap = {}
-            missing = [b for b in blocks if not b["pid"]]
-            for b in missing:
-                b["newpid"] = f"p{nxt:03d}"; nxt += 1; remap["h:" + b["hash"]] = b["newpid"]
-            for b in sorted(missing, key=lambda b: -b["line"]):
-                lines.insert(b["line"], f"<!-- p:{b['newpid']} -->"); added += 1
-            if added:
-                with open(path, "w", encoding="utf-8") as fh: fh.write("\n".join(lines))
-                for n in data["notes"]:
-                    if n["ch"] == ch and n["f"] == f and n["key"] in remap: n["key"] = remap[n["key"]]
-                for k in list(data["paragraphs"]):
-                    pre, _, key = k.partition("#")
-                    if pre == f"{ch}/{f}" and key in remap: data["paragraphs"][f"{pre}#{remap[key]}"] = data["paragraphs"].pop(k)
-                print(f"{ch}/{f}: {added} ID(s) added")
+            add_ids(data, ch, f, os.path.join(CHAPTERS, ch, f), "p")
     save(data)
 
 

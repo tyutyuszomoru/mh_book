@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="118mm" height="104mm" viewBox="0 0 118 104" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="2.6">
+<title>Figure 6.2 One review cycle</title>
+<rect x="0" y="0" width="118" height="104" fill="#ffffff"/>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#000"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#4a6f8f"/></marker>
+<pattern id="hatchb" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#4a6f8f" stroke-width="0.15"/></pattern>
+<pattern id="hatchg" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#808080" stroke-width="0.15"/></pattern>
+<pattern id="hatchk" patternUnits="userSpaceOnUse" width="1" height="1" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="1" stroke="#000" stroke-width="0.15"/></pattern>
+</defs>
+<rect x="38" y="12" width="36" height="18" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="56" y="18.85" text-anchor="middle" font-weight="bold">Step 2 — Entry check</text>
+<text x="56" y="21.85" text-anchor="middle" font-style="italic" font-size="2.5">one-page entry check: met /</text>
+<text x="56" y="24.7" text-anchor="middle" font-style="italic" font-size="2.5">partly met / not met</text>
+<rect x="80" y="12" width="36" height="18" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="98" y="20.27" text-anchor="middle" font-weight="bold">Step 3 — Study prepared</text>
+<text x="98" y="23.27" text-anchor="middle" font-style="italic" font-size="2.5">updated study and review list</text>
+<rect x="80" y="37" width="36" height="18" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="98" y="40.93" text-anchor="middle" font-weight="bold">Step 4 — Removals walked</text>
+<text x="98" y="43.93" text-anchor="middle" font-weight="bold">in the model</text>
+<text x="98" y="46.93" text-anchor="middle" font-style="italic" font-size="2.5">per item: confirmed /</text>
+<text x="98" y="49.78" text-anchor="middle" font-style="italic" font-size="2.5">confirmed with conditions /</text>
+<text x="98" y="52.63" text-anchor="middle" font-style="italic" font-size="2.5">finding</text>
+<rect x="80" y="62" width="36" height="18" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="98" y="67.28" text-anchor="middle" font-weight="bold">Step 5 — Findings</text>
+<text x="98" y="70.28" text-anchor="middle" font-weight="bold">recorded with owner and</text>
+<text x="98" y="73.28" text-anchor="middle" font-weight="bold">due review</text>
+<text x="98" y="76.28" text-anchor="middle" font-style="italic" font-size="2.5">findings list (Table 6.1)</text>
+<rect x="38" y="62" width="36" height="21" rx="1.2" fill="#dde7f0" stroke="#000" stroke-width="0.35"/>
+<text x="56" y="66" text-anchor="middle" font-weight="bold">Step 6 — Review closed,</text>
+<text x="56" y="69" text-anchor="middle" font-weight="bold">study revised</text>
+<text x="56" y="72" text-anchor="middle" font-style="italic" font-size="2.5">issued findings list, revised</text>
+<text x="56" y="74.85" text-anchor="middle" font-style="italic" font-size="2.5">study, Mechanical Handling</text>
+<text x="56" y="77.7" text-anchor="middle" font-style="italic" font-size="2.5">Philosophy revision where</text>
+<text x="56" y="80.55" text-anchor="middle" font-style="italic" font-size="2.5">needed</text>
+<line x1="74" y1="21" x2="80" y2="21" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<line x1="98" y1="30" x2="98" y2="37" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<line x1="98" y1="55" x2="98" y2="62" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<line x1="80" y1="71" x2="74" y2="71" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<line x1="56" y1="62" x2="56" y2="30" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="57.5" y="41.5" font-size="2.5">open findings</text>
+<text x="57.5" y="44.35" font-size="2.5">become entry</text>
+<text x="57.5" y="47.2" font-size="2.5">criteria of the</text>
+<text x="57.5" y="50.05" font-size="2.5">next review</text>
+<rect x="2" y="12" width="24" height="18" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="14" y="17.27" text-anchor="middle" font-weight="bold">Step 1 —</text>
+<text x="14" y="20.27" text-anchor="middle" font-weight="bold">Reviews fixed in</text>
+<text x="14" y="23.27" text-anchor="middle" font-weight="bold">the study plan</text>
+<text x="14" y="26.27" text-anchor="middle" font-style="italic" font-size="2.5">once per project</text>
+<line x1="26" y1="21" x2="38" y2="21" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<text x="98" y="3.2" text-anchor="end" font-size="2.5">between reviews: changes that remove or move an</text>
+<text x="98" y="6.05" text-anchor="end" font-size="2.5">agreed provision routed to maintenance engineering</text>
+<line x1="102" y1="2" x2="102" y2="12" stroke="#000" stroke-width="0.3" stroke-dasharray="1.5 0.8" marker-end="url(#arr)"/>
+<text x="103.2" y="5" font-size="2.5">(§6.4.1)</text>
+<rect x="2" y="61" width="24" height="30" rx="1.2" fill="#e6e6e6" stroke="#000" stroke-width="0.35"/>
+<text x="14" y="69.58" text-anchor="middle" font-weight="bold">Disciplines</text>
+<text x="14" y="72.58" text-anchor="middle" font-style="italic" font-size="2.5">layout, structural,</text>
+<text x="14" y="75.42" text-anchor="middle" font-style="italic" font-size="2.5">piping, electrical,</text>
+<text x="14" y="78.27" text-anchor="middle" font-style="italic" font-size="2.5">instrumentation,</text>
+<text x="14" y="81.12" text-anchor="middle" font-style="italic" font-size="2.5">package</text>
+<text x="14" y="83.97" text-anchor="middle" font-style="italic" font-size="2.5">engineering</text>
+<line x1="38" y1="68" x2="26" y2="68" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<text x="32" y="63.4" text-anchor="middle" font-size="2.5">feedback</text>
+<text x="32" y="66.25" text-anchor="middle" font-size="2.5">list</text>
+<text x="32" y="72.6" text-anchor="middle" font-size="2.5">(§6.7)</text>
+<line x1="56" y1="83" x2="56" y2="91" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<text x="57.5" y="87.6" font-weight="bold" font-size="2.5">at 90%</text>
+<rect x="38" y="91" width="36" height="11" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="56" y="95.7" text-anchor="middle" font-weight="bold">As-planned mechanical</text>
+<text x="56" y="98.7" text-anchor="middle" font-weight="bold">handling study</text>
+<line x1="74" y1="96.5" x2="80" y2="96.5" stroke="#000" stroke-width="0.35" marker-end="url(#arr)"/>
+<rect x="80" y="91" width="36" height="11" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 0.8"/>
+<text x="98" y="97.2" text-anchor="middle" font-weight="bold">As-built review (§6.4.10)</text>
+</svg>
